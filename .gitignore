@@ -1,0 +1,21 @@
+# Local data and experiment artifacts
+/data/
+/datasets/
+/outputs/
+/checkpoints/
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+
+# Python, Jupyter, and PyCharm
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.idea/
+
+# Local settings
+.env
+.env.*
+!.env.example
