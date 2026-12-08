@@ -30,7 +30,7 @@ script below on one GPU.
 | §4.2 generator knows vs. shows (Table 3) | `python exp_gen.py --phase extract --shard i --nshards 6` for each i, then `python exp_gen.py --phase analyze --nshards 6` | `exp_gen_wan.json`, `_tokens.npz`, `_videos/` |
 | §4.3 fine-tuning (Table 4, Fig. 2) | `python exp_finetune.py --mode {none,vanilla,perm,perm_all} --lam 1 --seed {0,1,2} --probes results/exp_probe_vitl_probes.pt` | `ft_<mode>_lam<λ>[_s<seed>]/` |
 | §4.3 real-video eval of fine-tuned predictors | `python exp_real.py --predictor results/ft_<tag>/predictor.pt --probes results/ft_<tag>/probes.pt --out results/exp_real_ft_<tag>.json` | `exp_real_ft_<tag>.json` |
-| Figures and tables | `python figs.py results/` and `python figs_qual.py results/ 000 001` | `results/figs/` |
+| Figures and tables | `python figs.py results/`, `python figs_qual.py results/ 000 001`, `python figs_owen.py results/` (re-crops `reappearance_controls.png` from branch `experiment/wan-reappearance-03670` into `results/owen_03670/`) | `results/figs/` |
 
 Runtimes on one L40S: `exp_probe` takes about 1 h; each fine-tune 1–1.7 h; each generator extraction
 shard about 1 h per 75 clips; `exp_real` about 45 min.

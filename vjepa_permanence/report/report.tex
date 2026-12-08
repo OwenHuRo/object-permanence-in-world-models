@@ -260,6 +260,16 @@ real future frames: visible 0.18 vs 0.36, hidden 0.05 vs 0.14.
 In this generator, then, the hidden object is lost both inside the model and in the generated video.
 We see no ``knows more than it shows'' gap. With this sample size, though, that is a weak negative result.
 
+\textbf{A worked reappearance example.} Figure~\ref{fig:owen} (right) follows one carton through an
+8-frame occlusion at 12\,fps and $384{\times}288$.
+The frozen Wan VAE reconstructs the real clip faithfully, so the decoder is not the bottleneck.
+Even after watching the whole occlusion (A1), the generator never brings the carton back: its location stays empty through
+frame 35. Starting from before the occlusion (B), the scene itself drifts.
+Only when every real frame up to $t{-}1$ is given (A2) does the carton reappear, and only once the real frames already
+show part of it. That is copying from the context, not permanence.
+An off-the-shelf visible-object tracker (SAM~2.1 prompted at frame 0) also loses the target on the \emph{real} clip
+after the occlusion, which is why we read out generated frames with our amodal probe instead.
+
 \begin{table}[t]
 \centering\small
 \caption{Wan2.1-VACE knows vs.\ shows (Kubric val, future frames, \hit{}). Knows: probes on DiT activations.
@@ -284,11 +294,18 @@ Shows: frozen V-JEPA~2 encoder probe run on generated vs.\ real frames.
 
 \begin{figure}[t]
 \centering
-\includegraphics[width=0.8\linewidth]{gen_qual.pdf}
-\caption{Wan2.1-VACE continuations (rows 2, 4) vs.\ real future (rows 1, 3), with the target's amodal
+\begin{minipage}[b]{0.6\linewidth}\centering
+\includegraphics[width=\linewidth]{gen_qual.pdf}
+\end{minipage}\hfill
+\begin{minipage}[b]{0.38\linewidth}\centering
+\includegraphics[width=\linewidth]{owen_03670.pdf}
+\end{minipage}
+\caption{\textbf{Left:} Wan2.1-VACE continuations (rows 2, 4) vs.\ real future (rows 1, 3), with the target's amodal
 outline in green and its visibility $v$. Frames framed in orange are generated. The generator keeps the
-static scene but stops the camera and smears nearby objects (row 4).}
-\label{fig:gen}
+static scene but stops the camera and smears nearby objects (row 4).
+\textbf{Right:} worked example (Kubric 03670; target hidden in frames 10--17, reappears at 18).
+A1 and B continue from frames 0--17 and 0--9; A2 predicts each frame $t$ from the real frames before it.}
+\label{fig:gen}\label{fig:owen}
 \end{figure}
 
 \subsection{Q3: Permanence-regularised fine-tuning repairs the predictor}\label{sec:ft}
