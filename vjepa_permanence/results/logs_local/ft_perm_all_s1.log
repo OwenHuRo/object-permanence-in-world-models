@@ -1,0 +1,46 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/587 [00:00<?, ?it/s]Loading weights: 100%|██████████| 587/587 [00:00<00:00, 12788.91it/s]
+train 1210 val 152 predictor params 22.086016 M
+before {'all': 0.5785078202423296, 'hidden': 0.5789236563080955, 'visible': 0.5791824004940085}
+ep 0 it 50/604 lpred 0.5692 lperm 1.2827 852s
+ep 0 it 100/604 lpred 0.5537 lperm 0.9775 1787s
+ep 0 it 150/604 lpred 0.5699 lperm 0.9128 2684s
+val 0 {'all': 0.5674312616649427, 'hidden': 0.5682885875411359, 'visible': 0.5671501054957107}
+ep 1 it 200/604 lpred 0.5557 lperm 1.0183 3927s
+ep 1 it 250/604 lpred 0.5603 lperm 1.1789 4829s
+ep 1 it 300/604 lpred 0.5581 lperm 0.9575 5760s
+val 1 {'all': 0.5615526171107041, 'hidden': 0.562369600632712, 'visible': 0.5608499074304426}
+ep 2 it 350/604 lpred 0.5592 lperm 0.9883 7044s
+ep 2 it 400/604 lpred 0.5586 lperm 1.0702 7959s
+ep 2 it 450/604 lpred 0.5496 lperm 0.8759 8901s
+val 2 {'all': 0.5595158495401081, 'hidden': 0.5603394781816817, 'visible': 0.558786811860832}
+ep 3 it 500/604 lpred 0.5535 lperm 0.6007 10200s
+ep 3 it 550/604 lpred 0.5501 lperm 0.7113 11127s
+ep 3 it 600/604 lpred 0.5671 lperm 0.7667 12062s
+val 3 {'all': 0.5586096150310416, 'hidden': 0.5593787544944381, 'visible': 0.5579050839752764}
+    pos_weight 50.0
+    ep 0 loss 2.3046
+    ep 1 loss 1.3189
+    ep 2 loss 1.1564
+    ep 3 loss 1.0701
+    ep 4 loss 1.0346
+    ep 5 loss 0.9391
+    ep 6 loss 0.8948
+    ep 7 loss 0.8671
+    ep 8 loss 0.8556
+    ep 9 loss 0.8522
+    threshold +1.50  train-visible IoU 0.341
+{
+ "before": {
+  "all": 0.5785078202423296,
+  "hidden": 0.5789236563080955,
+  "visible": 0.5791824004940085
+ },
+ "after": {
+  "all": 0.5586096150310416,
+  "hidden": 0.5593787544944381,
+  "visible": 0.5579050839752764
+ }
+}
+teacher_probe hidden iou [0.12642894800932658, 279] hit [0.4229390681003584, 279]
+fresh_probe hidden iou [0.10084165736205047, 279] hit [0.36200716845878134, 279]
