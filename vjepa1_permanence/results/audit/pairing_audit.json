@@ -1,0 +1,92 @@
+{
+  "stage": "formal",
+  "seeds": [
+    {
+      "seed": 0,
+      "initial_predictor_sha256": "6f43c59d73815d093bd64919877e6fc32346bf63b8c0d5f1547ef9d25543fb9d",
+      "teacher_sha256": "3f6e2d6049c7408e5ca169cd22292be498b5329cae7eb00a8b98fbc03f27b20f",
+      "training_indices_sha256": "e260dd9abe6868a1601908dc959ec129b132ee4ac2c0ce0df7ab9cb4128f89c9",
+      "fresh_probe_training_indices_sha256": "97bae263db5716a4b22fc521cbec86bec944fe040da69ea4d30810416a440901",
+      "arms": {
+        "none": {
+          "optimizer_steps": 0,
+          "predictor_changed": false,
+          "predictor_sha256": "6f43c59d73815d093bd64919877e6fc32346bf63b8c0d5f1547ef9d25543fb9d"
+        },
+        "vanilla": {
+          "optimizer_steps": 604,
+          "predictor_changed": true,
+          "predictor_sha256": "be56fb0e3bf9c0c088477959b5364756d0ac3efdaef05794a4bedc155e5b2b01"
+        },
+        "perm": {
+          "optimizer_steps": 604,
+          "predictor_changed": true,
+          "predictor_sha256": "58e87c709fcc65407f983fe5208e7f14288ec023297062561fc4a00340d8eba5"
+        },
+        "perm_all": {
+          "optimizer_steps": 604,
+          "predictor_changed": true,
+          "predictor_sha256": "f2a45a22bd08e356168c310434d2866fc28933751aeb11092ff29f1506d924f4"
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "initial_predictor_sha256": "6f43c59d73815d093bd64919877e6fc32346bf63b8c0d5f1547ef9d25543fb9d",
+      "teacher_sha256": "3f6e2d6049c7408e5ca169cd22292be498b5329cae7eb00a8b98fbc03f27b20f",
+      "training_indices_sha256": "e6c72a8db1fd93bb8d15c415a450f622c9193cf7d5b04a69b0e93614787f9df6",
+      "fresh_probe_training_indices_sha256": "117342b2874b1464a3c052e0613f999d2d7fd519cb88d20a46a36ca9f0c27d9e",
+      "arms": {
+        "none": {
+          "optimizer_steps": 0,
+          "predictor_changed": false,
+          "predictor_sha256": "6f43c59d73815d093bd64919877e6fc32346bf63b8c0d5f1547ef9d25543fb9d"
+        },
+        "vanilla": {
+          "optimizer_steps": 604,
+          "predictor_changed": true,
+          "predictor_sha256": "193e479fb168d9ab6d1fdc568ce7519b14fe06a77b11296905e5e2fa604149eb"
+        },
+        "perm": {
+          "optimizer_steps": 604,
+          "predictor_changed": true,
+          "predictor_sha256": "5d916e33d381c3a711d001653c5d5d9eaf3486e02640879b0653b117a7ba6c88"
+        },
+        "perm_all": {
+          "optimizer_steps": 604,
+          "predictor_changed": true,
+          "predictor_sha256": "23dd25ff242100c1d713f0ea58fe1d2dd2b7bdedd6718ce3f43d85dad0999906"
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "initial_predictor_sha256": "6f43c59d73815d093bd64919877e6fc32346bf63b8c0d5f1547ef9d25543fb9d",
+      "teacher_sha256": "3f6e2d6049c7408e5ca169cd22292be498b5329cae7eb00a8b98fbc03f27b20f",
+      "training_indices_sha256": "a520c6cf632ebbb9c69e8d5d64e010f95062de49ac584b57f7a52f29fe107ee3",
+      "fresh_probe_training_indices_sha256": "165c52d248d16e507b82e0ad3efd76bd872b9d283d8315208b112fb75190cee0",
+      "arms": {
+        "none": {
+          "optimizer_steps": 0,
+          "predictor_changed": false,
+          "predictor_sha256": "6f43c59d73815d093bd64919877e6fc32346bf63b8c0d5f1547ef9d25543fb9d"
+        },
+        "vanilla": {
+          "optimizer_steps": 604,
+          "predictor_changed": true,
+          "predictor_sha256": "c8cfd3af68d57eb24e3d9ae964014d561048868575dc1996db457d976d50b651"
+        },
+        "perm": {
+          "optimizer_steps": 604,
+          "predictor_changed": true,
+          "predictor_sha256": "9f054678b2fed65c4822ca575f2e52ec60605e0f54888f1a406856b4e22e955d"
+        },
+        "perm_all": {
+          "optimizer_steps": 604,
+          "predictor_changed": true,
+          "predictor_sha256": "7fb532ebda869924cb59f4817f80bb39b07505891c82b0d73ac3710ddccab6e6"
+        }
+      }
+    }
+  ]
+}

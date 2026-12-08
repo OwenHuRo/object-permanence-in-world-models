@@ -1,0 +1,13 @@
+{
+  "clips": 1210,
+  "scenes": 733,
+  "future_visible": 883,
+  "future_hidden": 2288,
+  "future_strict": 1458,
+  "clips_without_hidden_future": 309,
+  "with_compact_file": 1583,
+  "no_candidate": 17,
+  "identity_status": "Rebuilt from reference rules. Individual team training IDs were not published.",
+  "team_reported_compact_files": 1582,
+  "compact_file_difference": 1
+}

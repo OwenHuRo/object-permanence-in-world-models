@@ -1,0 +1,19 @@
+{
+  "clips": 152,
+  "scenes": 100,
+  "future_visible": 148,
+  "future_hidden": 279,
+  "future_strict": 146,
+  "clips_without_hidden_future": 43,
+  "with_compact_file": 200,
+  "visibility_exact_order_match": true,
+  "validity_exact_order_match": true,
+  "sustained_visible_control": {
+    "clips": 89,
+    "scenes": 89,
+    "future_visible": 356,
+    "future_hidden": 0,
+    "future_strict": 0,
+    "clips_without_hidden_future": 89
+  }
+}

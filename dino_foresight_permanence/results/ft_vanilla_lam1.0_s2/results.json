@@ -1,0 +1,93 @@
+{
+  "args": {
+    "model": "DINO-Foresight lowres",
+    "mode": "vanilla",
+    "seed": 2,
+    "lam": 0.0,
+    "epochs": 4,
+    "bs": 8,
+    "lr": 3e-05,
+    "microbatch": 1
+  },
+  "steps": 604,
+  "source_artifact_sha256": {
+    "tokens.npz": "effcc51c250f7ff8c365d6d597c3f50e99edd3e70b091aab5c356100d7dcc4ee",
+    "clean_tokens.npz": "7c347291c785f96fdd5727447b238b99ce114aa2b17d4f1c606799dafe23ff17"
+  },
+  "fresh_fit": {
+    "threshold": 2.0,
+    "calibration_clips": 832,
+    "calibration_visible_tubelets": 1785,
+    "calibration_iou": 0.6539366096905133,
+    "calibration_nonempty_fraction": 0.9831932773109243,
+    "seed": 2,
+    "epochs": 10,
+    "batch_size": 32,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "visible_tubelets": 2569,
+    "positive_weight": 50.0,
+    "rank": 128,
+    "indices_sha256": "165c52d248d16e507b82e0ad3efd76bd872b9d283d8315208b112fb75190cee0",
+    "epoch_losses": [
+      2.1239460424373022,
+      1.2063280594976324,
+      0.9209112101479581,
+      0.7775308960362485,
+      0.6500829222955202,
+      0.5645761819262254,
+      0.5135451296442434,
+      0.486510505801753,
+      0.4742756831018548,
+      0.46938667642442805
+    ],
+    "visible_frames": 2569,
+    "state_sha256": "2133d67227dda6e32fad598c85cd09e9c3c969dd5244f88600be745eb7860363"
+  },
+  "initial_sha256": "c3db1625665efcd1c8c40db4c40090d001d5d2c1b857b29af582980c4d96a639",
+  "teacher_sha256": "c26047507dd981a1adc97a30a00c26d2f9686f1486bc228c7e2e0335c36aa70c",
+  "order_sha256": "a520c6cf632ebbb9c69e8d5d64e010f95062de49ac584b57f7a52f29fe107ee3",
+  "fresh_probe": {
+    "hit": {
+      "visible": [
+        0.4375,
+        32
+      ],
+      "hidden_all": [
+        0.13333333333333333,
+        60
+      ],
+      "hidden_strict": [
+        0.07894736842105263,
+        38
+      ]
+    },
+    "iou": {
+      "visible": [
+        0.14724241773365065,
+        32
+      ],
+      "hidden_all": [
+        0.019802844276030858,
+        60
+      ],
+      "hidden_strict": [
+        0.0,
+        38
+      ]
+    }
+  },
+  "before": {
+    "all": 0.7094779816505156,
+    "visible": 0.7263561356812716,
+    "hidden": 0.6950075015425682,
+    "strict": 0.695687680652267
+  },
+  "after": {
+    "all": 0.6099289024346753,
+    "visible": 0.6205793125554919,
+    "hidden": 0.6008865013718605,
+    "strict": 0.5972688629439002
+  },
+  "clean_prediction_loss": 0.5964382752943574
+}

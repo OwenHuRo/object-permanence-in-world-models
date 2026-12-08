@@ -1,0 +1,52 @@
+{
+  "padded_pixel_shape": [
+    1,
+    3,
+    16,
+    224,
+    224
+  ],
+  "padded_future_nonzero": 0,
+  "encoder_past_ids_exact": true,
+  "first_block_shape": [
+    1,
+    784,
+    1024
+  ],
+  "first_block_past_patch_error": 0.0,
+  "predictor_context_shape": [
+    1,
+    784,
+    1024
+  ],
+  "predictor_target_is_none": true,
+  "predictor_mask_index": 0,
+  "predictor_context_ids_exact": true,
+  "predictor_future_ids_exact": true,
+  "replaced_future_context_error": 0.0,
+  "replaced_future_forecast_error": 0.0,
+  "changed_past_context_delta": 23.746503829956055,
+  "changed_past_forecast_delta": 10.633514404296875,
+  "full_encoder_future_target_delta": 26.580493927001953,
+  "leaky_full_encoder_past_delta": 24.204727172851562,
+  "changed_placeholder_context_error": 0.0,
+  "reversed_target_order_max_error": 5.53131103515625e-05,
+  "independent_past_tubelet_error": 0.0,
+  "independent_future_tubelet_delta": 17.24480438232422,
+  "native_full_shape": [
+    1,
+    8,
+    14,
+    14,
+    1024
+  ],
+  "native_forecast_shape": [
+    1,
+    4,
+    14,
+    14,
+    1024
+  ],
+  "source_commit": "51c59d518fc63c08464af6de585f78ac0c7ed4d5",
+  "checkpoint_sha256": "0cd3bfce97d04891a31eac70d573ef94f423d858a6b0dc0b3ddf5f8d00b33fe4"
+}
