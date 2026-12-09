@@ -49,6 +49,7 @@ We then propose a permanence-regularised fine-tuning of the predictor alone,
 with a frozen encoder probe as teacher.
 Over three seeds, it raises the hidden-object hit rate of a freshly fitted probe from 0.17 (prediction-only fine-tuning)
 to 0.30--0.34, the only readout clearly above all controls, at a modest cost in prediction loss.
+The same loss gives the same gain (about $+0.14$) on V-JEPA~1 and DINO-Foresight.
 Zero-shot on real TCOW videos, however, this gain does not exceed prediction-only fine-tuning,
 which points to a sim-to-real gap as the main open problem.
 \end{abstract}
@@ -75,8 +76,8 @@ for small objects, plus three controls that separate permanence from non-tempora
 non-temporal controls, its predictor degrades object identity, and a diffusion generator is no better than
 copy-forward either internally or in its output (\S\ref{sec:frozen},~\ref{sec:gen}).
 (iii) Permanence-regularised predictor fine-tuning, which roughly doubles hidden-object localisation
-over a prediction-only fine-tuning baseline, and an ablation showing that supervising \emph{all} future
-tokens works better than supervising only hidden ones (\S\ref{sec:ft}).
+over a prediction-only fine-tuning baseline with the same gain on three predictor families, at a measurable
+cost in forecast fidelity on unoccluded clips (\S\ref{sec:ft}).
 
 \section{Related work}
 \textbf{Tracking through occlusion.}
@@ -97,7 +98,7 @@ output for both a latent and a generative model, and repair the predictor with a
 
 \section{Method}
 \subsection{Data and labels}
-\textbf{Synthetic (train and main evaluation).} TCOW Kubric videos (1{,}582 train / 200 val scenes)
+\textbf{Synthetic (train and main evaluation).} TCOW Kubric videos (train scenes 0000--0999 and 3000--3599, val 3600--3799)
 provide per-object amodal masks $m_t$ (including occluded parts) and visibility
 $v_t\in[0,1]$. We cut 16-frame clips (stride 2, about 2.7\,s) in which the target is fully visible
 ($v>0.8$) in the first tubelet, covers at least two $16{\times}16$ patches, and is later hidden
@@ -289,23 +290,21 @@ Shows: frozen V-JEPA~2 encoder probe run on generated vs.\ real frames.
 \multirow{3}{*}{Shows} & generated frames & 0.254 & 0.118 {\scriptsize[.07,.17]} & 0.072\\
 & real frames (reference) & 0.349 & 0.137 {\scriptsize[.08,.20]} & 0.063\\
 & \emph{copy-forward} & 0.937 & 0.114 & 0.090\\
-\midrule
-& \emph{chance} & 0.012 & 0.016 & 0.014\\
 \bottomrule
 \end{tabular}
 \end{table}
 
 \begin{figure}[t]
 \centering
-\begin{minipage}[b]{0.6\linewidth}\centering
+\begin{minipage}[b]{0.68\linewidth}\centering
 \includegraphics[width=\linewidth]{gen_qual.pdf}
 \end{minipage}\hfill
-\begin{minipage}[b]{0.38\linewidth}\centering
+\begin{minipage}[b]{0.3\linewidth}\centering
 \includegraphics[width=\linewidth]{owen_03670.pdf}
 \end{minipage}
-\caption{\textbf{Left:} Wan2.1-VACE continuations (rows 2, 4) vs.\ real future (rows 1, 3), with the target's amodal
+\caption{\textbf{Left:} a Wan2.1-VACE continuation (bottom) vs.\ the real future (top), with the target's amodal
 outline in green and its visibility $v$. Frames framed in orange are generated. The generator keeps the
-static scene but stops the camera and smears nearby objects (row 4).
+static scene but stops the camera and smears nearby objects.
 \textbf{Right:} worked example (Kubric 03670; target hidden in frames 10--17, reappears at 18).
 A1 and B continue from frames 0--17 and 0--9; A2 predicts each frame $t$ from the real frames before it.}
 \label{fig:gen}\label{fig:owen}
@@ -315,13 +314,14 @@ A1 and B continue from frames 0--17 and 0--9; A2 predicts each frame $t$ from th
 \begin{figure}[t]
 \centering
 \begin{minipage}{0.58\linewidth}\centering
-\includegraphics[width=\linewidth]{finetune_hit.pdf}
+\includegraphics[width=\linewidth]{xmodel_hit.pdf}
 \end{minipage}\hfill
 \begin{minipage}{0.4\linewidth}\centering
 \includegraphics[width=\linewidth]{hit_vs_age.pdf}
 \end{minipage}
-\caption{\textbf{Left:} \hit{} of a fresh probe re-fit on each predictor's features (future tokens, 95\%
-clip-bootstrap CIs; dots are individual seeds). Lines mark copy-forward and the frozen encoder.
+\caption{\textbf{Left:} hidden-target \hit{} of a fresh probe re-fit on each predictor's features, mean $\pm$ s.d.\ over
+three seeds (dots: V-JEPA~2 seeds). V-JEPA~1 and DINO-Foresight runs by H.~Hu; DINO-Foresight forecasts one frame
+(60 hidden targets vs.\ 279). Dashed: copy-forward.
 \textbf{Right:} \hit{} on hidden future tokens against tokens since occlusion onset.}
 \label{fig:ft}\label{fig:age}
 \end{figure}
@@ -348,9 +348,10 @@ Perm-all ablation ($\lambda{=}1$) & \textbf{.412}{\scriptsize$\pm$.038} & \textb
 Copy-forward & 0.939 & 0.115 & 0.082 & 0.986 & 0.057 & --\\
 \bottomrule
 \end{tabular}
+
 \end{table}
 
-Table~\ref{tab:ft} and Figure~\ref{fig:ft} compare predictors.
+Table~\ref{tab:ft} compares predictors on V-JEPA~2.
 Vanilla fine-tuning on occlusion clips fixes much of the predictor's \emph{visible}-object loss
 (0.21$\to$0.37) and lowers the prediction loss the most. It barely helps hidden objects:
 0.168 hidden and 0.091 strictly hidden, close to copy-forward (0.115, 0.082).
@@ -363,15 +364,23 @@ features, not of the teacher. The cost is a smaller drop in prediction loss
 A larger weight ($\lambda{=}3$) helps strictly hidden tokens a little more (0.205) at a further cost in $\mathcal L_\text{pred}$.
 
 \textbf{Ablation: supervise hidden or all tokens?}
-Applying the permanence term to \emph{all} future tokens (perm-all) does better than restricting it to hidden
-ones: 0.339 hidden and 0.288 strictly hidden, at the same prediction loss. Perm-all beats our hidden-only
-variant on every one of the three seeds for hidden, strictly hidden and hidden IoU, so we treat the ordering as reliable,
-although the gap (0.04 hidden \hit{}) is inside the clip-bootstrap intervals.
-Our reading is that the visible-token supervision keeps the target's identity in the predicted features,
-and that is what hidden-token localisation needs.
-In other words, the useful signal is ``keep tracking the query object''; occlusion-specific supervision alone is not enough.
+On V-JEPA~2, applying the permanence term to \emph{all} future tokens (perm-all) does better than restricting it to hidden
+ones: 0.339 hidden and 0.288 strictly hidden, ahead on every seed (paired scene-bootstrap difference $+0.036$
+[$-0.006$, 0.079] hidden, $+0.068$ [0.014, 0.127] strict). Supervising visible tokens too seems to keep the
+target's identity in the forecast. The ordering is not general, though: it reverses on DINO-Foresight (Fig.~\ref{fig:ft}).
 Seed~0 was trained on an L40S in bf16 with batch 8; seeds 1--2 on an Apple M5 in fp32 with four accumulated
 micro-batches of 2 (same effective batch). The seed-to-seed spread is larger than any difference we can attribute to this change.
+
+\textbf{Generality across predictors.}
+H.~Hu repeated the full protocol on two other frozen-encoder predictors, V-JEPA~1 ViT-L~\cite{vjepa1} and
+DINO-Foresight~\cite{dinof}, with the same clips, teacher probes, fresh probes and three seeds (Fig.~\ref{fig:ft}, left).
+The permanence term adds the same hidden \hit{} over vanilla in all three models: $+0.135$ [0.08, 0.19] for V-JEPA~2,
+$+0.142$ [0.08, 0.21] for V-JEPA~1 and $+0.139$ [0.07, 0.20] for DINO-Foresight (paired scene bootstrap),
+so the repair is not specific to V-JEPA~2.
+The cost: on 89 continuously visible clips the native prediction loss rises above vanilla in both models
+(V-JEPA~1: 0.581 vs 0.539, no fine-tune 0.570; DINO-Foresight: 0.666 vs 0.596, no fine-tune 0.691),
+so the term trades some forecast fidelity for tracking.
+
 
 \textbf{Transfer to real videos: the gain does not carry over.}
 On Rubric (Table~\ref{tab:real}; seed-0 predictors), all fine-tuned predictors re-find occluded targets more often than
@@ -384,20 +393,11 @@ nothing like Kubric's random objects. And the fresh probe is itself fit on synth
 
 \FloatBarrier
 \section{Discussion and limitations}
-\textbf{What we can claim.}
-(1)~For frozen V-JEPA~2, spatial permanence signals are real but are explained by non-temporal cues;
-the gap is largest in the predictor, whose forecasts lose object identity even for visible objects,
-and Wan2.1-VACE is no better than copy-forward.
-(2)~Supervising the predictor through a frozen encoder probe produces forecasts in which a
-\emph{freshly trained} probe finds hidden objects about twice as often. On synthetic data this is the only
-intervention that beats copy-forward, but it does not yet transfer to real videos.
 \textbf{Limitations.}
 Closing the sim-to-real gap probably needs real occlusion clips with amodal labels, e.g.\ from
 TAO-Amodal~\cite{taoamodal}, in the fine-tuning mix.
 The clips are short (8 tokens, about 2.7\,s), so long occlusions are under-sampled (Fig.~\ref{fig:age}).
 The diffusion analysis uses a small 1.3B generator and 97 validation clips; a larger model may behave differently.
-We did not run the original curriculum of~\cite{tinp} or a TCOW tracker; our vanilla baseline matches
-their predictor-only setting on our data.
 \hit{} is a coarse metric at $16{\times}16$ resolution. IoU, reported alongside, is low for every
 readout, so none of these models produces sharp amodal masks.
 \textbf{Deviations from the proposal.} Probes are trained on synthetic Kubric (with dense amodal masks),
@@ -424,6 +424,8 @@ Code to reproduce every experiment is included with the submission (\texttt{code
 \bibitem{intphys2} IntPhys 2: benchmarking intuitive physics understanding in complex synthetic environments. arXiv:2506.09849, 2025.
 \bibitem{invisiblehand} The invisible hand of physics: when video diffusion models know more than they show. NeurIPS 2026, arXiv:2606.05328.
 \bibitem{alain2016} G.~Alain, Y.~Bengio. Understanding intermediate layers using linear classifier probes. arXiv:1610.01644, 2016.
+\bibitem{vjepa1} A.~Bardes et al. Revisiting feature prediction for learning visual representations from video. arXiv:2404.08471, 2024.
+\bibitem{dinof} E.~Karypidis et al. DINO-Foresight: looking into the future with DINO. arXiv:2412.11673, 2024.
 \bibitem{dice} F.~Milletari, N.~Navab, S.-A.~Ahmadi. V-Net: fully convolutional neural networks for volumetric medical image segmentation. 3DV 2016.
 \end{thebibliography}
 }
