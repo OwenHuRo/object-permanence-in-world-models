@@ -25,4 +25,4 @@ This folder holds the code, results and draft report for three questions:
 - **Frozen V-JEPA 2.** The probe finds hidden objects about 10× above chance. Copy-forward and the no-temporal-context controls do just as well.
 - **Fine-tuning.** The permanence term roughly doubles the hidden-object hit rate of a probe trained from scratch on the new predictor. This holds on every seed. The ablation that applies the term to all tokens does a bit better than ours on every seed.
 - **Real TCOW Rubric videos.** The gain does not transfer: on all 92 videos, vanilla fine-tuning is as good as ours.
-- **Wan2.1-VACE.** The object is lost both in the DiT activations and in the generated frames, but this result rests on only 36 clips. A run on 200 clips is queued.
+- **Wan2.1-VACE** (600 train / 97 val clips). Probes on the DiT activations find visible objects (hit up to 0.46) but not hidden ones (0.07 at best, below copy-forward at 0.165). On hidden tokens, generated frames read out about as well as the real future (0.118 vs 0.137), and both sit at copy-forward level. So there is no "knows more than it shows" gap: the generator is no better than copying.

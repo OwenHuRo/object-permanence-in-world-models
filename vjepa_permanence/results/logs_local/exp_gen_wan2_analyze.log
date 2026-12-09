@@ -1,0 +1,87 @@
+NVIDIA L40S, 46068 MiB
+args: exp_gen.py --phase analyze --nshards 6 --cache /insomnia001/depts/edu/users/au2327/permanence/results/gencache2 --max_train 600 --max_val 200 --vj_probes /insomnia001/depts/edu/users/au2327/permanence/results/probes_v2.pt --out /insomnia001/depts/edu/users/au2327/permanence/results/exp_gen_wan2.json
+train items 600 kept (size filter) 600
+val items 97 kept (size filter) 97
+probe real_l10_s0.6
+    pos_weight 50.0
+    ep 0 loss 8.0637
+    ep 1 loss 2.2404
+    ep 2 loss 1.4047
+    ep 3 loss 1.2231
+    ep 4 loss 1.1380
+    ep 5 loss 1.0923
+    ep 6 loss 1.0648
+    ep 7 loss 1.0488
+    ep 8 loss 1.0407
+    ep 9 loss 1.0379
+    threshold +1.25  train-visible IoU 0.349
+real_l10_s0.6 visible [0.2613740174459952, 331] future-hidden [0.019154495462986094, 212] [0.06132075471698113, 212]
+probe real_l20_s0.3
+    pos_weight 50.0
+    ep 0 loss 11.0352
+    ep 1 loss 2.2286
+    ep 2 loss 1.5566
+    ep 3 loss 1.4050
+    ep 4 loss 1.3464
+    ep 5 loss 1.3141
+    ep 6 loss 1.2915
+    ep 7 loss 1.2787
+    ep 8 loss 1.2725
+    ep 9 loss 1.2696
+    threshold +1.25  train-visible IoU 0.241
+real_l20_s0.3 visible [0.20938759874777582, 331] future-hidden [0.02156596110896471, 212] [0.05660377358490566, 212]
+probe real_l20_s0.6
+    pos_weight 50.0
+    ep 0 loss 10.3059
+    ep 1 loss 2.3621
+    ep 2 loss 1.5633
+    ep 3 loss 1.3860
+    ep 4 loss 1.3178
+    ep 5 loss 1.2756
+    ep 6 loss 1.2536
+    ep 7 loss 1.2394
+    ep 8 loss 1.2324
+    ep 9 loss 1.2306
+    threshold +1.25  train-visible IoU 0.257
+real_l20_s0.6 visible [0.22790281999901252, 331] future-hidden [0.019786646053687018, 212] [0.05660377358490566, 212]
+probe real_l28_s0.6
+    pos_weight 50.0
+    ep 0 loss 11.5260
+    ep 1 loss 2.2438
+    ep 2 loss 1.7086
+    ep 3 loss 1.5473
+    ep 4 loss 1.4786
+    ep 5 loss 1.4471
+    ep 6 loss 1.4264
+    ep 7 loss 1.4141
+    ep 8 loss 1.4059
+    ep 9 loss 1.4013
+    threshold +1.25  train-visible IoU 0.177
+real_l28_s0.6 visible [0.1502510928710658, 331] future-hidden [0.023395930265322468, 212] [0.05188679245283019, 212]
+probe gen
+    pos_weight 50.0
+    ep 0 loss 8.9371
+    ep 1 loss 2.0867
+    ep 2 loss 1.5334
+    ep 3 loss 1.4242
+    ep 4 loss 1.3745
+    ep 5 loss 1.3491
+    ep 6 loss 1.3280
+    ep 7 loss 1.3121
+    ep 8 loss 1.3019
+    ep 9 loss 1.3023
+    threshold +1.25  train-visible IoU 0.235
+gen visible [0.19138407903889426, 331] future-hidden [0.02943726725006511, 212] [0.07075471698113207, 212]
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/587 [00:00<?, ?it/s]Loading weights:   2%|▏         | 14/587 [00:00<00:06, 82.21it/s]Loading weights:   7%|▋         | 40/587 [00:00<00:03, 158.58it/s]Loading weights:  10%|▉         | 58/587 [00:00<00:04, 128.84it/s]Loading weights:  12%|█▏        | 73/587 [00:00<00:04, 110.18it/s]Loading weights:  15%|█▍        | 86/587 [00:00<00:05, 92.72it/s] Loading weights:  17%|█▋        | 97/587 [00:00<00:05, 87.07it/s]Loading weights:  18%|█▊        | 108/587 [00:01<00:06, 79.58it/s]Loading weights:  21%|██        | 124/587 [00:01<00:04, 93.52it/s]Loading weights:  24%|██▍       | 140/587 [00:01<00:05, 84.84it/s]Loading weights:  27%|██▋       | 156/587 [00:01<00:04, 96.48it/s]Loading weights:  29%|██▉       | 172/587 [00:01<00:04, 95.44it/s]Loading weights:  32%|███▏      | 188/587 [00:01<00:04, 96.72it/s]Loading weights:  35%|███▍      | 204/587 [00:02<00:04, 92.46it/s]Loading weights:  37%|███▋      | 220/587 [00:02<00:03, 93.57it/s]Loading weights:  40%|████      | 236/587 [00:02<00:03, 88.78it/s]Loading weights:  43%|████▎     | 252/587 [00:02<00:03, 95.61it/s]Loading weights:  46%|████▌     | 268/587 [00:02<00:03, 80.10it/s]Loading weights:  48%|████▊     | 284/587 [00:03<00:03, 92.71it/s]Loading weights:  51%|█████     | 300/587 [00:03<00:03, 87.19it/s]Loading weights:  54%|█████▍    | 316/587 [00:03<00:02, 94.13it/s]Loading weights:  57%|█████▋    | 332/587 [00:03<00:02, 88.17it/s]Loading weights:  59%|█████▉    | 348/587 [00:03<00:02, 91.88it/s]Loading weights:  62%|██████▏   | 364/587 [00:03<00:02, 86.64it/s]Loading weights:  65%|██████▍   | 380/587 [00:04<00:02, 98.44it/s]Loading weights:  79%|███████▉  | 463/587 [00:04<00:00, 249.38it/s]Loading weights:  90%|█████████ | 529/587 [00:04<00:00, 339.29it/s]Loading weights: 100%|██████████| 587/587 [00:04<00:00, 135.56it/s]
+knows_real_l10_s0.6    future-hidden iou [0.019154495462986094, 212]  hit [0.06132075471698113, 212]
+knows_real_l20_s0.3    future-hidden iou [0.02156596110896471, 212]  hit [0.05660377358490566, 212]
+knows_real_l20_s0.6    future-hidden iou [0.019786646053687018, 212]  hit [0.05660377358490566, 212]
+knows_real_l28_s0.6    future-hidden iou [0.023395930265322468, 212]  hit [0.05188679245283019, 212]
+knows_gen              future-hidden iou [0.02943726725006511, 212]  hit [0.07075471698113207, 212]
+latent_copy_forward    future-hidden iou [0.07673934355975603, 212]  hit [0.1650943396226415, 212]
+latent_chance          future-hidden iou [0.0, 212]  hit [0.016011939858490566, 212]
+shows_gen              future-hidden iou [0.03509724307893577, 211]  hit [0.11848341232227488, 211]
+shows_real             future-hidden iou [0.02336348088731839, 211]  hit [0.13744075829383887, 211]
+shows_copy_forward     future-hidden iou [0.06117233963268345, 211]  hit [0.11374407582938388, 211]
+shows_chance           future-hidden iou [0.0, 211]  hit [0.016013773696682464, 211]

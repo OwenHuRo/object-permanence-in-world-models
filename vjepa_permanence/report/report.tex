@@ -44,7 +44,7 @@ On TCOW's synthetic occlusion videos, V-JEPA~2 localises hidden objects about $1
 but no better than the controls; once the object is fully hidden, the frozen encoder is below copy-forward.
 The predictor does worse still: its forecasts lose even \emph{visible} objects, and on real videos it
 re-finds a reappearing object less well than a copy of the old mask.
-The generator's internal activations and its generated frames both lose the object.
+The generator does no better than copying the last visible mask, either in its internal activations or in its generated frames.
 We then propose a permanence-regularised fine-tuning of the predictor alone,
 with a frozen encoder probe as teacher.
 Over three seeds, it raises the hidden-object hit rate of a freshly fitted probe from 0.17 (prediction-only fine-tuning)
@@ -72,8 +72,8 @@ non-temporal shortcuts explain?
 (i) A query-conditioned amodal probe with calibrated decisions and a \hit{} metric that stays meaningful
 for small objects, plus three controls that separate permanence from non-temporal shortcuts (\S\ref{sec:probe}).
 (ii) A careful negative result for frozen models: V-JEPA~2's hidden-object signal does not exceed
-non-temporal controls, its predictor degrades object identity, and a diffusion generator loses the object
-both internally and in its output (\S\ref{sec:frozen},~\ref{sec:gen}).
+non-temporal controls, its predictor degrades object identity, and a diffusion generator is no better than
+copy-forward either internally or in its output (\S\ref{sec:frozen},~\ref{sec:gen}).
 (iii) Permanence-regularised predictor fine-tuning, which roughly doubles hidden-object localisation
 over a prediction-only fine-tuning baseline, and an ablation showing that supervising \emph{all} future
 tokens works better than supervising only hidden ones (\S\ref{sec:ft}).
@@ -252,42 +252,45 @@ Figure~\ref{fig:gen} shows typical Wan-VACE continuations. The context is respec
 motion stops and nearby objects deform.
 Table~\ref{tab:gen} compares probes on DiT activations (\emph{knows}) with the V-JEPA~2 encoder probe
 applied to generated vs.\ real frames (\emph{shows}).
-\pending{(Current numbers: 91 train / 36 val clips after the size filter. A 600/200-clip run is in progress.)}
-No DiT layer or noise level localises hidden objects above the latent copy-forward baseline
-(best \hit{} 0.051 vs 0.215).
-On the output side, the encoder probe finds the target in generated frames far less often than in the
-real future frames: visible 0.18 vs 0.36, hidden 0.05 vs 0.14.
-In this generator, then, the hidden object is lost both inside the model and in the generated video.
-We see no ``knows more than it shows'' gap. With this sample size, though, that is a weak negative result.
+Probes are trained on 600 clips and evaluated on 97 held-out clips (212 hidden future tokens).
+\emph{Knows.} DiT probes localise \emph{visible} future objects well (up to 0.46 \hit{}), yet no layer or noise
+level finds hidden ones: the best is 0.071 [0.03, 0.12], below the latent copy-forward baseline (0.165)
+and only about $4\times$ chance. The object's position is not linearly decodable from the activations once it is hidden.
+\emph{Shows.} On hidden tokens, the encoder probe does about as well on generated frames as on the
+real future (0.118 vs 0.137; paired difference $-0.02$ [$-0.09$, 0.05]); both are at copy-forward level (0.114).
+Since the readout on real frames is itself no better than copy-forward, ``shows'' is bounded by the readout,
+not by the generator. On visible tokens, generated frames do lose ground (0.25 vs 0.35).
+We find no ``knows more than it shows'' gap: the generator is no better than copying, internally or in its output
+(a 36-clip pilot that suggested a larger output-side loss did not replicate).
 
 \textbf{A worked reappearance example.} Figure~\ref{fig:owen} (right) follows one carton through an
 8-frame occlusion at 12\,fps and $384{\times}288$.
 The frozen Wan VAE reconstructs the real clip faithfully, so the decoder is not the bottleneck.
-Even after watching the whole occlusion (A1), the generator never brings the carton back: its location stays empty through
-frame 35. Starting from before the occlusion (B), the scene itself drifts.
-Only when every real frame up to $t{-}1$ is given (A2) does the carton reappear, and only once the real frames already
-show part of it. That is copying from the context, not permanence.
-An off-the-shelf visible-object tracker (SAM~2.1 prompted at frame 0) also loses the target on the \emph{real} clip
-after the occlusion, which is why we read out generated frames with our amodal probe instead.
+After watching the whole occlusion (A1), the generator never brings the carton back; from before it (B), the scene drifts.
+Only with every real frame up to $t{-}1$ (A2) does the carton reappear, once real frames already show part of it:
+copying, not permanence. SAM~2.1, prompted at frame 0, loses the target even on the \emph{real} clip, which is why we
+read out generated frames with our amodal probe.
 
 \begin{table}[t]
 \centering\small
 \caption{Wan2.1-VACE knows vs.\ shows (Kubric val, future frames, \hit{}). Knows: probes on DiT activations.
 Shows: frozen V-JEPA~2 encoder probe run on generated vs.\ real frames.
-\pending{36 val clips; being re-run with 200.}}
+600 train / 97 val clips; brackets are 95\% clip-bootstrap CIs. Token counts (visible/hidden/strict): 61/212/114 (knows), 63/211/111 (shows).}
 \label{tab:gen}
 \begin{tabular}{llccc}
 \toprule
 & Features & Visible & Hidden & Strictly hidden\\
 \midrule
-\multirow{3}{*}{Knows} & real latents, $\ell{=}20$, $\sigma{=}0.3$ & 0.143 & 0.038 & 0.081\\
-& real latents, $\ell{=}28$, $\sigma{=}0.6$ & 0.143 & 0.051 & 0.081\\
-& during generation, $\ell{=}20$ & 0.071 & 0.051 & 0.054\\
-& \emph{latent copy-forward} & 0.893 & 0.215 & 0.189\\
+\multirow{4}{*}{Knows} & real latents, $\ell{=}10$, $\sigma{=}0.6$ & 0.459 & 0.061 {\scriptsize[.02,.11]} & 0.035\\
+& real latents, $\ell{=}20$, $\sigma{=}0.3$ & 0.393 & 0.057 {\scriptsize[.02,.09]} & 0.035\\
+& during generation, $\ell{=}20$ & 0.164 & 0.071 {\scriptsize[.03,.12]} & 0.061\\
+& \emph{latent copy-forward} & 0.885 & 0.165 & 0.123\\
 \midrule
-\multirow{2}{*}{Shows} & generated frames & 0.179 & 0.051 & 0.031\\
-& real frames (upper bound) & 0.357 & 0.139 & 0.094\\
-& \emph{copy-forward} & 0.893 & 0.127 & 0.125\\
+\multirow{3}{*}{Shows} & generated frames & 0.254 & 0.118 {\scriptsize[.07,.17]} & 0.072\\
+& real frames (reference) & 0.349 & 0.137 {\scriptsize[.08,.20]} & 0.063\\
+& \emph{copy-forward} & 0.937 & 0.114 & 0.090\\
+\midrule
+& \emph{chance} & 0.012 & 0.016 & 0.014\\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -375,8 +378,6 @@ On Rubric (Table~\ref{tab:real}; seed-0 predictors), all fine-tuned predictors r
 the frozen one. The best is vanilla fine-tuning (0.48), which is the only readout above copy-forward;
 the permanence variants reach 0.42, and the intervals overlap.
 At reappearance every predictor stays near IoU 0.05, a quarter of the encoder's 0.18.
-So the permanence term repairs the predictor \emph{in distribution}, but on real video it is no better than
-prediction-only fine-tuning.
 Three gaps plausibly explain this. Kubric clips span 2.7\,s at a fixed frame rate, whereas Rubric
 clips are resampled from occlusions lasting several seconds. Real occluders (cups, hands, containers) look
 nothing like Kubric's random objects. And the fresh probe is itself fit on synthetic features.
@@ -385,16 +386,16 @@ nothing like Kubric's random objects. And the fresh probe is itself fit on synth
 \section{Discussion and limitations}
 \textbf{What we can claim.}
 (1)~For frozen V-JEPA~2, spatial permanence signals are real but are explained by non-temporal cues;
-the gap is largest in the predictor, whose forecasts lose object identity even for visible objects.
+the gap is largest in the predictor, whose forecasts lose object identity even for visible objects,
+and Wan2.1-VACE is no better than copy-forward.
 (2)~Supervising the predictor through a frozen encoder probe produces forecasts in which a
 \emph{freshly trained} probe finds hidden objects about twice as often. On synthetic data this is the only
 intervention that beats copy-forward, but it does not yet transfer to real videos.
 \textbf{Limitations.}
-Fine-tuning and the main evaluation use synthetic Kubric clips, and the permanence gain does not
-transfer zero-shot to real videos (Table~\ref{tab:real}). Closing this gap probably needs real
-occlusion clips with amodal labels, for example from TAO-Amodal~\cite{taoamodal}, in the fine-tuning mix.
+Closing the sim-to-real gap probably needs real occlusion clips with amodal labels, e.g.\ from
+TAO-Amodal~\cite{taoamodal}, in the fine-tuning mix.
 The clips are short (8 tokens, about 2.7\,s), so long occlusions are under-sampled (Fig.~\ref{fig:age}).
-The diffusion analysis uses a small 1.3B generator and few clips; a larger model may behave differently.
+The diffusion analysis uses a small 1.3B generator and 97 validation clips; a larger model may behave differently.
 We did not run the original curriculum of~\cite{tinp} or a TCOW tracker; our vanilla baseline matches
 their predictor-only setting on our data.
 \hit{} is a coarse metric at $16{\times}16$ resolution. IoU, reported alongside, is low for every
