@@ -220,30 +220,31 @@ This matches the ``tracking is not permanence'' finding of~\cite{tinp}, now meas
 
 \textbf{Real videos (zero-shot).} We apply the Kubric-trained probes to Rubric (Table~\ref{tab:real}).
 For hidden targets, \hit{} counts whether the arg-max lands on the occluder or container hiding the target.
-The encoder (0.39) and predictor (0.38) are far above chance (0.12) but do not beat the query-location
-copy baseline (0.44).
-When the target \emph{reappears}, the encoder localises it with IoU 0.179, twice copy-forward (0.090).
-The frozen predictor gets 0.046, half of copy-forward: its forecast has lost the object.
+The encoder (0.40) and frozen predictor (0.37) are far above chance (0.10) but do not beat the query-location
+copy baseline (0.43).
+When the target \emph{reappears}, the encoder localises it with IoU 0.184, 1.5$\times$ copy-forward (0.121).
+The frozen predictor gets 0.058, half of copy-forward: its forecast has lost the object.
 
 \begin{table}[t]
 \centering\small
 \caption{Zero-shot transfer to TCOW Rubric real videos (92 videos, future tokens). Hidden: \hit{} on the
-occluder/container (104 keyframes). Reappear: IoU with the target mask (62 keyframes).
-Brackets: 95\% bootstrap over videos. Predictor rows use the probe fit on that predictor's Kubric features.}
+occluder/container (157 tokens). Reappear: IoU with the target mask (73 tokens).
+Brackets: 95\% bootstrap over videos. Fine-tuned rows: mean of three seeds (bootstrap on seed-averaged
+values); each uses the probe fit on that predictor's Kubric features.}
 \label{tab:real}
 \begin{tabular}{lcc}
 \toprule
 Readout & Hidden \hit{} & Reappear IoU\\
 \midrule
-Encoder (full clip) & 0.385 {\scriptsize[0.28, 0.50]} & \textbf{0.179} {\scriptsize[0.13, 0.23]}\\
-Encoder, single chunk & 0.337 & 0.181\\
-Predictor (frozen) & 0.375 {\scriptsize[0.28, 0.48]} & 0.046 {\scriptsize[0.02, 0.08]}\\
-Predictor + vanilla FT & \textbf{0.481} {\scriptsize[0.38, 0.59]} & 0.051\\
-Predictor + perm FT (ours) & 0.423 {\scriptsize[0.32, 0.53]} & 0.053\\
-Predictor + perm-all FT & 0.423 {\scriptsize[0.31, 0.54]} & 0.044\\
+Encoder (full clip) & 0.401 {\scriptsize[0.33, 0.48]} & \textbf{0.184} {\scriptsize[0.13, 0.25]}\\
+Encoder, single chunk & 0.395 & 0.171\\
+Predictor (frozen) & 0.369 {\scriptsize[0.29, 0.45]} & 0.058 {\scriptsize[0.03, 0.09]}\\
+Predictor + vanilla FT & \textbf{0.461} {\scriptsize[0.40, 0.53]} & 0.064\\
+Predictor + perm FT (ours) & 0.425 {\scriptsize[0.35, 0.50]} & 0.069\\
+Predictor + perm-all FT & 0.406 {\scriptsize[0.34, 0.48]} & 0.067\\
 \midrule
-Copy query location / mask & 0.442 & 0.090\\
-Chance (occluder area) & 0.121 & --\\
+Copy query location / mask & 0.427 & 0.121\\
+Chance (occluder area) & 0.104 & --\\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -383,10 +384,13 @@ so the term trades some forecast fidelity for tracking.
 
 
 \textbf{Transfer to real videos: the gain does not carry over.}
-On Rubric (Table~\ref{tab:real}; seed-0 predictors), all fine-tuned predictors re-find occluded targets more often than
-the frozen one. The best is vanilla fine-tuning (0.48), which is the only readout above copy-forward;
-the permanence variants reach 0.42, and the intervals overlap.
-At reappearance every predictor stays near IoU 0.05, a quarter of the encoder's 0.18.
+On Rubric (Table~\ref{tab:real}; three seeds per mode), every fine-tuned predictor re-finds occluded targets more
+often than the frozen one (vanilla $+0.09$ [0.01, 0.18] over frozen, paired bootstrap over videos).
+Vanilla fine-tuning is best (0.461; per seed 0.49/0.44/0.45) and the only readout above copy-forward;
+ours reaches 0.425 (0.44/0.42/0.41) and perm-all 0.406. Ours $-$ vanilla is $-0.036$ [$-0.09$, 0.02]
+and perm-all $-$ vanilla $-0.055$ [$-0.10$, $-0.01$]: on real video the permanence term does not help,
+and applying it to all tokens slightly hurts.
+At reappearance every predictor stays near IoU 0.06, a third of the encoder's 0.18.
 Three gaps plausibly explain this. Kubric clips span 2.7\,s at a fixed frame rate, whereas Rubric
 clips are resampled from occlusions lasting several seconds. Real occluders (cups, hands, containers) look
 nothing like Kubric's random objects. And the fresh probe is itself fit on synthetic features.
