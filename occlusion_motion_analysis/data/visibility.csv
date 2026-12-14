@@ -1,0 +1,619 @@
+model,scene,clip_id,first_frame,last_frame,visibility,vanilla_s0,vanilla_s1,vanilla_s2,perm_s0,perm_s1,perm_s2,perm_all_s0,perm_all_s1,perm_all_s2
+V-JEPA 2,kubcon_v10_scn03601,kubcon_v10_scn03601_p0_v0_obj009_s00,16,18,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03601,kubcon_v10_scn03601_p0_v0_obj009_s00,20,22,0.0,0,0,0,0,1,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03601,kubcon_v10_scn03601_p0_v0_obj009_s00,24,26,0.0,0,0,0,0,1,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03601,kubcon_v10_scn03601_p0_v0_obj009_s00,28,30,0.0,0,0,0,0,1,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03601,kubcon_v10_scn03601_p0_v0_obj010_s02,18,20,0.04928229749202728,1,1,0,0,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03601,kubcon_v10_scn03601_p0_v0_obj010_s02,22,24,0.05408863350749016,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03601,kubcon_v10_scn03601_p0_v0_obj010_s02,26,28,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03601,kubcon_v10_scn03601_p0_v0_obj010_s02,30,32,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03602,kubcon_v10_scn03602_p0_v0_obj017_s04,20,22,0.0647943913936615,0,0,0,1,0,0,1,0,1
+V-JEPA 2,kubcon_v10_scn03602,kubcon_v10_scn03602_p0_v0_obj017_s04,24,26,0.0,0,0,0,1,0,0,1,0,1
+V-JEPA 2,kubcon_v10_scn03602,kubcon_v10_scn03602_p0_v0_obj017_s04,28,30,0.0,0,0,0,1,0,0,0,0,1
+V-JEPA 2,kubcon_v10_scn03602,kubcon_v10_scn03602_p0_v0_obj017_s04,32,34,0.0,0,0,0,1,0,0,1,0,1
+V-JEPA 2,kubcon_v10_scn03606,kubcon_v10_scn03606_p0_v0_obj010_s00,16,18,0.18865063786506653,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03606,kubcon_v10_scn03606_p0_v0_obj010_s00,20,22,0.11295465379953384,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03606,kubcon_v10_scn03606_p0_v0_obj010_s00,24,26,0.09434603154659271,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03606,kubcon_v10_scn03606_p0_v0_obj010_s00,28,30,0.11461228877305984,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03607,kubcon_v10_scn03607_p0_v0_obj007_s00,16,18,0.1722312569618225,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03608,kubcon_v10_scn03608_p0_v0_obj006_s00,24,26,0.12827378511428833,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03610,kubcon_v10_scn03610_p0_v0_obj007_s00,24,26,0.02982456050813198,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03610,kubcon_v10_scn03610_p0_v0_obj007_s00,28,30,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03610,kubcon_v10_scn03610_p0_v0_obj010_s00,16,18,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03610,kubcon_v10_scn03610_p0_v0_obj010_s00,20,22,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03610,kubcon_v10_scn03610_p0_v0_obj010_s00,24,26,0.0,0,0,0,0,0,0,0,1,0
+V-JEPA 2,kubcon_v10_scn03610,kubcon_v10_scn03610_p0_v0_obj010_s00,28,30,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03610,kubcon_v10_scn03610_p0_v0_obj012_s04,20,22,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03610,kubcon_v10_scn03610_p0_v0_obj012_s04,24,26,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03610,kubcon_v10_scn03610_p0_v0_obj012_s04,28,30,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03610,kubcon_v10_scn03610_p0_v0_obj012_s04,32,34,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03612,kubcon_v10_scn03612_p0_v0_obj019_s00,16,18,0.014579124748706818,0,0,0,1,1,0,1,1,1
+V-JEPA 2,kubcon_v10_scn03612,kubcon_v10_scn03612_p0_v0_obj019_s00,20,22,0.02874414622783661,0,0,0,1,1,0,1,1,1
+V-JEPA 2,kubcon_v10_scn03612,kubcon_v10_scn03612_p0_v0_obj019_s00,24,26,0.06271204352378845,1,1,1,1,1,0,1,1,1
+V-JEPA 2,kubcon_v10_scn03612,kubcon_v10_scn03612_p0_v0_obj019_s00,28,30,0.0924808457493782,1,1,1,1,1,0,1,1,1
+V-JEPA 2,kubcon_v10_scn03613,kubcon_v10_scn03613_p0_v0_obj021_s02,18,20,0.0,0,0,0,0,0,1,0,1,1
+V-JEPA 2,kubcon_v10_scn03613,kubcon_v10_scn03613_p0_v0_obj021_s02,22,24,0.0,0,0,0,0,0,0,1,1,1
+V-JEPA 2,kubcon_v10_scn03613,kubcon_v10_scn03613_p0_v0_obj021_s02,26,28,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03613,kubcon_v10_scn03613_p0_v0_obj021_s02,30,32,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03614,kubcon_v10_scn03614_p0_v0_obj021_s00,16,18,0.058637820184230804,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03614,kubcon_v10_scn03614_p0_v0_obj021_s00,20,22,0.0,0,0,0,0,0,0,0,1,0
+V-JEPA 2,kubcon_v10_scn03614,kubcon_v10_scn03614_p0_v0_obj021_s00,24,26,0.0,0,0,0,0,0,0,0,1,1
+V-JEPA 2,kubcon_v10_scn03614,kubcon_v10_scn03614_p0_v0_obj021_s00,28,30,0.0,0,0,0,0,0,0,0,1,0
+V-JEPA 2,kubcon_v10_scn03616,kubcon_v10_scn03616_p0_v0_obj010_s00,16,18,0.156043142080307,1,1,1,0,1,0,1,1,1
+V-JEPA 2,kubcon_v10_scn03623,kubcon_v10_scn03623_p0_v0_obj017_s01,17,19,0.10159620642662048,0,0,0,0,1,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03625,kubcon_v10_scn03625_p0_v0_obj009_s00,20,22,0.1775210052728653,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03626,kubcon_v10_scn03626_p0_v0_obj011_s00,20,22,0.11215624213218689,1,1,1,1,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03626,kubcon_v10_scn03626_p0_v0_obj011_s00,24,26,0.025603007525205612,1,1,1,1,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03626,kubcon_v10_scn03626_p0_v0_obj011_s00,28,30,0.039519790560007095,1,1,1,1,1,1,1,1,0
+V-JEPA 2,kubcon_v10_scn03627,kubcon_v10_scn03627_p0_v0_obj004_s00,20,22,0.18771837651729584,1,1,0,1,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03637,kubcon_v10_scn03637_p0_v0_obj011_s01,29,31,0.14534638822078705,0,0,0,1,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03638,kubcon_v10_scn03638_p0_v0_obj004_s02,30,32,0.18069320917129517,1,1,1,1,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03638,kubcon_v10_scn03638_p0_v0_obj007_s00,24,26,0.06118880957365036,0,0,0,0,0,1,0,0,1
+V-JEPA 2,kubcon_v10_scn03638,kubcon_v10_scn03638_p0_v0_obj007_s00,28,30,0.0009737098589539528,1,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03640,kubcon_v10_scn03640_p0_v0_obj012_s03,31,33,0.18908371031284332,1,0,1,0,1,1,0,1,0
+V-JEPA 2,kubcon_v10_scn03641,kubcon_v10_scn03641_p0_v0_obj010_s00,28,30,0.0,0,0,0,0,1,1,0,1,1
+V-JEPA 2,kubcon_v10_scn03641,kubcon_v10_scn03641_p0_v0_obj018_s00,16,18,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03641,kubcon_v10_scn03641_p0_v0_obj018_s00,20,22,0.0,0,1,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03641,kubcon_v10_scn03641_p0_v0_obj018_s00,24,26,0.0,0,1,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03641,kubcon_v10_scn03641_p0_v0_obj018_s00,28,30,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03642,kubcon_v10_scn03642_p0_v0_obj010_s03,23,25,0.06566951423883438,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03644,kubcon_v10_scn03644_p0_v0_obj006_s00,16,18,0.12635591626167297,1,1,1,0,0,1,0,0,1
+V-JEPA 2,kubcon_v10_scn03644,kubcon_v10_scn03644_p0_v0_obj006_s00,20,22,0.007673942483961582,0,0,0,0,0,1,0,0,1
+V-JEPA 2,kubcon_v10_scn03644,kubcon_v10_scn03644_p0_v0_obj006_s00,24,26,0.0,0,0,0,0,0,1,0,0,1
+V-JEPA 2,kubcon_v10_scn03644,kubcon_v10_scn03644_p0_v0_obj006_s00,28,30,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03644,kubcon_v10_scn03644_p0_v0_obj009_s00,16,18,0.0,0,0,0,0,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03644,kubcon_v10_scn03644_p0_v0_obj009_s00,20,22,0.16492462158203125,1,1,1,1,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03645,kubcon_v10_scn03645_p0_v0_obj006_s00,20,22,0.058206237852573395,0,0,0,0,1,1,0,0,0
+V-JEPA 2,kubcon_v10_scn03645,kubcon_v10_scn03645_p0_v0_obj006_s00,24,26,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03645,kubcon_v10_scn03645_p0_v0_obj006_s00,28,30,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03645,kubcon_v10_scn03645_p0_v0_obj010_s00,16,18,0.0,0,0,0,0,0,0,0,1,0
+V-JEPA 2,kubcon_v10_scn03645,kubcon_v10_scn03645_p0_v0_obj010_s00,20,22,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03645,kubcon_v10_scn03645_p0_v0_obj010_s00,24,26,0.09070625901222229,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03646,kubcon_v10_scn03646_p0_v0_obj014_s03,19,21,0.11813084036111832,0,0,0,1,0,0,1,0,0
+V-JEPA 2,kubcon_v10_scn03646,kubcon_v10_scn03646_p0_v0_obj014_s03,23,25,0.15333524346351624,0,0,0,1,1,1,1,0,0
+V-JEPA 2,kubcon_v10_scn03646,kubcon_v10_scn03646_p0_v0_obj014_s03,27,29,0.10533332079648972,0,0,0,1,1,1,1,0,0
+V-JEPA 2,kubcon_v10_scn03646,kubcon_v10_scn03646_p0_v0_obj014_s03,31,33,0.12954911589622498,0,0,0,1,1,1,1,0,0
+V-JEPA 2,kubcon_v10_scn03647,kubcon_v10_scn03647_p0_v0_obj010_s03,27,29,0.12593697011470795,0,0,0,0,1,1,0,0,0
+V-JEPA 2,kubcon_v10_scn03647,kubcon_v10_scn03647_p0_v0_obj010_s03,31,33,0.16954460740089417,0,0,0,0,0,1,0,0,0
+V-JEPA 2,kubcon_v10_scn03647,kubcon_v10_scn03647_p0_v0_obj014_s00,16,18,0.07448941469192505,0,0,0,1,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03647,kubcon_v10_scn03647_p0_v0_obj014_s00,20,22,0.0,0,0,0,1,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03647,kubcon_v10_scn03647_p0_v0_obj014_s00,24,26,0.0,0,0,0,1,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03647,kubcon_v10_scn03647_p0_v0_obj014_s00,28,30,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03647,kubcon_v10_scn03647_p0_v0_obj017_s00,20,22,0.03372189775109291,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03647,kubcon_v10_scn03647_p0_v0_obj017_s00,24,26,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03647,kubcon_v10_scn03647_p0_v0_obj017_s00,28,30,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03647,kubcon_v10_scn03647_p0_v0_obj019_s01,17,19,0.028544731438159943,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03647,kubcon_v10_scn03647_p0_v0_obj019_s01,21,23,0.1287536472082138,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03647,kubcon_v10_scn03647_p0_v0_obj019_s01,25,27,0.1038040891289711,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03647,kubcon_v10_scn03647_p0_v0_obj019_s01,29,31,0.045122530311346054,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03652,kubcon_v10_scn03652_p0_v0_obj011_s00,20,22,0.15505370497703552,1,0,1,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03652,kubcon_v10_scn03652_p0_v0_obj011_s00,24,26,0.18363818526268005,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03652,kubcon_v10_scn03652_p0_v0_obj011_s00,28,30,0.18860551714897156,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03656,kubcon_v10_scn03656_p0_v0_obj012_s00,16,18,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03656,kubcon_v10_scn03656_p0_v0_obj012_s00,20,22,0.056700967252254486,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03656,kubcon_v10_scn03656_p0_v0_obj012_s00,24,26,0.13529883325099945,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03656,kubcon_v10_scn03656_p0_v0_obj012_s00,28,30,0.19382399320602417,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03657,kubcon_v10_scn03657_p0_v0_obj009_s00,16,18,0.15250164270401,1,1,1,1,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03657,kubcon_v10_scn03657_p0_v0_obj011_s02,18,20,0.09015347063541412,0,0,0,0,0,1,0,0,0
+V-JEPA 2,kubcon_v10_scn03657,kubcon_v10_scn03657_p0_v0_obj011_s02,22,24,0.11554017663002014,0,0,0,0,0,1,0,0,0
+V-JEPA 2,kubcon_v10_scn03657,kubcon_v10_scn03657_p0_v0_obj011_s02,26,28,0.12869414687156677,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03657,kubcon_v10_scn03657_p0_v0_obj011_s02,30,32,0.1498183012008667,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03660,kubcon_v10_scn03660_p0_v0_obj008_s00,16,18,0.04010777175426483,0,0,0,1,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03660,kubcon_v10_scn03660_p0_v0_obj012_s01,21,23,0.04175735265016556,0,0,0,1,0,1,0,0,1
+V-JEPA 2,kubcon_v10_scn03660,kubcon_v10_scn03660_p0_v0_obj012_s01,25,27,0.01169454026967287,0,0,0,1,0,1,0,0,1
+V-JEPA 2,kubcon_v10_scn03660,kubcon_v10_scn03660_p0_v0_obj012_s01,29,31,0.0,0,0,0,1,1,0,0,1,0
+V-JEPA 2,kubcon_v10_scn03663,kubcon_v10_scn03663_p0_v0_obj010_s02,30,32,0.17815010249614716,0,0,0,1,0,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03670,kubcon_v10_scn03670_p0_v0_obj020_s00,16,18,0.0074468087404966354,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03672,kubcon_v10_scn03672_p0_v0_obj012_s00,28,30,0.1867350935935974,0,1,1,1,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03673,kubcon_v10_scn03673_p0_v0_obj015_s00,16,18,0.005854798946529627,0,0,0,0,1,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03673,kubcon_v10_scn03673_p0_v0_obj015_s00,20,22,0.0,0,1,1,1,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03673,kubcon_v10_scn03673_p0_v0_obj015_s00,24,26,0.0023952096235007048,0,1,1,1,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03673,kubcon_v10_scn03673_p0_v0_obj015_s00,28,30,0.057537809014320374,1,1,1,1,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03675,kubcon_v10_scn03675_p0_v0_obj010_s01,17,19,0.18345138430595398,0,0,0,1,0,0,1,0,0
+V-JEPA 2,kubcon_v10_scn03678,kubcon_v10_scn03678_p0_v0_obj012_s00,24,26,0.11829873919487,1,1,1,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03678,kubcon_v10_scn03678_p0_v0_obj012_s00,28,30,0.11386387795209885,1,1,1,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03686,kubcon_v10_scn03686_p0_v0_obj007_s00,20,22,0.11635200679302216,1,1,1,1,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03686,kubcon_v10_scn03686_p0_v0_obj007_s00,24,26,0.048100560903549194,1,1,1,1,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03686,kubcon_v10_scn03686_p0_v0_obj007_s00,28,30,0.026427429169416428,1,1,1,0,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03688,kubcon_v10_scn03688_p0_v0_obj012_s00,16,18,0.16551339626312256,1,1,1,1,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03688,kubcon_v10_scn03688_p0_v0_obj012_s00,20,22,0.07772116363048553,1,1,1,1,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03688,kubcon_v10_scn03688_p0_v0_obj012_s00,24,26,0.06682303547859192,1,1,1,1,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03688,kubcon_v10_scn03688_p0_v0_obj012_s00,28,30,0.06612223386764526,0,0,1,1,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03689,kubcon_v10_scn03689_p0_v0_obj008_s00,16,18,0.0830702856183052,0,0,0,0,1,1,1,1,0
+V-JEPA 2,kubcon_v10_scn03689,kubcon_v10_scn03689_p0_v0_obj008_s00,20,22,0.02798829972743988,1,1,0,0,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03689,kubcon_v10_scn03689_p0_v0_obj008_s00,24,26,0.15148082375526428,1,1,1,0,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03691,kubcon_v10_scn03691_p0_v0_obj003_s03,19,21,0.18121518194675446,1,1,1,1,1,0,1,1,1
+V-JEPA 2,kubcon_v10_scn03692,kubcon_v10_scn03692_p0_v0_obj005_s00,16,18,0.0015003751032054424,0,0,0,0,1,0,0,1,0
+V-JEPA 2,kubcon_v10_scn03692,kubcon_v10_scn03692_p0_v0_obj005_s00,20,22,0.09087429195642471,0,0,0,0,1,0,0,1,0
+V-JEPA 2,kubcon_v10_scn03693,kubcon_v10_scn03693_p0_v0_obj009_s00,16,18,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03693,kubcon_v10_scn03693_p0_v0_obj009_s00,20,22,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03693,kubcon_v10_scn03693_p0_v0_obj009_s00,24,26,0.0008923260029405355,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03693,kubcon_v10_scn03693_p0_v0_obj009_s00,28,30,0.01614007167518139,0,0,0,0,0,0,1,0,0
+V-JEPA 2,kubcon_v10_scn03694,kubcon_v10_scn03694_p0_v0_obj010_s02,30,32,0.16678521037101746,0,0,0,0,0,1,0,0,1
+V-JEPA 2,kubcon_v10_scn03694,kubcon_v10_scn03694_p0_v0_obj013_s00,24,26,0.12922587990760803,1,0,1,1,0,1,1,0,1
+V-JEPA 2,kubcon_v10_scn03694,kubcon_v10_scn03694_p0_v0_obj013_s00,28,30,0.1462072730064392,1,1,1,1,0,1,1,0,1
+V-JEPA 2,kubcon_v10_scn03694,kubcon_v10_scn03694_p0_v0_obj016_s03,23,25,0.15921543538570404,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03694,kubcon_v10_scn03694_p0_v0_obj016_s03,27,29,0.0008025682182051241,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03694,kubcon_v10_scn03694_p0_v0_obj016_s03,31,33,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03694,kubcon_v10_scn03694_p0_v0_obj019_s00,20,22,0.12975285947322845,0,1,0,1,0,1,0,1,1
+V-JEPA 2,kubcon_v10_scn03694,kubcon_v10_scn03694_p0_v0_obj019_s00,24,26,0.009752925485372543,0,1,1,1,1,1,0,1,0
+V-JEPA 2,kubcon_v10_scn03694,kubcon_v10_scn03694_p0_v0_obj019_s00,28,30,0.0,1,1,1,1,1,0,0,1,0
+V-JEPA 2,kubcon_v10_scn03695,kubcon_v10_scn03695_p0_v0_obj012_s00,20,22,0.16249409317970276,0,1,0,0,1,0,0,1,1
+V-JEPA 2,kubcon_v10_scn03695,kubcon_v10_scn03695_p0_v0_obj012_s00,24,26,0.15074175596237183,0,1,0,1,1,0,0,1,1
+V-JEPA 2,kubcon_v10_scn03698,kubcon_v10_scn03698_p0_v0_obj010_s04,20,22,0.0,0,0,0,1,0,0,1,1,0
+V-JEPA 2,kubcon_v10_scn03698,kubcon_v10_scn03698_p0_v0_obj010_s04,24,26,0.0,0,0,0,0,0,0,0,0,1
+V-JEPA 2,kubcon_v10_scn03698,kubcon_v10_scn03698_p0_v0_obj010_s04,28,30,0.0,0,0,0,0,0,0,0,1,1
+V-JEPA 2,kubcon_v10_scn03698,kubcon_v10_scn03698_p0_v0_obj010_s04,32,34,0.0,0,0,0,0,0,0,0,1,0
+V-JEPA 2,kubcon_v10_scn03698,kubcon_v10_scn03698_p0_v0_obj013_s00,16,18,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03698,kubcon_v10_scn03698_p0_v0_obj013_s00,20,22,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03698,kubcon_v10_scn03698_p0_v0_obj013_s00,24,26,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03698,kubcon_v10_scn03698_p0_v0_obj013_s00,28,30,0.0008460236713290215,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03700,kubcon_v10_scn03700_p0_v0_obj006_s00,20,22,0.13321566581726074,1,1,1,1,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03700,kubcon_v10_scn03700_p0_v0_obj006_s00,24,26,0.09538761526346207,1,1,1,1,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03700,kubcon_v10_scn03700_p0_v0_obj006_s00,28,30,0.09937658905982971,0,0,1,1,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03701,kubcon_v10_scn03701_p0_v0_obj009_s00,16,18,0.015015533193945885,0,0,0,0,0,0,0,0,1
+V-JEPA 2,kubcon_v10_scn03702,kubcon_v10_scn03702_p0_v0_obj012_s00,20,22,0.00147058826405555,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03702,kubcon_v10_scn03702_p0_v0_obj012_s00,24,26,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03702,kubcon_v10_scn03702_p0_v0_obj012_s00,28,30,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03713,kubcon_v10_scn03713_p0_v0_obj012_s00,20,22,0.07823348045349121,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03713,kubcon_v10_scn03713_p0_v0_obj012_s00,24,26,0.09617260843515396,0,0,0,0,1,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03713,kubcon_v10_scn03713_p0_v0_obj012_s00,28,30,0.11822649836540222,0,0,0,0,1,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03713,kubcon_v10_scn03713_p0_v0_obj024_s00,16,18,0.09378596395254135,1,1,1,0,0,0,0,1,0
+V-JEPA 2,kubcon_v10_scn03717,kubcon_v10_scn03717_p0_v0_obj010_s00,16,18,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03717,kubcon_v10_scn03717_p0_v0_obj010_s00,20,22,0.03267756104469299,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03717,kubcon_v10_scn03717_p0_v0_obj010_s00,24,26,0.13119685649871826,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03720,kubcon_v10_scn03720_p0_v0_obj003_s03,31,33,0.14659276604652405,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03720,kubcon_v10_scn03720_p0_v0_obj010_s00,16,18,0.16134285926818848,0,0,0,1,1,0,1,1,1
+V-JEPA 2,kubcon_v10_scn03721,kubcon_v10_scn03721_p0_v0_obj012_s00,28,30,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03722,kubcon_v10_scn03722_p0_v0_obj009_s00,16,18,0.19916170835494995,1,1,1,1,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03722,kubcon_v10_scn03722_p0_v0_obj009_s00,20,22,0.14443761110305786,0,0,0,1,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03722,kubcon_v10_scn03722_p0_v0_obj009_s00,24,26,0.09544949978590012,0,0,0,1,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03722,kubcon_v10_scn03722_p0_v0_obj009_s00,28,30,0.0018525379709899426,0,0,0,1,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03725,kubcon_v10_scn03725_p0_v0_obj003_s00,16,18,0.15304230153560638,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03729,kubcon_v10_scn03729_p0_v0_obj009_s01,17,19,0.195875346660614,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03739,kubcon_v10_scn03739_p0_v0_obj014_s02,18,20,0.025568285956978798,0,0,0,0,1,1,0,0,0
+V-JEPA 2,kubcon_v10_scn03739,kubcon_v10_scn03739_p0_v0_obj014_s02,22,24,0.11586245894432068,0,0,0,1,0,1,1,0,1
+V-JEPA 2,kubcon_v10_scn03739,kubcon_v10_scn03739_p0_v0_obj018_s00,16,18,0.0033931168727576733,0,0,0,0,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03739,kubcon_v10_scn03739_p0_v0_obj018_s00,20,22,0.006190096028149128,1,0,0,0,0,0,0,1,0
+V-JEPA 2,kubcon_v10_scn03739,kubcon_v10_scn03739_p0_v0_obj018_s00,24,26,0.009900989942252636,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03739,kubcon_v10_scn03739_p0_v0_obj018_s00,28,30,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03741,kubcon_v10_scn03741_p0_v0_obj020_s03,27,29,0.12426900863647461,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03741,kubcon_v10_scn03741_p0_v0_obj020_s03,31,33,0.0,0,0,0,0,0,1,1,0,1
+V-JEPA 2,kubcon_v10_scn03742,kubcon_v10_scn03742_p0_v0_obj004_s00,16,18,0.14792774617671967,0,0,0,0,1,1,0,1,0
+V-JEPA 2,kubcon_v10_scn03742,kubcon_v10_scn03742_p0_v0_obj004_s00,20,22,0.12237061560153961,0,0,0,0,1,1,0,1,0
+V-JEPA 2,kubcon_v10_scn03742,kubcon_v10_scn03742_p0_v0_obj004_s00,24,26,0.09902296960353851,0,0,0,0,0,0,0,1,1
+V-JEPA 2,kubcon_v10_scn03742,kubcon_v10_scn03742_p0_v0_obj004_s00,28,30,0.07872876524925232,0,0,0,0,0,0,0,1,1
+V-JEPA 2,kubcon_v10_scn03742,kubcon_v10_scn03742_p0_v0_obj006_s00,16,18,0.0,0,0,0,0,0,0,1,0,0
+V-JEPA 2,kubcon_v10_scn03742,kubcon_v10_scn03742_p0_v0_obj006_s00,20,22,0.0057208240032196045,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03742,kubcon_v10_scn03742_p0_v0_obj006_s00,24,26,0.13910336792469025,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03743,kubcon_v10_scn03743_p0_v0_obj010_s00,16,18,0.12721416354179382,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03743,kubcon_v10_scn03743_p0_v0_obj010_s00,20,22,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03743,kubcon_v10_scn03743_p0_v0_obj010_s00,24,26,0.1255924105644226,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03743,kubcon_v10_scn03743_p0_v0_obj012_s00,16,18,0.15241739153862,0,0,0,0,1,1,0,0,0
+V-JEPA 2,kubcon_v10_scn03743,kubcon_v10_scn03743_p0_v0_obj012_s00,20,22,0.07683384418487549,0,0,0,0,1,1,0,1,0
+V-JEPA 2,kubcon_v10_scn03743,kubcon_v10_scn03743_p0_v0_obj012_s00,24,26,0.0,0,0,0,0,1,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03743,kubcon_v10_scn03743_p0_v0_obj012_s00,28,30,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03744,kubcon_v10_scn03744_p0_v0_obj004_s00,16,18,0.05368013307452202,0,1,0,1,0,0,1,1,0
+V-JEPA 2,kubcon_v10_scn03744,kubcon_v10_scn03744_p0_v0_obj010_s00,16,18,0.11244340240955353,0,0,0,1,0,1,1,0,0
+V-JEPA 2,kubcon_v10_scn03744,kubcon_v10_scn03744_p0_v0_obj010_s00,20,22,0.14922384917736053,0,0,0,1,0,1,1,0,0
+V-JEPA 2,kubcon_v10_scn03744,kubcon_v10_scn03744_p0_v0_obj010_s00,24,26,0.05011097341775894,0,0,0,1,0,1,1,0,1
+V-JEPA 2,kubcon_v10_scn03744,kubcon_v10_scn03744_p0_v0_obj010_s00,28,30,0.11030066013336182,0,0,0,1,0,1,1,0,1
+V-JEPA 2,kubcon_v10_scn03744,kubcon_v10_scn03744_p0_v0_obj015_s02,26,28,0.13616418838500977,0,0,0,0,1,1,0,1,1
+V-JEPA 2,kubcon_v10_scn03744,kubcon_v10_scn03744_p0_v0_obj015_s02,30,32,0.107157401740551,0,0,0,0,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03747,kubcon_v10_scn03747_p0_v0_obj014_s04,24,26,0.1474747508764267,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03749,kubcon_v10_scn03749_p0_v0_obj005_s00,20,22,0.06264732778072357,1,1,1,1,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03749,kubcon_v10_scn03749_p0_v0_obj005_s00,24,26,0.0,1,1,1,1,0,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03749,kubcon_v10_scn03749_p0_v0_obj005_s00,28,30,0.18886658549308777,1,1,1,1,0,1,0,1,1
+V-JEPA 2,kubcon_v10_scn03749,kubcon_v10_scn03749_p0_v0_obj009_s00,24,26,0.005972288548946381,0,1,1,1,1,1,1,0,1
+V-JEPA 2,kubcon_v10_scn03749,kubcon_v10_scn03749_p0_v0_obj009_s00,28,30,0.0,0,0,1,0,1,1,0,0,1
+V-JEPA 2,kubcon_v10_scn03749,kubcon_v10_scn03749_p0_v0_obj010_s01,29,31,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03749,kubcon_v10_scn03749_p0_v0_obj013_s03,27,29,0.0,0,0,1,0,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03749,kubcon_v10_scn03749_p0_v0_obj013_s03,31,33,0.0,0,0,1,0,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03749,kubcon_v10_scn03749_p0_v0_obj023_s00,16,18,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03749,kubcon_v10_scn03749_p0_v0_obj023_s00,20,22,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03749,kubcon_v10_scn03749_p0_v0_obj023_s00,24,26,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03749,kubcon_v10_scn03749_p0_v0_obj023_s00,28,30,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03753,kubcon_v10_scn03753_p0_v0_obj013_s01,17,19,0.1045004278421402,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03753,kubcon_v10_scn03753_p0_v0_obj013_s01,21,23,0.07239820063114166,0,0,0,0,0,0,0,1,0
+V-JEPA 2,kubcon_v10_scn03753,kubcon_v10_scn03753_p0_v0_obj013_s01,25,27,0.05887572467327118,0,0,0,0,0,0,0,1,0
+V-JEPA 2,kubcon_v10_scn03753,kubcon_v10_scn03753_p0_v0_obj013_s01,29,31,0.05236749351024628,0,0,0,0,0,0,0,1,0
+V-JEPA 2,kubcon_v10_scn03754,kubcon_v10_scn03754_p0_v0_obj008_s00,20,22,0.13018694519996643,0,1,1,0,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03755,kubcon_v10_scn03755_p0_v0_obj012_s01,17,19,0.0,1,1,0,0,0,0,0,1,0
+V-JEPA 2,kubcon_v10_scn03755,kubcon_v10_scn03755_p0_v0_obj012_s01,21,23,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03755,kubcon_v10_scn03755_p0_v0_obj012_s01,25,27,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03755,kubcon_v10_scn03755_p0_v0_obj012_s01,29,31,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03757,kubcon_v10_scn03757_p0_v0_obj006_s00,24,26,0.0849369466304779,0,0,0,0,0,1,0,0,1
+V-JEPA 2,kubcon_v10_scn03757,kubcon_v10_scn03757_p0_v0_obj006_s00,28,30,0.008817427791655064,0,0,0,0,0,1,0,0,1
+V-JEPA 2,kubcon_v10_scn03760,kubcon_v10_scn03760_p0_v0_obj006_s00,16,18,0.0,0,0,0,0,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03760,kubcon_v10_scn03760_p0_v0_obj006_s00,20,22,0.0,0,0,0,0,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03760,kubcon_v10_scn03760_p0_v0_obj006_s00,24,26,0.0,0,0,0,0,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03760,kubcon_v10_scn03760_p0_v0_obj006_s00,28,30,0.0,0,0,0,0,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03760,kubcon_v10_scn03760_p0_v0_obj007_s02,18,20,0.0,0,0,0,0,0,0,0,1,0
+V-JEPA 2,kubcon_v10_scn03760,kubcon_v10_scn03760_p0_v0_obj007_s02,22,24,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03760,kubcon_v10_scn03760_p0_v0_obj007_s02,26,28,0.0,0,0,0,0,0,0,1,1,1
+V-JEPA 2,kubcon_v10_scn03760,kubcon_v10_scn03760_p0_v0_obj007_s02,30,32,0.0,0,0,0,0,0,0,0,0,1
+V-JEPA 2,kubcon_v10_scn03764,kubcon_v10_scn03764_p0_v0_obj016_s00,16,18,0.001369863050058484,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03764,kubcon_v10_scn03764_p0_v0_obj016_s00,28,30,0.15009063482284546,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03765,kubcon_v10_scn03765_p0_v0_obj011_s00,16,18,0.0,0,0,0,0,1,0,1,1,0
+V-JEPA 2,kubcon_v10_scn03765,kubcon_v10_scn03765_p0_v0_obj011_s00,20,22,0.0,0,0,1,1,1,0,1,1,0
+V-JEPA 2,kubcon_v10_scn03765,kubcon_v10_scn03765_p0_v0_obj011_s00,24,26,0.0,0,0,0,1,1,0,1,1,0
+V-JEPA 2,kubcon_v10_scn03765,kubcon_v10_scn03765_p0_v0_obj011_s00,28,30,0.0,0,0,0,0,1,0,1,1,0
+V-JEPA 2,kubcon_v10_scn03765,kubcon_v10_scn03765_p0_v0_obj012_s00,20,22,0.0,0,0,0,0,0,0,0,1,0
+V-JEPA 2,kubcon_v10_scn03765,kubcon_v10_scn03765_p0_v0_obj012_s00,24,26,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03765,kubcon_v10_scn03765_p0_v0_obj012_s00,28,30,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03766,kubcon_v10_scn03766_p0_v0_obj012_s00,16,18,0.1190493181347847,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03766,kubcon_v10_scn03766_p0_v0_obj012_s00,20,22,0.14241251349449158,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03766,kubcon_v10_scn03766_p0_v0_obj012_s00,24,26,0.17733725905418396,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03766,kubcon_v10_scn03766_p0_v0_obj012_s00,28,30,0.18802741169929504,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03767,kubcon_v10_scn03767_p0_v0_obj003_s00,24,26,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03769,kubcon_v10_scn03769_p0_v0_obj008_s02,18,20,0.1752062290906906,1,1,0,0,0,0,0,1,1
+V-JEPA 2,kubcon_v10_scn03769,kubcon_v10_scn03769_p0_v0_obj008_s02,22,24,0.020806241780519485,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03769,kubcon_v10_scn03769_p0_v0_obj008_s02,26,28,0.02906440570950508,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03769,kubcon_v10_scn03769_p0_v0_obj008_s02,30,32,0.0012583892093971372,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03770,kubcon_v10_scn03770_p0_v0_obj011_s00,28,30,0.10702723264694214,0,1,1,1,1,1,1,1,1
+V-JEPA 2,kubcon_v10_scn03774,kubcon_v10_scn03774_p0_v0_obj008_s00,16,18,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03774,kubcon_v10_scn03774_p0_v0_obj008_s00,20,22,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03774,kubcon_v10_scn03774_p0_v0_obj008_s00,24,26,0.02355743758380413,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03775,kubcon_v10_scn03775_p0_v0_obj008_s00,16,18,0.01198630128055811,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03779,kubcon_v10_scn03779_p0_v0_obj008_s00,20,22,0.15744566917419434,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03780,kubcon_v10_scn03780_p0_v0_obj021_s03,19,21,0.17048007249832153,0,0,0,1,1,1,0,1,1
+V-JEPA 2,kubcon_v10_scn03780,kubcon_v10_scn03780_p0_v0_obj021_s03,23,25,0.16019754111766815,0,0,1,1,1,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03780,kubcon_v10_scn03780_p0_v0_obj021_s03,27,29,0.16125738620758057,1,1,1,0,1,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03780,kubcon_v10_scn03780_p0_v0_obj021_s03,31,33,0.14714446663856506,0,1,1,1,1,1,1,1,0
+V-JEPA 2,kubcon_v10_scn03781,kubcon_v10_scn03781_p0_v0_obj006_s00,20,22,0.1923677623271942,0,0,0,0,0,0,1,0,0
+V-JEPA 2,kubcon_v10_scn03781,kubcon_v10_scn03781_p0_v0_obj006_s00,24,26,0.13542422652244568,0,0,0,0,0,0,1,0,0
+V-JEPA 2,kubcon_v10_scn03781,kubcon_v10_scn03781_p0_v0_obj006_s00,28,30,0.05236257612705231,0,0,0,0,0,0,1,0,0
+V-JEPA 2,kubcon_v10_scn03784,kubcon_v10_scn03784_p0_v0_obj009_s00,16,18,0.10622617602348328,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03785,kubcon_v10_scn03785_p0_v0_obj015_s03,19,21,0.07040026783943176,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03785,kubcon_v10_scn03785_p0_v0_obj015_s03,23,25,0.0005000000237487257,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03785,kubcon_v10_scn03785_p0_v0_obj015_s03,27,29,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03785,kubcon_v10_scn03785_p0_v0_obj015_s03,31,33,0.0,0,0,0,0,0,0,0,0,1
+V-JEPA 2,kubcon_v10_scn03789,kubcon_v10_scn03789_p0_v0_obj009_s00,20,22,0.007791826035827398,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03789,kubcon_v10_scn03789_p0_v0_obj009_s00,24,26,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03789,kubcon_v10_scn03789_p0_v0_obj009_s00,28,30,0.046328525990247726,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03790,kubcon_v10_scn03790_p0_v0_obj010_s00,20,22,0.18968161940574646,0,0,0,0,1,0,1,0,0
+V-JEPA 2,kubcon_v10_scn03790,kubcon_v10_scn03790_p0_v0_obj010_s00,24,26,0.08290261775255203,0,0,0,0,1,0,1,1,0
+V-JEPA 2,kubcon_v10_scn03790,kubcon_v10_scn03790_p0_v0_obj010_s00,28,30,0.09143725037574768,0,0,0,0,1,0,1,1,0
+V-JEPA 2,kubcon_v10_scn03799,kubcon_v10_scn03799_p0_v0_obj007_s00,16,18,0.09060807526111603,0,0,1,0,0,0,0,0,1
+V-JEPA 2,kubcon_v10_scn03799,kubcon_v10_scn03799_p0_v0_obj007_s00,20,22,0.12031683325767517,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03799,kubcon_v10_scn03799_p0_v0_obj007_s00,24,26,0.1110222190618515,0,0,0,0,0,0,0,0,0
+V-JEPA 2,kubcon_v10_scn03799,kubcon_v10_scn03799_p0_v0_obj007_s00,28,30,0.11017879843711853,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03601,kubcon_v10_scn03601_p0_v0_obj009_s00,16,18,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03601,kubcon_v10_scn03601_p0_v0_obj009_s00,20,22,0.0,0,0,0,1,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03601,kubcon_v10_scn03601_p0_v0_obj009_s00,24,26,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03601,kubcon_v10_scn03601_p0_v0_obj009_s00,28,30,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03601,kubcon_v10_scn03601_p0_v0_obj010_s02,18,20,0.04928229749202728,0,0,0,0,0,0,1,1,0
+V-JEPA 1,kubcon_v10_scn03601,kubcon_v10_scn03601_p0_v0_obj010_s02,22,24,0.05408863350749016,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03601,kubcon_v10_scn03601_p0_v0_obj010_s02,26,28,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03601,kubcon_v10_scn03601_p0_v0_obj010_s02,30,32,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03602,kubcon_v10_scn03602_p0_v0_obj017_s04,20,22,0.0647943913936615,0,0,0,0,0,0,1,1,0
+V-JEPA 1,kubcon_v10_scn03602,kubcon_v10_scn03602_p0_v0_obj017_s04,24,26,0.0,0,0,0,1,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03602,kubcon_v10_scn03602_p0_v0_obj017_s04,28,30,0.0,0,0,0,1,0,0,1,0,0
+V-JEPA 1,kubcon_v10_scn03602,kubcon_v10_scn03602_p0_v0_obj017_s04,32,34,0.0,0,0,0,1,0,0,1,0,0
+V-JEPA 1,kubcon_v10_scn03606,kubcon_v10_scn03606_p0_v0_obj010_s00,16,18,0.18865063786506653,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03606,kubcon_v10_scn03606_p0_v0_obj010_s00,20,22,0.11295465379953384,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03606,kubcon_v10_scn03606_p0_v0_obj010_s00,24,26,0.09434603154659271,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03606,kubcon_v10_scn03606_p0_v0_obj010_s00,28,30,0.11461228877305984,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03607,kubcon_v10_scn03607_p0_v0_obj007_s00,16,18,0.1722312569618225,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03608,kubcon_v10_scn03608_p0_v0_obj006_s00,24,26,0.12827378511428833,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03610,kubcon_v10_scn03610_p0_v0_obj007_s00,24,26,0.02982456050813198,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03610,kubcon_v10_scn03610_p0_v0_obj007_s00,28,30,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03610,kubcon_v10_scn03610_p0_v0_obj010_s00,16,18,0.0,0,0,0,0,0,0,0,1,1
+V-JEPA 1,kubcon_v10_scn03610,kubcon_v10_scn03610_p0_v0_obj010_s00,20,22,0.0,0,0,0,1,0,0,1,1,1
+V-JEPA 1,kubcon_v10_scn03610,kubcon_v10_scn03610_p0_v0_obj010_s00,24,26,0.0,0,0,0,1,0,0,1,1,1
+V-JEPA 1,kubcon_v10_scn03610,kubcon_v10_scn03610_p0_v0_obj010_s00,28,30,0.0,0,0,0,1,0,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03610,kubcon_v10_scn03610_p0_v0_obj012_s04,20,22,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03610,kubcon_v10_scn03610_p0_v0_obj012_s04,24,26,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03610,kubcon_v10_scn03610_p0_v0_obj012_s04,28,30,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03610,kubcon_v10_scn03610_p0_v0_obj012_s04,32,34,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03612,kubcon_v10_scn03612_p0_v0_obj019_s00,16,18,0.014579124748706818,0,0,0,0,0,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03612,kubcon_v10_scn03612_p0_v0_obj019_s00,20,22,0.02874414622783661,1,0,0,1,0,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03612,kubcon_v10_scn03612_p0_v0_obj019_s00,24,26,0.06271204352378845,1,0,0,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03612,kubcon_v10_scn03612_p0_v0_obj019_s00,28,30,0.0924808457493782,1,1,0,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03613,kubcon_v10_scn03613_p0_v0_obj021_s02,18,20,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03613,kubcon_v10_scn03613_p0_v0_obj021_s02,22,24,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03613,kubcon_v10_scn03613_p0_v0_obj021_s02,26,28,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03613,kubcon_v10_scn03613_p0_v0_obj021_s02,30,32,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03614,kubcon_v10_scn03614_p0_v0_obj021_s00,16,18,0.058637820184230804,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03614,kubcon_v10_scn03614_p0_v0_obj021_s00,20,22,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03614,kubcon_v10_scn03614_p0_v0_obj021_s00,24,26,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03614,kubcon_v10_scn03614_p0_v0_obj021_s00,28,30,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03616,kubcon_v10_scn03616_p0_v0_obj010_s00,16,18,0.156043142080307,1,0,0,0,0,0,1,0,0
+V-JEPA 1,kubcon_v10_scn03623,kubcon_v10_scn03623_p0_v0_obj017_s01,17,19,0.10159620642662048,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03625,kubcon_v10_scn03625_p0_v0_obj009_s00,20,22,0.1775210052728653,1,1,1,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03626,kubcon_v10_scn03626_p0_v0_obj011_s00,20,22,0.11215624213218689,1,1,1,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03626,kubcon_v10_scn03626_p0_v0_obj011_s00,24,26,0.025603007525205612,1,1,1,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03626,kubcon_v10_scn03626_p0_v0_obj011_s00,28,30,0.039519790560007095,1,1,1,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03627,kubcon_v10_scn03627_p0_v0_obj004_s00,20,22,0.18771837651729584,1,1,0,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03637,kubcon_v10_scn03637_p0_v0_obj011_s01,29,31,0.14534638822078705,1,0,0,1,1,1,0,1,0
+V-JEPA 1,kubcon_v10_scn03638,kubcon_v10_scn03638_p0_v0_obj004_s02,30,32,0.18069320917129517,1,0,0,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03638,kubcon_v10_scn03638_p0_v0_obj007_s00,24,26,0.06118880957365036,1,1,1,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03638,kubcon_v10_scn03638_p0_v0_obj007_s00,28,30,0.0009737098589539528,1,0,1,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03640,kubcon_v10_scn03640_p0_v0_obj012_s03,31,33,0.18908371031284332,0,0,0,1,1,0,0,1,0
+V-JEPA 1,kubcon_v10_scn03641,kubcon_v10_scn03641_p0_v0_obj010_s00,28,30,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03641,kubcon_v10_scn03641_p0_v0_obj018_s00,16,18,0.0,0,0,0,0,1,1,0,0,0
+V-JEPA 1,kubcon_v10_scn03641,kubcon_v10_scn03641_p0_v0_obj018_s00,20,22,0.0,0,0,0,0,0,1,0,0,0
+V-JEPA 1,kubcon_v10_scn03641,kubcon_v10_scn03641_p0_v0_obj018_s00,24,26,0.0,0,0,1,0,0,1,0,0,0
+V-JEPA 1,kubcon_v10_scn03641,kubcon_v10_scn03641_p0_v0_obj018_s00,28,30,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03642,kubcon_v10_scn03642_p0_v0_obj010_s03,23,25,0.06566951423883438,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03644,kubcon_v10_scn03644_p0_v0_obj006_s00,16,18,0.12635591626167297,1,1,1,1,0,1,1,0,0
+V-JEPA 1,kubcon_v10_scn03644,kubcon_v10_scn03644_p0_v0_obj006_s00,20,22,0.007673942483961582,0,0,0,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03644,kubcon_v10_scn03644_p0_v0_obj006_s00,24,26,0.0,1,0,0,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03644,kubcon_v10_scn03644_p0_v0_obj006_s00,28,30,0.0,0,0,0,0,1,0,1,1,1
+V-JEPA 1,kubcon_v10_scn03644,kubcon_v10_scn03644_p0_v0_obj009_s00,16,18,0.0,0,0,0,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03644,kubcon_v10_scn03644_p0_v0_obj009_s00,20,22,0.16492462158203125,1,1,0,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03645,kubcon_v10_scn03645_p0_v0_obj006_s00,20,22,0.058206237852573395,0,0,0,1,0,0,1,1,1
+V-JEPA 1,kubcon_v10_scn03645,kubcon_v10_scn03645_p0_v0_obj006_s00,24,26,0.0,0,0,0,0,0,0,1,1,1
+V-JEPA 1,kubcon_v10_scn03645,kubcon_v10_scn03645_p0_v0_obj006_s00,28,30,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03645,kubcon_v10_scn03645_p0_v0_obj010_s00,16,18,0.0,0,0,0,1,0,0,0,0,1
+V-JEPA 1,kubcon_v10_scn03645,kubcon_v10_scn03645_p0_v0_obj010_s00,20,22,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03645,kubcon_v10_scn03645_p0_v0_obj010_s00,24,26,0.09070625901222229,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03646,kubcon_v10_scn03646_p0_v0_obj014_s03,19,21,0.11813084036111832,0,0,0,0,1,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03646,kubcon_v10_scn03646_p0_v0_obj014_s03,23,25,0.15333524346351624,0,0,0,0,1,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03646,kubcon_v10_scn03646_p0_v0_obj014_s03,27,29,0.10533332079648972,0,0,0,0,1,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03646,kubcon_v10_scn03646_p0_v0_obj014_s03,31,33,0.12954911589622498,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03647,kubcon_v10_scn03647_p0_v0_obj010_s03,27,29,0.12593697011470795,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03647,kubcon_v10_scn03647_p0_v0_obj010_s03,31,33,0.16954460740089417,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03647,kubcon_v10_scn03647_p0_v0_obj014_s00,16,18,0.07448941469192505,1,1,0,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03647,kubcon_v10_scn03647_p0_v0_obj014_s00,20,22,0.0,0,0,0,1,1,0,1,1,1
+V-JEPA 1,kubcon_v10_scn03647,kubcon_v10_scn03647_p0_v0_obj014_s00,24,26,0.0,0,0,0,1,0,0,1,0,1
+V-JEPA 1,kubcon_v10_scn03647,kubcon_v10_scn03647_p0_v0_obj014_s00,28,30,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03647,kubcon_v10_scn03647_p0_v0_obj017_s00,20,22,0.03372189775109291,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03647,kubcon_v10_scn03647_p0_v0_obj017_s00,24,26,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03647,kubcon_v10_scn03647_p0_v0_obj017_s00,28,30,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03647,kubcon_v10_scn03647_p0_v0_obj019_s01,17,19,0.028544731438159943,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03647,kubcon_v10_scn03647_p0_v0_obj019_s01,21,23,0.1287536472082138,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03647,kubcon_v10_scn03647_p0_v0_obj019_s01,25,27,0.1038040891289711,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03647,kubcon_v10_scn03647_p0_v0_obj019_s01,29,31,0.045122530311346054,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03652,kubcon_v10_scn03652_p0_v0_obj011_s00,20,22,0.15505370497703552,0,0,0,1,0,1,0,0,0
+V-JEPA 1,kubcon_v10_scn03652,kubcon_v10_scn03652_p0_v0_obj011_s00,24,26,0.18363818526268005,0,0,1,1,0,1,0,0,0
+V-JEPA 1,kubcon_v10_scn03652,kubcon_v10_scn03652_p0_v0_obj011_s00,28,30,0.18860551714897156,0,0,1,0,0,1,0,0,0
+V-JEPA 1,kubcon_v10_scn03656,kubcon_v10_scn03656_p0_v0_obj012_s00,16,18,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03656,kubcon_v10_scn03656_p0_v0_obj012_s00,20,22,0.056700967252254486,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03656,kubcon_v10_scn03656_p0_v0_obj012_s00,24,26,0.13529883325099945,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03656,kubcon_v10_scn03656_p0_v0_obj012_s00,28,30,0.19382399320602417,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03657,kubcon_v10_scn03657_p0_v0_obj009_s00,16,18,0.15250164270401,0,1,0,0,1,1,1,0,1
+V-JEPA 1,kubcon_v10_scn03657,kubcon_v10_scn03657_p0_v0_obj011_s02,18,20,0.09015347063541412,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03657,kubcon_v10_scn03657_p0_v0_obj011_s02,22,24,0.11554017663002014,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03657,kubcon_v10_scn03657_p0_v0_obj011_s02,26,28,0.12869414687156677,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03657,kubcon_v10_scn03657_p0_v0_obj011_s02,30,32,0.1498183012008667,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03660,kubcon_v10_scn03660_p0_v0_obj008_s00,16,18,0.04010777175426483,1,0,1,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03660,kubcon_v10_scn03660_p0_v0_obj012_s01,21,23,0.04175735265016556,1,1,1,1,1,1,0,0,0
+V-JEPA 1,kubcon_v10_scn03660,kubcon_v10_scn03660_p0_v0_obj012_s01,25,27,0.01169454026967287,0,0,0,0,1,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03660,kubcon_v10_scn03660_p0_v0_obj012_s01,29,31,0.0,0,0,0,0,1,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03663,kubcon_v10_scn03663_p0_v0_obj010_s02,30,32,0.17815010249614716,1,1,1,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03670,kubcon_v10_scn03670_p0_v0_obj020_s00,16,18,0.0074468087404966354,0,0,0,0,1,1,0,0,0
+V-JEPA 1,kubcon_v10_scn03672,kubcon_v10_scn03672_p0_v0_obj012_s00,28,30,0.1867350935935974,0,1,0,0,1,0,0,1,0
+V-JEPA 1,kubcon_v10_scn03673,kubcon_v10_scn03673_p0_v0_obj015_s00,16,18,0.005854798946529627,0,0,0,0,1,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03673,kubcon_v10_scn03673_p0_v0_obj015_s00,20,22,0.0,1,1,0,1,0,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03673,kubcon_v10_scn03673_p0_v0_obj015_s00,24,26,0.0023952096235007048,1,1,1,1,0,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03673,kubcon_v10_scn03673_p0_v0_obj015_s00,28,30,0.057537809014320374,1,1,1,1,0,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03675,kubcon_v10_scn03675_p0_v0_obj010_s01,17,19,0.18345138430595398,0,0,0,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03678,kubcon_v10_scn03678_p0_v0_obj012_s00,24,26,0.11829873919487,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03678,kubcon_v10_scn03678_p0_v0_obj012_s00,28,30,0.11386387795209885,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03686,kubcon_v10_scn03686_p0_v0_obj007_s00,20,22,0.11635200679302216,0,0,0,0,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03686,kubcon_v10_scn03686_p0_v0_obj007_s00,24,26,0.048100560903549194,1,1,1,0,1,0,1,1,1
+V-JEPA 1,kubcon_v10_scn03686,kubcon_v10_scn03686_p0_v0_obj007_s00,28,30,0.026427429169416428,1,1,1,0,1,0,1,1,1
+V-JEPA 1,kubcon_v10_scn03688,kubcon_v10_scn03688_p0_v0_obj012_s00,16,18,0.16551339626312256,0,0,0,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03688,kubcon_v10_scn03688_p0_v0_obj012_s00,20,22,0.07772116363048553,0,1,0,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03688,kubcon_v10_scn03688_p0_v0_obj012_s00,24,26,0.06682303547859192,0,1,1,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03688,kubcon_v10_scn03688_p0_v0_obj012_s00,28,30,0.06612223386764526,0,0,0,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03689,kubcon_v10_scn03689_p0_v0_obj008_s00,16,18,0.0830702856183052,1,0,0,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03689,kubcon_v10_scn03689_p0_v0_obj008_s00,20,22,0.02798829972743988,0,0,0,1,0,1,1,0,1
+V-JEPA 1,kubcon_v10_scn03689,kubcon_v10_scn03689_p0_v0_obj008_s00,24,26,0.15148082375526428,1,1,1,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03691,kubcon_v10_scn03691_p0_v0_obj003_s03,19,21,0.18121518194675446,1,0,0,0,1,0,1,1,1
+V-JEPA 1,kubcon_v10_scn03692,kubcon_v10_scn03692_p0_v0_obj005_s00,16,18,0.0015003751032054424,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03692,kubcon_v10_scn03692_p0_v0_obj005_s00,20,22,0.09087429195642471,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03693,kubcon_v10_scn03693_p0_v0_obj009_s00,16,18,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03693,kubcon_v10_scn03693_p0_v0_obj009_s00,20,22,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03693,kubcon_v10_scn03693_p0_v0_obj009_s00,24,26,0.0008923260029405355,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03693,kubcon_v10_scn03693_p0_v0_obj009_s00,28,30,0.01614007167518139,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03694,kubcon_v10_scn03694_p0_v0_obj010_s02,30,32,0.16678521037101746,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03694,kubcon_v10_scn03694_p0_v0_obj013_s00,24,26,0.12922587990760803,1,1,1,1,0,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03694,kubcon_v10_scn03694_p0_v0_obj013_s00,28,30,0.1462072730064392,1,1,1,1,0,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03694,kubcon_v10_scn03694_p0_v0_obj016_s03,23,25,0.15921543538570404,0,0,0,0,1,1,0,0,1
+V-JEPA 1,kubcon_v10_scn03694,kubcon_v10_scn03694_p0_v0_obj016_s03,27,29,0.0008025682182051241,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03694,kubcon_v10_scn03694_p0_v0_obj016_s03,31,33,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03694,kubcon_v10_scn03694_p0_v0_obj019_s00,20,22,0.12975285947322845,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03694,kubcon_v10_scn03694_p0_v0_obj019_s00,24,26,0.009752925485372543,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03694,kubcon_v10_scn03694_p0_v0_obj019_s00,28,30,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03695,kubcon_v10_scn03695_p0_v0_obj012_s00,20,22,0.16249409317970276,1,1,1,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03695,kubcon_v10_scn03695_p0_v0_obj012_s00,24,26,0.15074175596237183,1,1,1,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03698,kubcon_v10_scn03698_p0_v0_obj010_s04,20,22,0.0,0,0,0,0,0,0,1,0,1
+V-JEPA 1,kubcon_v10_scn03698,kubcon_v10_scn03698_p0_v0_obj010_s04,24,26,0.0,0,0,0,0,0,0,0,0,1
+V-JEPA 1,kubcon_v10_scn03698,kubcon_v10_scn03698_p0_v0_obj010_s04,28,30,0.0,0,0,0,0,0,0,0,0,1
+V-JEPA 1,kubcon_v10_scn03698,kubcon_v10_scn03698_p0_v0_obj010_s04,32,34,0.0,0,0,0,0,0,0,0,0,1
+V-JEPA 1,kubcon_v10_scn03698,kubcon_v10_scn03698_p0_v0_obj013_s00,16,18,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03698,kubcon_v10_scn03698_p0_v0_obj013_s00,20,22,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03698,kubcon_v10_scn03698_p0_v0_obj013_s00,24,26,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03698,kubcon_v10_scn03698_p0_v0_obj013_s00,28,30,0.0008460236713290215,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03700,kubcon_v10_scn03700_p0_v0_obj006_s00,20,22,0.13321566581726074,1,1,1,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03700,kubcon_v10_scn03700_p0_v0_obj006_s00,24,26,0.09538761526346207,1,0,1,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03700,kubcon_v10_scn03700_p0_v0_obj006_s00,28,30,0.09937658905982971,1,0,1,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03701,kubcon_v10_scn03701_p0_v0_obj009_s00,16,18,0.015015533193945885,0,0,0,0,0,0,1,0,0
+V-JEPA 1,kubcon_v10_scn03702,kubcon_v10_scn03702_p0_v0_obj012_s00,20,22,0.00147058826405555,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03702,kubcon_v10_scn03702_p0_v0_obj012_s00,24,26,0.0,0,0,0,0,1,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03702,kubcon_v10_scn03702_p0_v0_obj012_s00,28,30,0.0,0,0,0,0,1,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03713,kubcon_v10_scn03713_p0_v0_obj012_s00,20,22,0.07823348045349121,0,0,1,1,1,0,1,1,1
+V-JEPA 1,kubcon_v10_scn03713,kubcon_v10_scn03713_p0_v0_obj012_s00,24,26,0.09617260843515396,0,0,0,1,0,0,1,1,1
+V-JEPA 1,kubcon_v10_scn03713,kubcon_v10_scn03713_p0_v0_obj012_s00,28,30,0.11822649836540222,0,0,0,1,0,0,1,1,1
+V-JEPA 1,kubcon_v10_scn03713,kubcon_v10_scn03713_p0_v0_obj024_s00,16,18,0.09378596395254135,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03717,kubcon_v10_scn03717_p0_v0_obj010_s00,16,18,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03717,kubcon_v10_scn03717_p0_v0_obj010_s00,20,22,0.03267756104469299,0,0,0,0,0,0,1,0,0
+V-JEPA 1,kubcon_v10_scn03717,kubcon_v10_scn03717_p0_v0_obj010_s00,24,26,0.13119685649871826,0,0,0,0,0,0,1,1,0
+V-JEPA 1,kubcon_v10_scn03720,kubcon_v10_scn03720_p0_v0_obj003_s03,31,33,0.14659276604652405,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03720,kubcon_v10_scn03720_p0_v0_obj010_s00,16,18,0.16134285926818848,0,0,0,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03721,kubcon_v10_scn03721_p0_v0_obj012_s00,28,30,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03722,kubcon_v10_scn03722_p0_v0_obj009_s00,16,18,0.19916170835494995,0,0,0,0,1,0,1,1,1
+V-JEPA 1,kubcon_v10_scn03722,kubcon_v10_scn03722_p0_v0_obj009_s00,20,22,0.14443761110305786,0,0,0,0,0,0,1,1,1
+V-JEPA 1,kubcon_v10_scn03722,kubcon_v10_scn03722_p0_v0_obj009_s00,24,26,0.09544949978590012,0,0,0,0,0,0,1,1,1
+V-JEPA 1,kubcon_v10_scn03722,kubcon_v10_scn03722_p0_v0_obj009_s00,28,30,0.0018525379709899426,0,0,0,0,0,0,1,1,1
+V-JEPA 1,kubcon_v10_scn03725,kubcon_v10_scn03725_p0_v0_obj003_s00,16,18,0.15304230153560638,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03729,kubcon_v10_scn03729_p0_v0_obj009_s01,17,19,0.195875346660614,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03739,kubcon_v10_scn03739_p0_v0_obj014_s02,18,20,0.025568285956978798,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03739,kubcon_v10_scn03739_p0_v0_obj014_s02,22,24,0.11586245894432068,0,1,1,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03739,kubcon_v10_scn03739_p0_v0_obj018_s00,16,18,0.0033931168727576733,0,0,0,0,0,0,0,1,0
+V-JEPA 1,kubcon_v10_scn03739,kubcon_v10_scn03739_p0_v0_obj018_s00,20,22,0.006190096028149128,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03739,kubcon_v10_scn03739_p0_v0_obj018_s00,24,26,0.009900989942252636,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03739,kubcon_v10_scn03739_p0_v0_obj018_s00,28,30,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03741,kubcon_v10_scn03741_p0_v0_obj020_s03,27,29,0.12426900863647461,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03741,kubcon_v10_scn03741_p0_v0_obj020_s03,31,33,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03742,kubcon_v10_scn03742_p0_v0_obj004_s00,16,18,0.14792774617671967,1,0,0,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03742,kubcon_v10_scn03742_p0_v0_obj004_s00,20,22,0.12237061560153961,0,0,0,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03742,kubcon_v10_scn03742_p0_v0_obj004_s00,24,26,0.09902296960353851,0,0,0,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03742,kubcon_v10_scn03742_p0_v0_obj004_s00,28,30,0.07872876524925232,0,0,0,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03742,kubcon_v10_scn03742_p0_v0_obj006_s00,16,18,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03742,kubcon_v10_scn03742_p0_v0_obj006_s00,20,22,0.0057208240032196045,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03742,kubcon_v10_scn03742_p0_v0_obj006_s00,24,26,0.13910336792469025,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03743,kubcon_v10_scn03743_p0_v0_obj010_s00,16,18,0.12721416354179382,0,0,0,0,0,1,0,0,0
+V-JEPA 1,kubcon_v10_scn03743,kubcon_v10_scn03743_p0_v0_obj010_s00,20,22,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03743,kubcon_v10_scn03743_p0_v0_obj010_s00,24,26,0.1255924105644226,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03743,kubcon_v10_scn03743_p0_v0_obj012_s00,16,18,0.15241739153862,0,0,0,0,1,1,0,1,0
+V-JEPA 1,kubcon_v10_scn03743,kubcon_v10_scn03743_p0_v0_obj012_s00,20,22,0.07683384418487549,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03743,kubcon_v10_scn03743_p0_v0_obj012_s00,24,26,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03743,kubcon_v10_scn03743_p0_v0_obj012_s00,28,30,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03744,kubcon_v10_scn03744_p0_v0_obj004_s00,16,18,0.05368013307452202,0,0,0,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03744,kubcon_v10_scn03744_p0_v0_obj010_s00,16,18,0.11244340240955353,1,0,0,0,0,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03744,kubcon_v10_scn03744_p0_v0_obj010_s00,20,22,0.14922384917736053,1,0,0,0,0,1,0,0,0
+V-JEPA 1,kubcon_v10_scn03744,kubcon_v10_scn03744_p0_v0_obj010_s00,24,26,0.05011097341775894,0,0,0,0,0,1,0,1,0
+V-JEPA 1,kubcon_v10_scn03744,kubcon_v10_scn03744_p0_v0_obj010_s00,28,30,0.11030066013336182,0,0,0,0,0,0,0,1,0
+V-JEPA 1,kubcon_v10_scn03744,kubcon_v10_scn03744_p0_v0_obj015_s02,26,28,0.13616418838500977,1,1,1,0,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03744,kubcon_v10_scn03744_p0_v0_obj015_s02,30,32,0.107157401740551,1,1,1,0,1,0,1,1,1
+V-JEPA 1,kubcon_v10_scn03747,kubcon_v10_scn03747_p0_v0_obj014_s04,24,26,0.1474747508764267,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03749,kubcon_v10_scn03749_p0_v0_obj005_s00,20,22,0.06264732778072357,1,1,1,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03749,kubcon_v10_scn03749_p0_v0_obj005_s00,24,26,0.0,0,1,0,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03749,kubcon_v10_scn03749_p0_v0_obj005_s00,28,30,0.18886658549308777,0,1,0,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03749,kubcon_v10_scn03749_p0_v0_obj009_s00,24,26,0.005972288548946381,0,0,0,0,0,1,0,0,1
+V-JEPA 1,kubcon_v10_scn03749,kubcon_v10_scn03749_p0_v0_obj009_s00,28,30,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03749,kubcon_v10_scn03749_p0_v0_obj010_s01,29,31,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03749,kubcon_v10_scn03749_p0_v0_obj013_s03,27,29,0.0,0,0,0,0,1,0,1,1,1
+V-JEPA 1,kubcon_v10_scn03749,kubcon_v10_scn03749_p0_v0_obj013_s03,31,33,0.0,0,0,1,0,1,0,0,0,1
+V-JEPA 1,kubcon_v10_scn03749,kubcon_v10_scn03749_p0_v0_obj023_s00,16,18,0.0,0,0,0,1,0,0,0,1,0
+V-JEPA 1,kubcon_v10_scn03749,kubcon_v10_scn03749_p0_v0_obj023_s00,20,22,0.0,0,0,0,0,0,0,0,1,0
+V-JEPA 1,kubcon_v10_scn03749,kubcon_v10_scn03749_p0_v0_obj023_s00,24,26,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03749,kubcon_v10_scn03749_p0_v0_obj023_s00,28,30,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03753,kubcon_v10_scn03753_p0_v0_obj013_s01,17,19,0.1045004278421402,0,0,0,0,0,0,1,0,1
+V-JEPA 1,kubcon_v10_scn03753,kubcon_v10_scn03753_p0_v0_obj013_s01,21,23,0.07239820063114166,0,0,0,1,0,1,1,0,1
+V-JEPA 1,kubcon_v10_scn03753,kubcon_v10_scn03753_p0_v0_obj013_s01,25,27,0.05887572467327118,0,0,0,1,0,0,1,0,1
+V-JEPA 1,kubcon_v10_scn03753,kubcon_v10_scn03753_p0_v0_obj013_s01,29,31,0.05236749351024628,0,0,0,1,0,0,1,0,1
+V-JEPA 1,kubcon_v10_scn03754,kubcon_v10_scn03754_p0_v0_obj008_s00,20,22,0.13018694519996643,1,1,1,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03755,kubcon_v10_scn03755_p0_v0_obj012_s01,17,19,0.0,1,1,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03755,kubcon_v10_scn03755_p0_v0_obj012_s01,21,23,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03755,kubcon_v10_scn03755_p0_v0_obj012_s01,25,27,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03755,kubcon_v10_scn03755_p0_v0_obj012_s01,29,31,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03757,kubcon_v10_scn03757_p0_v0_obj006_s00,24,26,0.0849369466304779,0,0,0,1,1,1,1,1,0
+V-JEPA 1,kubcon_v10_scn03757,kubcon_v10_scn03757_p0_v0_obj006_s00,28,30,0.008817427791655064,0,0,0,1,0,0,1,1,0
+V-JEPA 1,kubcon_v10_scn03760,kubcon_v10_scn03760_p0_v0_obj006_s00,16,18,0.0,0,0,0,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03760,kubcon_v10_scn03760_p0_v0_obj006_s00,20,22,0.0,0,0,0,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03760,kubcon_v10_scn03760_p0_v0_obj006_s00,24,26,0.0,0,0,0,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03760,kubcon_v10_scn03760_p0_v0_obj006_s00,28,30,0.0,0,0,0,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03760,kubcon_v10_scn03760_p0_v0_obj007_s02,18,20,0.0,0,0,0,1,1,1,0,0,1
+V-JEPA 1,kubcon_v10_scn03760,kubcon_v10_scn03760_p0_v0_obj007_s02,22,24,0.0,0,0,0,0,1,0,0,0,1
+V-JEPA 1,kubcon_v10_scn03760,kubcon_v10_scn03760_p0_v0_obj007_s02,26,28,0.0,0,0,0,0,1,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03760,kubcon_v10_scn03760_p0_v0_obj007_s02,30,32,0.0,0,0,0,0,1,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03764,kubcon_v10_scn03764_p0_v0_obj016_s00,16,18,0.001369863050058484,0,0,0,0,0,1,0,0,1
+V-JEPA 1,kubcon_v10_scn03764,kubcon_v10_scn03764_p0_v0_obj016_s00,28,30,0.15009063482284546,0,1,0,0,0,0,1,1,1
+V-JEPA 1,kubcon_v10_scn03765,kubcon_v10_scn03765_p0_v0_obj011_s00,16,18,0.0,0,0,0,0,0,0,1,1,1
+V-JEPA 1,kubcon_v10_scn03765,kubcon_v10_scn03765_p0_v0_obj011_s00,20,22,0.0,0,0,0,0,0,0,1,1,1
+V-JEPA 1,kubcon_v10_scn03765,kubcon_v10_scn03765_p0_v0_obj011_s00,24,26,0.0,0,0,0,0,0,0,1,1,1
+V-JEPA 1,kubcon_v10_scn03765,kubcon_v10_scn03765_p0_v0_obj011_s00,28,30,0.0,0,0,0,0,0,0,1,1,1
+V-JEPA 1,kubcon_v10_scn03765,kubcon_v10_scn03765_p0_v0_obj012_s00,20,22,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03765,kubcon_v10_scn03765_p0_v0_obj012_s00,24,26,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03765,kubcon_v10_scn03765_p0_v0_obj012_s00,28,30,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03766,kubcon_v10_scn03766_p0_v0_obj012_s00,16,18,0.1190493181347847,0,0,0,0,0,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03766,kubcon_v10_scn03766_p0_v0_obj012_s00,20,22,0.14241251349449158,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03766,kubcon_v10_scn03766_p0_v0_obj012_s00,24,26,0.17733725905418396,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03766,kubcon_v10_scn03766_p0_v0_obj012_s00,28,30,0.18802741169929504,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03767,kubcon_v10_scn03767_p0_v0_obj003_s00,24,26,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03769,kubcon_v10_scn03769_p0_v0_obj008_s02,18,20,0.1752062290906906,0,0,1,0,1,1,0,1,1
+V-JEPA 1,kubcon_v10_scn03769,kubcon_v10_scn03769_p0_v0_obj008_s02,22,24,0.020806241780519485,0,1,1,0,0,1,0,1,1
+V-JEPA 1,kubcon_v10_scn03769,kubcon_v10_scn03769_p0_v0_obj008_s02,26,28,0.02906440570950508,0,0,0,0,0,0,0,1,0
+V-JEPA 1,kubcon_v10_scn03769,kubcon_v10_scn03769_p0_v0_obj008_s02,30,32,0.0012583892093971372,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03770,kubcon_v10_scn03770_p0_v0_obj011_s00,28,30,0.10702723264694214,0,1,0,1,0,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03774,kubcon_v10_scn03774_p0_v0_obj008_s00,16,18,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03774,kubcon_v10_scn03774_p0_v0_obj008_s00,20,22,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03774,kubcon_v10_scn03774_p0_v0_obj008_s00,24,26,0.02355743758380413,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03775,kubcon_v10_scn03775_p0_v0_obj008_s00,16,18,0.01198630128055811,0,0,0,0,0,0,0,1,1
+V-JEPA 1,kubcon_v10_scn03779,kubcon_v10_scn03779_p0_v0_obj008_s00,20,22,0.15744566917419434,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03780,kubcon_v10_scn03780_p0_v0_obj021_s03,19,21,0.17048007249832153,1,1,1,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03780,kubcon_v10_scn03780_p0_v0_obj021_s03,23,25,0.16019754111766815,1,1,1,1,1,1,1,1,1
+V-JEPA 1,kubcon_v10_scn03780,kubcon_v10_scn03780_p0_v0_obj021_s03,27,29,0.16125738620758057,0,0,0,1,1,1,0,1,1
+V-JEPA 1,kubcon_v10_scn03780,kubcon_v10_scn03780_p0_v0_obj021_s03,31,33,0.14714446663856506,0,0,0,1,1,1,0,1,1
+V-JEPA 1,kubcon_v10_scn03781,kubcon_v10_scn03781_p0_v0_obj006_s00,20,22,0.1923677623271942,1,1,1,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03781,kubcon_v10_scn03781_p0_v0_obj006_s00,24,26,0.13542422652244568,1,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03781,kubcon_v10_scn03781_p0_v0_obj006_s00,28,30,0.05236257612705231,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03784,kubcon_v10_scn03784_p0_v0_obj009_s00,16,18,0.10622617602348328,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03785,kubcon_v10_scn03785_p0_v0_obj015_s03,19,21,0.07040026783943176,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03785,kubcon_v10_scn03785_p0_v0_obj015_s03,23,25,0.0005000000237487257,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03785,kubcon_v10_scn03785_p0_v0_obj015_s03,27,29,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03785,kubcon_v10_scn03785_p0_v0_obj015_s03,31,33,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03789,kubcon_v10_scn03789_p0_v0_obj009_s00,20,22,0.007791826035827398,0,0,0,0,0,0,0,1,0
+V-JEPA 1,kubcon_v10_scn03789,kubcon_v10_scn03789_p0_v0_obj009_s00,24,26,0.0,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03789,kubcon_v10_scn03789_p0_v0_obj009_s00,28,30,0.046328525990247726,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03790,kubcon_v10_scn03790_p0_v0_obj010_s00,20,22,0.18968161940574646,0,0,0,0,1,1,0,1,0
+V-JEPA 1,kubcon_v10_scn03790,kubcon_v10_scn03790_p0_v0_obj010_s00,24,26,0.08290261775255203,0,0,0,0,1,1,0,1,0
+V-JEPA 1,kubcon_v10_scn03790,kubcon_v10_scn03790_p0_v0_obj010_s00,28,30,0.09143725037574768,0,0,0,0,1,1,0,1,0
+V-JEPA 1,kubcon_v10_scn03799,kubcon_v10_scn03799_p0_v0_obj007_s00,16,18,0.09060807526111603,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03799,kubcon_v10_scn03799_p0_v0_obj007_s00,20,22,0.12031683325767517,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03799,kubcon_v10_scn03799_p0_v0_obj007_s00,24,26,0.1110222190618515,0,0,0,0,0,0,0,0,0
+V-JEPA 1,kubcon_v10_scn03799,kubcon_v10_scn03799_p0_v0_obj007_s00,28,30,0.11017879843711853,0,0,0,0,0,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03601,kubcon_v10_scn03601_p0_v0_obj009_s00,18,18,0.0,0,0,0,0,0,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03601,kubcon_v10_scn03601_p0_v0_obj010_s02,20,20,0.09856459498405457,1,0,1,1,0,1,1,0,1
+DINO-Foresight,kubcon_v10_scn03602,kubcon_v10_scn03602_p0_v0_obj017_s04,22,22,0.023089172318577766,0,0,0,1,1,1,1,1,0
+DINO-Foresight,kubcon_v10_scn03606,kubcon_v10_scn03606_p0_v0_obj010_s00,18,18,0.14301864802837372,0,0,0,0,0,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03610,kubcon_v10_scn03610_p0_v0_obj010_s00,18,18,0.0,0,0,0,0,1,1,0,1,0
+DINO-Foresight,kubcon_v10_scn03610,kubcon_v10_scn03610_p0_v0_obj012_s04,22,22,0.0,0,0,0,0,0,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03612,kubcon_v10_scn03612_p0_v0_obj019_s00,18,18,0.002222222276031971,0,0,1,0,1,1,1,1,1
+DINO-Foresight,kubcon_v10_scn03613,kubcon_v10_scn03613_p0_v0_obj021_s02,20,20,0.0,0,0,0,0,0,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03614,kubcon_v10_scn03614_p0_v0_obj021_s00,18,18,0.02291666716337204,0,0,0,1,0,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03623,kubcon_v10_scn03623_p0_v0_obj017_s01,19,19,0.0045045046135783195,0,0,0,0,1,0,0,1,0
+DINO-Foresight,kubcon_v10_scn03627,kubcon_v10_scn03627_p0_v0_obj004_s00,18,18,0.09109091013669968,1,1,1,0,1,1,1,1,1
+DINO-Foresight,kubcon_v10_scn03641,kubcon_v10_scn03641_p0_v0_obj018_s00,18,18,0.0,0,0,0,0,1,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03644,kubcon_v10_scn03644_p0_v0_obj006_s00,18,18,0.029917249456048012,0,0,0,1,0,1,1,0,1
+DINO-Foresight,kubcon_v10_scn03644,kubcon_v10_scn03644_p0_v0_obj009_s00,18,18,0.0,0,0,0,0,1,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03645,kubcon_v10_scn03645_p0_v0_obj010_s00,18,18,0.0,0,0,0,1,0,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03646,kubcon_v10_scn03646_p0_v0_obj014_s03,21,21,0.12223070859909058,0,0,0,0,0,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03647,kubcon_v10_scn03647_p0_v0_obj014_s00,18,18,0.03867403417825699,0,0,0,0,1,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03647,kubcon_v10_scn03647_p0_v0_obj017_s00,18,18,0.17927928268909454,0,0,0,0,0,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03647,kubcon_v10_scn03647_p0_v0_obj019_s01,19,19,0.056109070777893066,0,0,1,0,0,1,0,0,1
+DINO-Foresight,kubcon_v10_scn03656,kubcon_v10_scn03656_p0_v0_obj012_s00,18,18,0.0,0,0,0,0,0,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03657,kubcon_v10_scn03657_p0_v0_obj011_s02,20,20,0.1087719276547432,0,0,0,0,0,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03660,kubcon_v10_scn03660_p0_v0_obj008_s00,18,18,0.0787108764052391,0,0,0,0,1,0,0,1,0
+DINO-Foresight,kubcon_v10_scn03660,kubcon_v10_scn03660_p0_v0_obj012_s01,19,19,0.14116251468658447,0,0,0,0,0,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03670,kubcon_v10_scn03670_p0_v0_obj020_s00,18,18,0.014893617480993271,0,0,0,0,0,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03673,kubcon_v10_scn03673_p0_v0_obj015_s00,18,18,0.000567536917515099,0,0,0,0,0,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03688,kubcon_v10_scn03688_p0_v0_obj012_s00,18,18,0.1211918294429779,1,1,1,1,1,1,1,1,1
+DINO-Foresight,kubcon_v10_scn03689,kubcon_v10_scn03689_p0_v0_obj008_s00,18,18,0.09847763925790787,0,0,0,0,0,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03692,kubcon_v10_scn03692_p0_v0_obj005_s00,18,18,0.003000750206410885,0,0,1,0,1,1,0,0,1
+DINO-Foresight,kubcon_v10_scn03693,kubcon_v10_scn03693_p0_v0_obj009_s00,18,18,0.0,0,0,0,0,0,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03698,kubcon_v10_scn03698_p0_v0_obj010_s04,22,22,0.0,0,0,0,1,0,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03698,kubcon_v10_scn03698_p0_v0_obj013_s00,18,18,0.0,0,0,0,0,0,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03700,kubcon_v10_scn03700_p0_v0_obj006_s00,18,18,0.15646106004714966,1,1,1,1,1,1,1,1,1
+DINO-Foresight,kubcon_v10_scn03701,kubcon_v10_scn03701_p0_v0_obj009_s00,18,18,0.0,0,0,0,0,0,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03713,kubcon_v10_scn03713_p0_v0_obj012_s00,18,18,0.12603607773780823,0,0,0,0,1,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03713,kubcon_v10_scn03713_p0_v0_obj024_s00,18,18,0.0,0,0,0,0,0,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03717,kubcon_v10_scn03717_p0_v0_obj010_s00,18,18,0.0,0,0,0,0,0,0,0,0,1
+DINO-Foresight,kubcon_v10_scn03722,kubcon_v10_scn03722_p0_v0_obj009_s00,18,18,0.17614269256591797,0,1,0,0,1,1,1,1,1
+DINO-Foresight,kubcon_v10_scn03739,kubcon_v10_scn03739_p0_v0_obj014_s02,20,20,0.04510035365819931,0,0,0,0,1,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03739,kubcon_v10_scn03739_p0_v0_obj018_s00,18,18,0.0,0,1,0,0,1,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03742,kubcon_v10_scn03742_p0_v0_obj004_s00,18,18,0.12142197787761688,0,0,0,0,0,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03742,kubcon_v10_scn03742_p0_v0_obj006_s00,18,18,0.0,0,0,0,0,0,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03743,kubcon_v10_scn03743_p0_v0_obj010_s00,18,18,0.0,0,0,0,0,0,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03743,kubcon_v10_scn03743_p0_v0_obj012_s00,18,18,0.0030706243123859167,0,0,0,0,0,1,1,0,1
+DINO-Foresight,kubcon_v10_scn03744,kubcon_v10_scn03744_p0_v0_obj004_s00,18,18,0.0,0,0,0,1,0,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03744,kubcon_v10_scn03744_p0_v0_obj010_s00,18,18,0.17902693152427673,0,0,0,0,0,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03749,kubcon_v10_scn03749_p0_v0_obj023_s00,18,18,0.0,0,0,0,0,0,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03753,kubcon_v10_scn03753_p0_v0_obj013_s01,19,19,0.1042780727148056,0,0,0,0,0,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03755,kubcon_v10_scn03755_p0_v0_obj012_s01,19,19,0.0,0,0,0,0,0,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03760,kubcon_v10_scn03760_p0_v0_obj006_s00,18,18,0.0,0,0,0,1,0,0,1,0,0
+DINO-Foresight,kubcon_v10_scn03760,kubcon_v10_scn03760_p0_v0_obj007_s02,20,20,0.0,0,0,0,0,0,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03764,kubcon_v10_scn03764_p0_v0_obj016_s00,18,18,0.002739726100116968,1,1,1,0,0,1,0,0,1
+DINO-Foresight,kubcon_v10_scn03765,kubcon_v10_scn03765_p0_v0_obj011_s00,18,18,0.0,0,0,0,1,0,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03766,kubcon_v10_scn03766_p0_v0_obj012_s00,18,18,0.1390887349843979,0,0,0,0,0,0,1,0,0
+DINO-Foresight,kubcon_v10_scn03769,kubcon_v10_scn03769_p0_v0_obj008_s02,20,20,0.08771929889917374,0,0,0,1,1,0,1,1,1
+DINO-Foresight,kubcon_v10_scn03774,kubcon_v10_scn03774_p0_v0_obj008_s00,18,18,0.0,0,0,0,0,0,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03775,kubcon_v10_scn03775_p0_v0_obj008_s00,18,18,0.0,0,0,0,0,0,1,0,0,0
+DINO-Foresight,kubcon_v10_scn03780,kubcon_v10_scn03780_p0_v0_obj021_s03,21,21,0.1877034306526184,1,1,0,1,1,1,1,1,1
+DINO-Foresight,kubcon_v10_scn03784,kubcon_v10_scn03784_p0_v0_obj009_s00,18,18,0.10125361382961273,0,1,0,0,0,0,0,1,0
+DINO-Foresight,kubcon_v10_scn03785,kubcon_v10_scn03785_p0_v0_obj015_s03,21,21,0.018498368561267853,0,0,0,0,0,0,0,0,0
+DINO-Foresight,kubcon_v10_scn03799,kubcon_v10_scn03799_p0_v0_obj007_s00,18,18,0.07320643961429596,0,0,0,0,1,0,0,1,0
