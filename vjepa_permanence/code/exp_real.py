@@ -83,6 +83,8 @@ def main():
     ap.add_argument("--probes", default=f"{ROOT}/results/exp_probe_vitl_probes.pt")
     ap.add_argument("--predictor", default=None, help="optional fine-tuned predictor state_dict")
     ap.add_argument("--out", default=f"{ROOT}/results/exp_real_vitl.json")
+    ap.add_argument("--rubric", default=f"{ROOT}/data/rubric", help="TCOW Rubric root")
+    ap.add_argument("--max_videos", type=int, default=None, help="first N videos only (smoke tests)")
     a = ap.parse_args()
     model = VJEPA(a.model)
     if a.predictor:
@@ -91,7 +93,7 @@ def main():
     probes = {}
     for s, st in sd.items():
         p = QueryProbe(model.dim).to(DEV); p.load_state_dict(st); p.eval(); probes[s] = p
-    vids = rubric.list_videos(f"{ROOT}/data/rubric")
+    vids = rubric.list_videos(a.rubric)[: a.max_videos]
     print(len(vids), "videos", flush=True)
     sources = [s for s in ["enc", "pred", "single"] if s in probes]
     rec = run(model, probes, vids, sources)

@@ -45,3 +45,37 @@ shard about 1 h per 75 clips; `exp_real` about 45 min.
   generated frames ("shows").
 * `exp_real.py`, `rubric.py`: zero-shot evaluation on the real TCOW Rubric videos.
 * `gen_diag.py`, `smoke.py`, `inspect_src.py`: diagnostics used during development.
+
+## λ sweep: does a lighter permanence loss transfer better to real video?
+`sweep_lambda.py` fine-tunes the predictor for each (mode, λ, seed) and then runs `exp_real.py` on it, one run at a
+time; `sweep_report.py` turns the results into loss curves, a Kubric-vs-Rubric table and a hit-vs-λ plot.
+
+* Defaults: mode `perm`, λ ∈ {0, 0.1, 0.3, 1.0}, seeds {0, 1}; all configurable (`--modes perm,perm_all --lams ... --seeds ...`).
+  λ = 0 is plain predictor fine-tuning and runs once per seed, shared by every mode.
+* Each run writes `results/ft_sweep_<mode>_lam<λ>_s<seed>/` with `train_log.csv` (every optimizer step: `lpred`,
+  `lperm_raw`, `lperm_weighted` = λ·raw, `lperm_hid`, `lperm_all`, `loss_total`, `lr`, `grad_norm`), `val_log.csv`
+  (the same losses on Kubric val before training and after each epoch), `results.json` (Kubric metrics) and
+  `real.json` (Rubric metrics). `exp_finetune.py` writes the two CSVs for every run, not only in the sweep.
+* The sweep is resumable: finished training or evaluation steps are skipped. `--dry_run` prints the plan.
+* `python sweep_report.py` writes `results/sweep_report/`: `runs.csv`, `summary.csv`/`summary.md`
+  (mean ± sd over seeds: Kubric hidden / strict hit, Rubric hidden hit and mass, val L_pred), `losses_<mode>.png`
+  and `hits_vs_lambda.png`.
+
+Cost: 8 runs at the defaults, each a fine-tune (2.5–4 h on an A10G) plus a Rubric eval (about 1 h): roughly
+30–40 GPU-hours, about $30–40 on a g5.xlarge (the instance can be stopped and the sweep resumed).
+
+**AWS** (instance from the project's `aws/` scripts): copy this branch instead of `main`,
+`git archive --format=tar.gz -o /tmp/repo.tar.gz experiment/perm-lambda-sweep`, run `setup.sh` on it, put a frozen
+probe file in `~/perm/results/`, run `prep-val` and `prep-train`, then
+`STOP_WHEN_DONE=1 bash ~/repo/vjepa_permanence/code/sweep_aws.sh` (downloads Rubric if missing; runs in tmux).
+**Colab / Slurm**: `export ROOT=... ACCUM=2` and `python sweep_lambda.py --probes $ROOT/results/probes_v2.pt`, then
+`python sweep_report.py`.
+
+**CPU smoke test** (tiny random model and synthetic data, about a minute, numbers are meaningless):
+```bash
+export ROOT=/tmp/perm_smoke && python make_smoke_data.py
+python sweep_lambda.py --lams 0,0.3 --seeds 0,1 --probes $ROOT/results/smoke_probes.pt \
+    --ft_args "--model $ROOT/models/vjepa2-tiny --epochs 2 --bs 2 --workers 0 --probe_epochs 1 --log_every 1" \
+    --real_args "--model $ROOT/models/vjepa2-tiny"
+python sweep_report.py --smooth 2
+```
