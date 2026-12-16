@@ -28,7 +28,7 @@ Status: code only. Nothing has been run on real V-JEPA 2 features yet.
 
 ```bash
 cd ~/repo/vjepa_permanence/code               # $CODE from aws/setup.sh; copy the four vel_* files here if the instance has an older checkout
-SEEDS=0,1 STOP_WHEN_DONE=1 bash vel_aws.sh    # tmux session "velprobe"; log in results/logs/velocity_probe.log
+SEEDS=0,1 STOP_WHEN_DONE=1 bash vel_aws.sh --probes ~/perm/results/teacher_probes.pt   # tmux session "velprobe"; log in results/logs/velocity_probe.log
 ```
 
 The script fetches metadata, trains Vanilla and Perm-all for each seed if their `predictor.pt` is missing, extracts features, and writes the report. Perm (hidden-only) runs from the λ sweep are included automatically when their `predictor.pt` is on the instance. Cost on a g5.xlarge: about 20 min per missing fine-tune plus a few minutes per extraction. Four fine-tunes come to roughly 1.5 h, or about $1.50.
