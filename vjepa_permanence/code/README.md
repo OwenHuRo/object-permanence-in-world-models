@@ -45,6 +45,7 @@ shard about 1 h per 75 clips; `exp_real` about 45 min.
   generated frames ("shows").
 * `exp_real.py`, `rubric.py`: zero-shot evaluation on the real TCOW Rubric videos.
 * `gen_diag.py`, `smoke.py`, `inspect_src.py`: diagnostics used during development.
+* `vel_meta.py`, `vel_extract.py`, `vel_probe.py`, `vel_aws.sh`: velocity probe on hidden tokens (see [`velocity_probe/README.md`](../../velocity_probe/README.md)).
 
 ## λ sweep: does a lighter permanence loss transfer better to real video?
 `sweep_lambda.py` fine-tunes the predictor for each (mode, λ, seed) and then runs `exp_real.py` on it, one run at a
