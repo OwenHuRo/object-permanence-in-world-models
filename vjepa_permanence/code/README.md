@@ -65,14 +65,9 @@ Cost: 8 runs at the defaults, each a fine-tune (2.5–4 h on an A10G) plus a Rub
 30–40 GPU-hours, about $30–40 on a g5.xlarge (the instance can be stopped and the sweep resumed).
 
 **AWS** (instance from the project's `aws/` scripts): copy this branch instead of `main`,
-`git archive --format=tar.gz -o /tmp/repo.tar.gz experiment/perm-lambda-sweep`, run `setup.sh` on it, run `prep-val`
-and `prep-train`, then `STOP_WHEN_DONE=1 bash ~/repo/vjepa_permanence/code/sweep_aws.sh` (downloads Rubric if missing;
-runs in tmux).
-
-Frozen teacher probes: the sweep uses `results/exp_probe_vitl_probes.pt` or Aman's `results/probes_v2.pt`. If neither
-is there, it first runs `exp_probe.py` with its default config to train `exp_probe_vitl_probes.pt` (about 2–3 h and a
-~22 GB feature cache in `$SCRATCH`; adds about $3 on a g5), then continues. Numbers then come from your own probes, so
-they can differ slightly from runs that used `probes_v2.pt`.
+`git archive --format=tar.gz -o /tmp/repo.tar.gz experiment/perm-lambda-sweep`, run `setup.sh` on it, put a frozen
+probe file in `~/perm/results/`, run `prep-val` and `prep-train`, then
+`STOP_WHEN_DONE=1 bash ~/repo/vjepa_permanence/code/sweep_aws.sh` (downloads Rubric if missing; runs in tmux).
 **Colab / Slurm**: `export ROOT=... ACCUM=2` and `python sweep_lambda.py --probes $ROOT/results/probes_v2.pt`, then
 `python sweep_report.py`.
 
