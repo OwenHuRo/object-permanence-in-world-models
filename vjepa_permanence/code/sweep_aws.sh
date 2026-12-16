@@ -1,6 +1,8 @@
 #!/usr/bin/env bash
-# Run the lambda sweep on the AWS instance set up by aws/setup.sh (needs ~/perm/env.sh, Kubric train+val, Rubric,
-# and a frozen probe file in ~/perm/results). Runs in tmux so it survives an SSH drop; all args go to sweep_lambda.py.
+# Run the lambda sweep on the AWS instance set up by aws/setup.sh (needs ~/perm/env.sh and Kubric train+val; Rubric is
+# downloaded here if missing). If ~/perm/results has no frozen probe file (exp_probe_vitl_probes.pt or probes_v2.pt),
+# the sweep trains one first with exp_probe.py (about 2-3 h on a g5). Runs in tmux so it survives an SSH drop; all args
+# go to sweep_lambda.py.
 #   bash sweep_aws.sh                                     # perm, lambdas 0,0.1,0.3,1.0, seeds 0,1
 #   STOP_WHEN_DONE=1 bash sweep_aws.sh --modes perm,perm_all
 #   tmux attach -t sweep        (detach: Ctrl-b d)        tail -f ~/perm/results/logs/sweep.log

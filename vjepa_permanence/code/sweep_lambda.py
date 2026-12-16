@@ -66,7 +66,11 @@ def main():
     ap.add_argument("--lams", type=csv_(float), default=[0.0, 0.1, 0.3, 1.0])
     ap.add_argument("--seeds", type=csv_(int), default=[0, 1])
     ap.add_argument("--modes", type=csv_(str), default=["perm"], help="perm (hidden tokens, ours) and/or perm_all")
-    ap.add_argument("--probes", default=None, help="frozen teacher probes (default: exp_probe_vitl_probes.pt or probes_v2.pt in $ROOT/results)")
+    ap.add_argument("--probes", default=None, help="frozen teacher probes (default: exp_probe_vitl_probes.pt or probes_v2.pt in "
+                    "$ROOT/results; if neither exists, exp_probe.py trains exp_probe_vitl_probes.pt first)")
+    ap.add_argument("--probe_cache", default=os.path.join(os.environ.get("SCRATCH", f"{ROOT}/scratch"), "probe_cache"),
+                    help="feature cache for exp_probe.py (~22 GB; local NVMe on AWS)")
+    ap.add_argument("--probe_args", default="", help='extra exp_probe.py args, e.g. "--epochs 1"')
     ap.add_argument("--accum", type=int, default=int(os.environ.get("ACCUM", 1)))
     ap.add_argument("--runner", default=os.environ.get("RUNNER", sys.executable), help='e.g. "python t4_run.py" on a T4')
     ap.add_argument("--prefix", default="sweep", help="run directories are ft_<prefix>_...")
@@ -79,12 +83,20 @@ def main():
     a = ap.parse_args()
 
     res = f"{ROOT}/results"
-    if a.probes is None:
-        a.probes = next((f"{res}/{f}" for f in ["exp_probe_vitl_probes.pt", "probes_v2.pt"] if os.path.exists(f"{res}/{f}")),
-                        f"{res}/exp_probe_vitl_probes.pt")
-    if not os.path.exists(a.probes) and not a.dry_run:
-        sys.exit(f"no frozen probe file at {a.probes}: run exp_probe.py or copy probes in")
     runner = shlex.split(a.runner)
+    if a.probes is None:
+        a.probes = next((f"{res}/{f}" for f in ["exp_probe_vitl_probes.pt", "probes_v2.pt"] if os.path.exists(f"{res}/{f}")), None)
+        if a.probes is None:
+            # No teacher yet: train the frozen probes with the repo's default config (exp_probe.py, Table 1), which
+            # writes exp_probe_vitl.json and exp_probe_vitl_probes.pt. About 2-3 h on an A10G.
+            print("no frozen probe file in results/: training it first with exp_probe.py", flush=True)
+            cmd = runner + ["exp_probe.py", "--cache", a.probe_cache, "--bs", "8",
+                            "--out", f"{res}/exp_probe_vitl.json"] + shlex.split(a.probe_args)
+            if sh(cmd, f"{res}/logs/probe.log", a.dry_run) != 0:
+                sys.exit(f"exp_probe.py failed: see {res}/logs/probe.log")
+            a.probes = f"{res}/exp_probe_vitl_probes.pt"
+    if not os.path.exists(a.probes) and not a.dry_run:
+        sys.exit(f"no frozen probe file at {a.probes}")
     runs = plan(a)
     print(f"ROOT={ROOT}\nprobes={a.probes}\n{len(runs)} runs: " + ", ".join(r[0] for r in runs), flush=True)
 
