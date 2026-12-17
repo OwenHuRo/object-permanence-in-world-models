@@ -51,9 +51,9 @@ On real TCOW videos the gain disappears, so closing the sim-to-real gap is the m
 
 \section{Introduction}
 World models, networks that predict how a scene evolves, are becoming the backbone of planning and
-simulation in robotics and driving~\cite{vjepa2,cosmos}.
+simulation in robotics and driving~\cite{worldmodels,dreamerv3,lecun2022,vjepa2,cosmos}.
 Acting well requires \emph{object permanence}: a ball under a cup, or a pedestrian behind a parked van,
-still exists.
+still exists. Human infants already expect this by about five months~\cite{baillargeon1985}.
 Benchmarks find that current video world models often violate it~\cite{wrop,memobench,intphys2},
 and Xie and Alanwar~\cite{tinp} report that V-JEPA~2's encoder still detects a hidden object while its predictor
 loses it within about half a second.
@@ -128,6 +128,9 @@ occludes or contains it. It trains a dedicated video transformer on synthetic Ku
 amodal masks and releases a hand-annotated real benchmark (Rubric). We use both datasets, but we do not train a tracker.
 We ask whether general-purpose world models already track, and we use TCOW's labels only to probe and to supervise a small loss.
 TAO-Amodal~\cite{taoamodal} adds amodal boxes to real videos and is a natural source of real training data (\S\ref{sec:limits}).
+Earlier, CATER~\cite{cater} posed the same question as a game: localise a ``snitch'' after it is covered by cones that then move.
+Tokmakov et al.\ build permanence into multi-object trackers with a recurrent memory~\cite{tokmakov2021,tokmakov2022}.
+Like TCOW, these are purpose-built trackers.
 
 \textbf{Permanence in world models.}
 The closest work is by Xie and Alanwar~\cite{tinp}. Using binary present/absent probes on rendered scenes, they find that
@@ -137,16 +140,19 @@ repair the predictor with a synthetic training curriculum. We differ in three wa
 loss term computed by a probe rather than a change of training data. We also test on real video.
 WROP~\cite{wrop}, MemoBench~\cite{memobench} and WorldBench~\cite{worldbench} score permanence from model
 \emph{outputs}, mostly on synthetic scenes, and IntPhys~2~\cite{intphys2} finds most video models near chance on intuitive-physics
-violations. These benchmarks say whether a model fails, not where in the model the information is lost.
+violations, as did its predecessor IntPhys~\cite{intphys} and the Physion prediction benchmark~\cite{physion}.
+Garrido et al.~\cite{garrido2025} find that V-JEPA is surprised by permanence violations. These studies say whether a model
+fails, not where in the model the object's location is lost.
 
-\textbf{Latent predictive models.} V-JEPA~\cite{vjepa1} and V-JEPA~2~\cite{vjepa2} learn video features by predicting masked
+\textbf{Latent predictive models.} Following I-JEPA~\cite{ijepa}, V-JEPA~\cite{vjepa1} and V-JEPA~2~\cite{vjepa2} learn video features by predicting masked
 or future features in latent space instead of pixels. V-JEPA~2 adds a predictor that forecasts future features and is used
-for planning. DINO-Foresight~\cite{dinof} forecasts future DINOv2 features. We test our loss on all three.
+for planning. DINO-Foresight~\cite{dinof} forecasts future DINOv2~\cite{dinov2} features. We test our loss on all three.
 
 \textbf{Probing generators.}
 Linear probes~\cite{alain2016} on video-diffusion activations can decode physical plausibility even when the generated video
 violates it~\cite{invisiblehand}, i.e.\ the model ``knows more than it shows''. We run the same knows-versus-shows test for object location
-under occlusion and find no such gap.
+under occlusion and find no such gap. Following Hewitt and Liang~\cite{hewitt2019}, who showed that a probe's accuracy
+means little without control tasks, we report every probe next to controls that need no memory.
 
 \section{Method}
 \subsection{Data and labels}
@@ -166,7 +172,7 @@ when it is hidden, and the target mask when it reappears.
 The predictor receives the encoder output of the first 4 tokens and forecasts features
 $\hat z_t$ for tokens $4..7$. We run the encoder on the context frames \emph{only}; the library's
 default forward pass encodes the whole clip, which would leak the future into the context.
-\textbf{Generative world model.} Wan2.1-VACE-1.3B~\cite{wan,vace}, a flow-matching diffusion transformer.
+\textbf{Generative world model.} Wan2.1-VACE-1.3B~\cite{wan,vace}, a diffusion transformer~\cite{dit} trained with flow matching~\cite{flowmatching}.
 We condition it on 17 context frames, mark the next 16 frames as to-be-generated (gray, mask on), and sample
 with 20 Euler steps. \emph{Knows} features are DiT activations at layer $\ell$ and noise level $\sigma$:
 either from noised \emph{real} future latents in one forward pass ($\ell\in\{10,20,28\}$,
@@ -265,11 +271,9 @@ Most of the apparent hidden-object signal therefore comes from slivers of the ob
 visible, and from static scene cues, not from memory.
 Figure~\ref{fig:age} shows that hit rates for all frozen readouts fall with occlusion age.
 
-The predictor is the weakest link, and not only under occlusion. Its forecasts barely localise
-\emph{visible} future objects (0.196 vs 0.480 for the encoder): over $\sim$1.3\,s the predicted
-features lose object identity. The encoder probe transfers poorly to predicted features
-(0.155 visible), so predicted features drift away from the encoder's feature space.
-This matches the ``tracking is not permanence'' finding of~\cite{tinp}, now measured spatially.
+The predictor is the weakest link, even without occlusion: its forecasts barely localise \emph{visible} objects
+(0.196 vs 0.480 for the encoder), and the encoder probe transfers poorly to them (0.155), so predicted features drift
+from the encoder's space. This matches~\cite{tinp}, now measured spatially.
 
 \textbf{Real videos (zero-shot).} We apply the Kubric-trained probes to Rubric (Table~\ref{tab:real}).
 For hidden targets, \hit{} counts whether the arg-max lands on the occluder or container hiding the target.
@@ -312,10 +316,9 @@ level finds hidden ones: the best is 0.071 [0.03, 0.12], below the latent copy-f
 and only about $4\times$ chance. The object's position is not linearly decodable from the activations once it is hidden.
 \emph{Shows.} On hidden tokens, the encoder probe does about as well on generated frames as on the
 real future (0.118 vs 0.137; paired difference $-0.02$ [$-0.09$, 0.05]); both are at copy-forward level (0.114).
-Since the readout on real frames is itself no better than copy-forward, ``shows'' is bounded by the readout,
-not by the generator. On visible tokens, generated frames do lose ground (0.25 vs 0.35).
-We find no ``knows more than it shows'' gap: the generator is no better than copying, internally or in its output
-(a 36-clip pilot that suggested a larger output-side loss did not replicate).
+Since the readout on real frames is no better than copy-forward, ``shows'' is bounded by the readout.
+On visible tokens, generated frames do lose ground (0.25 vs 0.35). There is no ``knows more than it shows'' gap:
+the generator is no better than copying, internally or in its output.
 
 
 \begin{table}[t]
@@ -498,8 +501,8 @@ It does not yet carry over to real video, which is the main thing to fix next.
 
 \section*{Team contributions}
 \pending{(Draft, to confirm.)}
-\textbf{A.~Upganlawar:} probe and controls, frozen V-JEPA~2 and Wan experiments, the fine-tuning method and V-JEPA~2 runs, Rubric evaluation, writing.
-\textbf{H.~Hu:} V-JEPA~1 and DINO-Foresight runs, Wan reappearance example, moving-target, age, displacement and zero-visibility analyses, mass loss and appearance memory.
+\textbf{A.~Upganlawar:} probes, frozen V-JEPA~2 and Wan studies, fine-tuning method and runs, Rubric evaluation, writing.
+\textbf{H.~Hu:} V-JEPA~1/DINO-Foresight runs, Wan example, motion/age/displacement/visibility analyses, mass loss, appearance memory.
 \textbf{A.~Sugumar:} $\lambda$ sweep, constant-velocity baseline, velocity probe, augmented teacher.
 Code is attached on CourseWorks.
 
@@ -522,6 +525,22 @@ Code is attached on CourseWorks.
 \bibitem{vjepa1} A.~Bardes et al. Revisiting feature prediction for learning visual representations from video. arXiv:2404.08471, 2024.
 \bibitem{dinof} E.~Karypidis et al. DINO-Foresight: looking into the future with DINO. arXiv:2412.11673, 2024.
 \bibitem{dice} F.~Milletari, N.~Navab, S.-A.~Ahmadi. V-Net: fully convolutional neural networks for volumetric medical image segmentation. 3DV 2016.
+\bibitem{worldmodels} D.~Ha, J.~Schmidhuber. World models. arXiv:1803.10122, 2018.
+\bibitem{dreamerv3} D.~Hafner, J.~Pasukonis, J.~Ba, T.~Lillicrap. Mastering diverse domains through world models. arXiv:2301.04104, 2023.
+\bibitem{lecun2022} Y.~LeCun. A path towards autonomous machine intelligence. OpenReview, 2022.
+\bibitem{baillargeon1985} R.~Baillargeon, E.~S.~Spelke, S.~Wasserman. Object permanence in five-month-old infants. Cognition 20(3):191--208, 1985.
+\bibitem{cater} R.~Girdhar, D.~Ramanan. CATER: a diagnostic dataset for compositional actions and temporal reasoning. ICLR 2020.
+\bibitem{tokmakov2021} P.~Tokmakov, J.~Li, W.~Burgard, A.~Gaidon. Learning to track with object permanence. ICCV 2021.
+\bibitem{tokmakov2022} P.~Tokmakov, A.~Jabri, J.~Li, A.~Gaidon. Object permanence emerges in a random walk along memory. ICML 2022.
+\bibitem{intphys} R.~Riochet et al. IntPhys: a framework and benchmark for visual intuitive physics reasoning. arXiv:1803.07616, 2018.
+\bibitem{physion} D.~M.~Bear et al. Physion: evaluating physical prediction from vision in humans and machines. NeurIPS Datasets and Benchmarks 2021.
+\bibitem{garrido2025} Q.~Garrido et al. Intuitive physics understanding emerges from self-supervised pretraining on natural videos. arXiv:2502.11831, 2025.
+\bibitem{ijepa} M.~Assran et al. Self-supervised learning from images with a joint-embedding predictive architecture. CVPR 2023.
+\bibitem{dinov2} M.~Oquab et al. DINOv2: learning robust visual features without supervision. TMLR 2024.
+\bibitem{hewitt2019} J.~Hewitt, P.~Liang. Designing and interpreting probes with control tasks. EMNLP 2019.
+\bibitem{dit} W.~Peebles, S.~Xie. Scalable diffusion models with transformers. ICCV 2023.
+\bibitem{flowmatching} Y.~Lipman, R.~T.~Q.~Chen, H.~Ben-Hamu, M.~Nickel, M.~Le. Flow matching for generative modeling. ICLR 2023.
+\bibitem{sam2} N.~Ravi et al. SAM 2: segment anything in images and videos. arXiv:2408.00714, 2024.
 \end{thebibliography}
 }
 
@@ -548,7 +567,7 @@ A1 and B continue from frames 0--17 and 0--9; A2 predicts each frame $t$ from th
 The frozen Wan VAE reconstructs the real clip faithfully, so the decoder is not the bottleneck.
 After watching the whole occlusion (A1), the generator never brings the carton back; from before it (B), the scene drifts.
 Only with every real frame up to $t{-}1$ (A2) does the carton reappear, once real frames already show part of it:
-copying, not permanence. SAM~2.1, prompted at frame 0, loses the target even on the \emph{real} clip, which is why we
+copying, not permanence. SAM~2.1~\cite{sam2}, prompted at frame 0, loses the target even on the \emph{real} clip, which is why we
 read out generated frames with our amodal probe.
 
 \section{Deviations from the proposal}
