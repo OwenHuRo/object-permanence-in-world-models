@@ -45,6 +45,7 @@ shard about 1 h per 75 clips; `exp_real` about 45 min.
   generated frames ("shows").
 * `exp_real.py`, `rubric.py`: zero-shot evaluation on the real TCOW Rubric videos.
 * `gen_diag.py`, `smoke.py`, `inspect_src.py`: diagnostics used during development.
+* `train_teacher.py`, `aug_aws.sh` (and `AugKubricClips` in `common.py`): teacher probe trained on augmented Kubric (see below).
 * `vel_meta.py`, `vel_extract.py`, `vel_probe.py`, `vel_aws.sh`: velocity probe on hidden tokens (see [`velocity_probe/README.md`](../../velocity_probe/README.md)).
 
 ## λ sweep: does a lighter permanence loss transfer better to real video?
@@ -79,4 +80,41 @@ python sweep_lambda.py --lams 0,0.3 --seeds 0,1 --probes $ROOT/results/smoke_pro
     --ft_args "--model $ROOT/models/vjepa2-tiny --epochs 2 --bs 2 --workers 0 --probe_epochs 1 --log_every 1" \
     --real_args "--model $ROOT/models/vjepa2-tiny"
 python sweep_report.py --smooth 2
+```
+
+## Augmented teacher: does a teacher trained on varied data make the permanence loss transfer?
+In the λ sweep, Perm raised Kubric hidden hit but left Rubric at about copy-forward (0.427). One reading is that the
+frozen teacher probe encodes a Kubric-specific target. This experiment retrains only the teacher, on more varied data,
+and repeats Perm λ = 0.1 against the Vanilla (λ = 0) runs.
+
+* `AugKubricClips` (`common.py`): each train clip appears `--views` times, once as is and otherwise with one random
+  horizontal flip, square crop (side 0.6–1 of the frame, resized back) and colour jitter (brightness, contrast,
+  saturation ±0.3, hue ±0.05) applied to every frame and to the target's amodal masks. A crop that breaks the clip
+  selection rule (target visible and large enough at token 0, hidden later) is redrawn. Kubric's visibility fractions
+  are kept. No synthetic occluders yet.
+* `train_teacher.py`: caches encoder features only (about 4 MB per view, so about 8 GB for 4 views) and fits the
+  `enc` probe with `exp_probe.py`'s `train_probe` + `calibrate`, unchanged. It scores on unaugmented Kubric val and
+  writes `results/teacher_aug_probes.pt` (`{"enc": ...}`, loadable by `exp_finetune.py` and `exp_real.py`) and `.json`.
+* `aug_aws.sh` (AWS, tmux session `augteacher`, log `results/logs/aug_teacher.log`):
+  1. trains the teacher (all train clips × `VIEWS=4`);
+  2. scores it on Rubric with the frozen encoder (`exp_real.py`, the `enc` row; the old teacher gets 0.408) and
+     stops there unless it beats copy-forward (`FORCE_SWEEP=1` overrides);
+  3. runs `sweep_lambda.py --prefix aug --lams 0,0.1 --seeds $SEEDS` (default 0,1,2) with the new teacher. Vanilla
+     does not use the teacher, so complete `ft_sweep_vanilla_lam0_s*` runs are linked in as `ft_aug_vanilla_lam0_s*`
+     and only missing seeds train;
+  4. `sweep_report.py --prefix aug` writes `results/aug_report/`.
+
+  `STOP_WHEN_DONE=1 bash ~/repo/vjepa_permanence/code/aug_aws.sh`. Estimated cost on a g5.xlarge with the data
+  already prepared: teacher 25–35 min (estimate), each fine-tune about 20 min plus its Rubric eval; seeds 0,1,2 with
+  the sweep's two Vanilla runs present means 4 fine-tunes. The Rubric numbers use the fresh probe fit on the
+  fine-tuned predictor (unaugmented Kubric), as in the sweep, so only the training signal differs from the sweep.
+  The report's teacher-probe Kubric column is not comparable between reused and newly trained Vanilla runs, since
+  each reports the teacher it was run with.
+
+CPU smoke test (after `make_smoke_data.py`; `HOME` points at a folder holding `perm/env.sh` with `ROOT`, `SCRATCH`,
+`RUNNER=python`, `ACCUM=1`):
+```bash
+M="--model $ROOT/models/vjepa2-tiny"
+IN_TMUX_AUG=1 VIEWS=3 SEEDS=0,1 FORCE_SWEEP=1 TEACHER_ARGS="$M --epochs 1 --bs 2 --workers 0" \
+  FT_ARGS="$M --epochs 1 --bs 2 --workers 0 --probe_epochs 1" REAL_ARGS="$M" bash aug_aws.sh
 ```
