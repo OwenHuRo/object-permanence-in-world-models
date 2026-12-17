@@ -1,4 +1,4 @@
-"""Add target probability mass or peak ranking supervision to V-JEPA 1 Perm-all."""
+"""Compute spatial supervision on both V-JEPA grids and fit V-JEPA 1 from formal caches."""
 
 import argparse
 from pathlib import Path
@@ -15,10 +15,16 @@ def target_support(occupancy, valid):
 
 
 def spatial_penalty(scores, positive, objective):
-    """Compute a penalty per future map from raw teacher logits on the native 14 × 14 grid."""
-    maps = scores.float().reshape(-1, 1, 14, 14)
-    resized = F.interpolate(maps, size=(16, 16), mode="bilinear", align_corners=False)
-    logits = resized.reshape_as(positive)
+    """Return penalties on the 16-cell evaluation grid for 14- or 16-cell native logits."""
+    if scores.shape[:-2] != positive.shape[:-1] or positive.shape[-1] != 256:
+        raise ValueError("Expected matching target times and 256 evaluation cells")
+    if scores.shape[-2:] == (14, 14):
+        maps = scores.float().reshape(-1, 1, 14, 14)
+        logits = F.interpolate(maps, size=(16, 16), mode="bilinear", align_corners=False).reshape_as(positive)
+    elif scores.shape[-2:] == (16, 16):
+        logits = scores.float().flatten(-2)
+    else:
+        raise ValueError("Expected 14 x 14 or 16 x 16 scores")
     if objective == "rank":
         best = logits.masked_fill(~positive, -1e4).amax(-1)
         rival = logits.masked_fill(positive, -1e4).amax(-1)
@@ -28,6 +34,13 @@ def spatial_penalty(scores, positive, objective):
     support = positive | ~positive.any(-1, keepdim=True)
     target = logits.masked_fill(~support, -torch.inf)
     return logits.logsumexp(-1) - target.logsumexp(-1)
+
+
+def mass_loss(scores, occupancy, valid):
+    """Average over eligible future maps in one logical batch, including all eight V-JEPA 2 clips."""
+    positive, eligible = target_support(occupancy, valid)
+    penalties = spatial_penalty(scores, positive, "mass")
+    return (penalties * eligible).sum() / eligible.sum().clamp_min(1)
 
 
 def accumulate_gradients(model, teacher, train, batch, device, objective, weight):
@@ -142,7 +155,14 @@ def check_loss():
         gradient = torch.autograd.grad(loss, scores)[0]
         expected_gradient = torch.autograd.grad(reference, scores, retain_graph=True)[0]
         torch.testing.assert_close(gradient, expected_gradient)
-    print("Mass and Rank support, values and gradients passed.")
+    native = torch.linspace(-2, 2, 4 * 256).reshape(1, 4, 16, 16).requires_grad_()
+    loss = mass_loss(native, occupancy, torch.tensor([[True, True, True, False]]))
+    reference = -native[0, 0].flatten().softmax(0)[1:3].sum().log()
+    torch.testing.assert_close(loss, reference)
+    torch.testing.assert_close(torch.autograd.grad(loss, native)[0], torch.autograd.grad(reference, native)[0])
+    empty = mass_loss(native, occupancy, torch.zeros_like(eligible))
+    assert empty.item() == 0 and torch.autograd.grad(empty, native)[0].count_nonzero() == 0
+    print("Mass and Rank checks passed on the V-JEPA 1 grid. Native V-JEPA 2 Mass also passed.")
 
 
 def main():

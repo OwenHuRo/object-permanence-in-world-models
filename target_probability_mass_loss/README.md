@@ -1,8 +1,21 @@
-# Target probability mass loss for V-JEPA 1
+# Target probability mass loss for V-JEPA 1 and V-JEPA 2
 
-Can a predictor localize a moving object more accurately if training rewards **all the probability assigned to the target region**? We added one loss term to the original V-JEPA 1 predictor and kept the model, data and training budget unchanged.
+A forecast can place most of its probability on the right object and still put its highest peak on the background. We tested whether rewarding all acceptable target cells improves localization during occlusion. Mass changes the training loss and leaves the predictor architecture and inference cost unchanged.
 
-On the expanded Kubric holdout, Mass raises Hidden Move Hit from **30.28% to 30.62%** and mask IoU from **6.64% to 7.01%**. The Hit gain is small and its interval includes zero. We keep Perm-all as the baseline.
+## Does the gain carry over to both models?
+
+We took the weight of 0.3 from the V-JEPA 1 validation sweep and applied it to both models. Each comparison uses the same 2,471 moving target times in 620 TCOW Kubric Random holdout scenes. Both point estimates are positive, but both 95% intervals include zero.
+
+| Model | Split | Perm-all Hit | Mass 0.3 Hit | Change, pp [95% CI] |
+|---|---|---:|---:|---:|
+| V-JEPA 1 | Validation | 29.24% | 32.20% | +2.97 [−0.89, 7.23] |
+| V-JEPA 1 | Holdout | 30.28% | 31.22% | +0.93 [−0.19, 2.09] |
+| V-JEPA 2 | Validation | 24.72% | 27.54% | +2.82 [−0.58, 6.45] |
+| V-JEPA 2 | Holdout | 30.68% | 31.17% | +0.50 [−0.67, 1.67] |
+
+The peak and mask metrics tell different stories. At 0.3, holdout mask IoU went from 6.64% to 6.70% on V-JEPA 1 and from 9.35% to 8.98% on V-JEPA 2. On continuously visible validation clips, Hit changed by −1.87 and +0.56 points respectively. See the [per-seed results](results/cross_model.csv) and [paired comparisons](results/cross_model_paired.csv).
+
+We restored the V-JEPA 1 fits and trained fresh V-JEPA 2 baselines and treatments from the same ViT-L/16 initialization. The earlier team checkpoints were unavailable. Both V-JEPA 2 arms used the team predictor's default mask index 1 (zero-based). We verified that changing future pixels leaves the forecast unchanged. The holdout had already been examined, so we treat these comparisons as exploratory.
 
 ## Why supervise the whole target region?
 
@@ -19,9 +32,9 @@ L_{\mathrm{Mass}} = -\log \frac{\sum_{i\in A} \exp(z_i)}{\sum_j \exp(z_j)}, \qqu
 L = L_{\mathrm{Perm\text{-}all}} + \lambda L_{\mathrm{Mass}}.
 $$
 
-We resize the teacher logits from 14 × 14 to the 16 × 16 Hit grid with bilinear interpolation. Both auxiliary losses use the same valid future times with at least one target and one non-target cell. Rank uses $\mathrm{softplus}(\max_{j\notin A}z_j - \max_{i\in A}z_i)$. The weight below applies only to the auxiliary term.
+For V-JEPA 1 we resize the 14 × 14 teacher logits to the 16 × 16 Hit grid with bilinear interpolation. V-JEPA 2 already uses a 16 × 16 grid. Both auxiliary losses use the same valid future times with at least one target and one non-target cell. Rank uses $\mathrm{softplus}(\max_{j\notin A}z_j - \max_{i\in A}z_i)$. The weight below applies only to the auxiliary term.
 
-## Hidden Move Hit
+## V-JEPA 1 at weight 0.1
 
 | Split | Times / scenes | Perm-all | Rank 0.1 | Mass 0.1 | Mass − Perm-all, pp [95% CI] |
 |---|---:|---:|---:|---:|---:|
@@ -33,7 +46,7 @@ On the holdout, Mass improves Hit over Rank by 0.78 percentage points [0.12, 1.4
 
 ![Paired Hit differences with scene intervals and the trade-off between moving and continuously visible targets](results/effects.png)
 
-## How much weight should the loss receive?
+## V-JEPA 1 validation sweep
 
 | Mass weight | Hidden Move Hit | Hidden Move IoU | Continuously visible Hit |
 |---|---:|---:|---:|
@@ -42,26 +55,27 @@ On the holdout, Mass improves Hit over Rank by 0.78 percentage points [0.12, 1.4
 | 0.3 | **32.20%** | 6.81% | 85.21% |
 | 1.0 | 30.65% | 6.89% | 84.55% |
 
-The validation sweep peaks at 0.3 for Hit and 0.1 for IoU. Increasing the weight also reduces Hit on 356 continuously visible times from 89 clips that share validation scenes. **Only 0.1 was evaluated on the holdout and Test.** The 0.3 result is a development finding.
+The validation sweep peaks at 0.3 for Hit and 0.1 for IoU. Increasing the weight also reduces Hit on 356 continuously visible times from 89 clips that share validation scenes. We subsequently evaluated 0.3 on the holdout. Only 0.1 was evaluated on official Test.
 
 ## Controls and scoring
 
-We used the [original cross-model protocol](https://github.com/OwenHuRo/object-permanence-in-world-models/tree/0ffe385fe842098a76100f662cca279cefe672f1/cross_model_generality) with 1,210 training clips, paired seeds 0–2, four epochs and 604 AdamW updates per fit. The encoder and teacher probe stay frozen. Each run trains a fresh readout for ten epochs on visible training times only. The two external splits use the trained readouts without recalibration.
+We used the [original cross-model protocol](https://github.com/OwenHuRo/object-permanence-in-world-models/tree/0ffe385fe842098a76100f662cca279cefe672f1/cross_model_generality) with 1,210 training clips, paired seeds 0–2, four epochs and 604 AdamW updates per fit. The encoder and teacher probe stay frozen. Each run trains a fresh readout for ten epochs on visible training times only. All external scores use the trained readouts without recalibration. At 0.3, we add the mean penalty over eligible maps in a batch of eight clips to Perm-all, keeping the original location term at weight one. The V-JEPA 2 training step uses `mass_loss(logits, occupancy, valid)` from [mass_loss.py](mass_loss.py) on the four future grids.
 
 Hidden Move includes valid future pairs with mean visibility below 20% and physical translation through the scoring time. For Move, the 3D center must move more than 0.05 object diameters from its anchor and either exceed 0.20 diameters per second or reach a displacement above 0.10 diameters. Motion labels only select evaluation examples. A Hit requires the peak cell to lie in $A$. IoU measures overlap with the full amodal mask on a 64 × 64 grid. We average over times within each seed and then over seeds. The 95% intervals use 20,000 paired scene bootstrap draws, retaining all times and all three fitted seeds in each sampled scene. Differences use unrounded scores.
 
 ## Reproduce the comparison
 
-From the repository root, use Python 3.11, NumPy and Matplotlib to rebuild the [per-seed scores](results/summary.csv), [paired differences](results/paired.csv) and figure from the [archived observations](data/scores.npz). No GPU or weights are needed. The optional second command checks the loss values, eligible cells and gradients on CPU with PyTorch.
+From the repository root, use Python 3.11, NumPy and Matplotlib to rebuild the [per-seed scores](results/summary.csv), [paired differences](results/paired.csv) and figure from the [archived observations](data/scores.npz). No GPU or weights are needed. The optional last command checks the loss values, eligible cells and gradients on CPU with PyTorch.
 
 ```bash
 python target_probability_mass_loss/rebuild.py
+python target_probability_mass_loss/cross_model.py
 python target_probability_mass_loss/mass_loss.py --check
 ```
 
-The archive identifies each observation by clip, scene and forecast horizon in raw frames. Score arrays use method × seed × target time. CSV rates and differences are fractions.
+The first command rebuilds the original V-JEPA 1 comparisons. The second reads the [two-model archive](data/cross_model.npz) and rebuilds the 0.3 comparisons. Both archives identify each observation by clip, scene and forecast horizon in raw frames. Score arrays use method × seed × target time, with a leading model axis in the two-model archive. CSV rates and differences are fractions.
 
-### Optional training run
+### Optional V-JEPA 1 training run
 
 Prepare the V-JEPA 1 formal caches and teacher in a separate checkout using the [training instructions at 0ffe385](https://github.com/OwenHuRo/object-permanence-in-world-models/blob/0ffe385fe842098a76100f662cca279cefe672f1/cross_model_generality/code/README.md). Set `CROSS_CODE` to the absolute path of that checkout's `cross_model_generality/code` directory. From this branch's root, run one CUDA fit with
 
