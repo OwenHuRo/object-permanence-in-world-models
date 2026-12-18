@@ -20,7 +20,7 @@ Where the code for each part of the report lives:
 
 ## Cross-model generality on Kubric
 
-We tested whether the permanence supervision used with V-JEPA 2 also improves hidden-object localization with V-JEPA 1 and DINO-Foresight. [Table 4 results and protocols](cross_model_generality/README.md)
+We tested whether the permanence supervision used with V-JEPA 2 also improves hidden-object localization with V-JEPA 1 and DINO-Foresight. [Results (report Fig. 2) and protocols](cross_model_generality/README.md)
 
 ## Reappearance after occlusion
 
