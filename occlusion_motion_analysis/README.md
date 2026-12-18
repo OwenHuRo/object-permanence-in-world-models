@@ -39,6 +39,26 @@ The usual Hidden threshold allows a small visible fragment. As a separate valida
 
 On V-JEPA 2, Perm-all gains 10 points over Perm at zero visibility. Both reach 37.99% on the remaining 179 hidden times. DINO-Foresight favors hidden-only supervision and forecasts a single frame, so comparisons should stay within each model. This exploratory check concerns the scored frames only. [Paired scene intervals](results/visibility_effects.csv) use 10,000 bootstrap draws with the fitted seeds held constant.
 
+## Does Perm-all beat simple physics?
+
+Copy is a static guess, so it understates what a moving target's history gives away for free. A constant-velocity baseline slides the last visible amodal mask along the image-plane velocity of its centroid, fitted over the last two (CV-2) or three (CV-3) visible tokens, and is otherwise scored exactly like Copy. With zero velocity it reproduces the archived Copy Hit on all 558 validation rows.
+
+| Validation, Move (236 times) | Copy | CV-2 | CV-3 | Vanilla | Perm | Perm-all |
+|---|---:|---:|---:|---:|---:|---:|
+| V-JEPA 2 | 4.66% | 8.90% | 6.36% | 14.55% | 24.58% | **27.54%** |
+| V-JEPA 1 | 4.66% | 8.90% | 6.36% | 12.43% | 25.00% | **29.24%** |
+
+Constant velocity beats Copy by 4.2 points [0.4, 9.1] but Perm-all still leads CV-2 by 18.6 [9.9, 27.6] on V-JEPA 2 and 20.3 [10.8, 30.1] on V-JEPA 1 (95% scene bootstrap). In 79 of the 236 times only one visible token precedes the occlusion, so CV equals Copy; on the other 157, CV-2 reaches 13.38% against 7.01% for Copy. CV-2 hits nothing from occlusion age 4 on, while Perm-all stays above 21%. The [full table](results/constant_velocity_validation.csv) breaks results down by age and by the length of the hidden run within the clip, for every motion group.
+
+The masks are not in the repository. From the repository root:
+
+```bash
+python occlusion_motion_analysis/constant_velocity.py fetch --split Validation
+python occlusion_motion_analysis/constant_velocity.py score --split Validation
+```
+
+`fetch` reads only the needed segmentation PNGs from the public TCOW zip with range requests (about 6 MB for validation) into `~/datasets/tcow/kubric_random/cv_masks/`.
+
 ## How the evaluation works
 
 | V-JEPA 1 split | Scene IDs (inclusive) | Scenes | Clips | Hidden times |
