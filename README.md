@@ -1,5 +1,23 @@
 # Object Permanence in World Models
 
+## Final report
+
+[Report PDF](vjepa_permanence/report/report.pdf) · [LaTeX source](vjepa_permanence/report/report.tex)
+
+Where the code for each part of the report lives:
+
+| Report | Folder |
+|---|---|
+| §3, §4.1–4.3, Tables 1–4: probes, Wan knows vs. shows, V-JEPA 2 fine-tuning, real-video (Rubric) evaluation | [vjepa_permanence/code](vjepa_permanence/code/README.md) |
+| §4.3, Fig. 2: V-JEPA 1 and DINO-Foresight | [cross_model_generality](cross_model_generality/README.md) |
+| §4.4, Table 5: moving targets, occlusion age, zero visibility, constant-velocity baseline | [occlusion_motion_analysis](occlusion_motion_analysis/README.md) |
+| §4.4: image displacement | [image_displacement](image_displacement/README.md) |
+| §4.5, Appendix C: λ sweep | [vjepa_permanence/code](vjepa_permanence/code/README.md) (`sweep_lambda.py`), results in `results/perm_lambda_sweep/` |
+| Appendix A: Wan reappearance example | [reappearance_experiment](reappearance_experiment/README.md) |
+| Appendix D: mass loss and appearance memory | [target_probability_mass_loss](target_probability_mass_loss/README.md), [fixed_appearance](fixed_appearance/README.md) |
+| Appendix E: velocity probe | [velocity_probe](velocity_probe/README.md) |
+| §5: augmented teacher (in progress) | [vjepa_permanence/code](vjepa_permanence/code/README.md) (`train_teacher.py`, `aug_aws.sh`) |
+
 ## Cross-model generality on Kubric
 
 We tested whether the permanence supervision used with V-JEPA 2 also improves hidden-object localization with V-JEPA 1 and DINO-Foresight. [Table 4 results and protocols](cross_model_generality/README.md)
