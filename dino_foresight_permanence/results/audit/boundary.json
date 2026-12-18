@@ -1,0 +1,16 @@
+{
+  "clip": "kubcon_v10_scn00000_p0_v0_obj006_s01",
+  "actual_frames": [
+    3,
+    7,
+    11,
+    15,
+    19
+  ],
+  "masked_future_change_max": 0.0,
+  "observed_only_max": 0.0,
+  "sdpa_fp32_max": 1.8358230590820312e-05,
+  "sdpa_fp32_mean": 7.214605375338579e-07,
+  "strict_state_loading": true,
+  "official_pca_arrays_exact": true
+}

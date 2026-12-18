@@ -1,0 +1,92 @@
+{
+  "args": {
+    "model": "V-JEPA 1 ViT-L/16",
+    "mode": "perm",
+    "seed": 0,
+    "lam": 1.0,
+    "epochs": 4,
+    "bs": 8,
+    "lr": 3e-05,
+    "microbatch": 2
+  },
+  "steps": 604,
+  "source_artifact_sha256": {
+    "tokens.npz": "30d408d84f3dea380f9767e5661a62840d5ca6c8d16ea9277ff88951c0295a2c",
+    "clean_tokens.npz": "4df09045d772aa46a0566822a953f745d6a8d2ada20405171cc3a459fcdd2fd9"
+  },
+  "fresh_fit": {
+    "threshold": 1.5,
+    "calibration_clips": 832,
+    "calibration_visible_tubelets": 2345,
+    "calibration_iou": 0.3098308608966516,
+    "calibration_nonempty_fraction": 0.9266524520255863,
+    "seed": 0,
+    "epochs": 10,
+    "batch_size": 32,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "visible_tubelets": 3395,
+    "positive_weight": 50.0,
+    "rank": 128,
+    "indices_sha256": "97bae263db5716a4b22fc521cbec86bec944fe040da69ea4d30810416a440901",
+    "epoch_losses": [
+      2.7675144264572547,
+      1.4424189046809548,
+      1.2319460103386326,
+      1.1050958539310254,
+      1.0223930493781441,
+      0.9722096198483517,
+      0.9300177771794168,
+      0.901516937895825,
+      0.8890336124520553,
+      0.8832446587713141
+    ],
+    "state_sha256": "e33b7c787136926e2ede4a978bc15b26acc3c88228fd3f80cb723acb94734e89"
+  },
+  "initial_sha256": "6f43c59d73815d093bd64919877e6fc32346bf63b8c0d5f1547ef9d25543fb9d",
+  "teacher_sha256": "3f6e2d6049c7408e5ca169cd22292be498b5329cae7eb00a8b98fbc03f27b20f",
+  "order_sha256": "e260dd9abe6868a1601908dc959ec129b132ee4ac2c0ce0df7ab9cb4128f89c9",
+  "fresh_probe": {
+    "hit": {
+      "visible": [
+        0.31756756756756754,
+        148
+      ],
+      "hidden_all": [
+        0.2831541218637993,
+        279
+      ],
+      "hidden_strict": [
+        0.19863013698630136,
+        146
+      ]
+    },
+    "iou": {
+      "visible": [
+        0.08164002075225014,
+        148
+      ],
+      "hidden_all": [
+        0.07203474219330991,
+        279
+      ],
+      "hidden_strict": [
+        0.05427512806387338,
+        146
+      ]
+    }
+  },
+  "before": {
+    "all": 0.5712526477873325,
+    "visible": 0.5773661748783009,
+    "hidden": 0.5720217136072001,
+    "strict": 0.5743855462498861
+  },
+  "after": {
+    "all": 0.5815217839063782,
+    "visible": 0.584602578266247,
+    "hidden": 0.5831235598065092,
+    "strict": 0.585824431621865
+  },
+  "clean_prediction_loss": 0.5806216980968968
+}

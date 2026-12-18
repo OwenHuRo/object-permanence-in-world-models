@@ -1,0 +1,9 @@
+/models/
+/outputs/*/formal/
+/outputs/*/pilot/
+/outputs/*/analysis/pilot/
+/outputs/*/analysis/vjepa2_reference/
+/outputs/*/analysis/*.json
+/outputs/*/analysis/formal/*
+!/outputs/*/analysis/formal/comparison.csv
+/outputs/permanence_model_comparison/*.png

@@ -1,5 +1,9 @@
 # Object Permanence in World Models
 
+## Cross-model generality on Kubric
+
+We tested whether the permanence supervision used with V-JEPA 2 also improves hidden-object localization with V-JEPA 1 and DINO-Foresight. [Table 4 results and protocols](cross_model_generality/README.md)
+
 ## Occlusion event table
 
 The [event table](occlusion_analysis/occlusion_events.csv) lists 264 occlusion events from the TCOW Kubric Random validation split. Each row follows one target that was visible immediately before becoming fully occluded for at least eight consecutive frames.

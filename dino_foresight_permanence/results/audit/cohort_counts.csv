@@ -1,0 +1,37 @@
+model,protocol,raw_target_frames,split,group,manifest_clips,manifest_scenes,scored_clips,scored_scenes,scored_targets
+DINO-Foresight lowres,single-frame forecast,s+18,train,valid,1210,733,1189,727,1189
+DINO-Foresight lowres,single-frame forecast,s+18,train,hidden,1210,733,535,396,535
+DINO-Foresight lowres,single-frame forecast,s+18,train,strict,1210,733,345,280,345
+DINO-Foresight lowres,single-frame forecast,s+18,train,visible,1210,733,211,191,211
+V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",train,valid,1210,733,1195,728,4699
+V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",train,hidden,1210,733,901,589,2288
+V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",train,strict,1210,733,559,410,1458
+V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",train,visible,1210,733,379,314,883
+V-JEPA 1,first future tubelet,"s+(16,18)",train,valid,1210,733,1189,727,1189
+V-JEPA 1,first future tubelet,"s+(16,18)",train,hidden,1210,733,521,400,521
+V-JEPA 1,first future tubelet,"s+(16,18)",train,strict,1210,733,317,260,317
+V-JEPA 1,first future tubelet,"s+(16,18)",train,visible,1210,733,198,175,198
+DINO-Foresight lowres,single-frame forecast,s+18,val,valid,152,100,149,98,149
+DINO-Foresight lowres,single-frame forecast,s+18,val,hidden,152,100,60,47,60
+DINO-Foresight lowres,single-frame forecast,s+18,val,strict,152,100,38,32,38
+DINO-Foresight lowres,single-frame forecast,s+18,val,visible,152,100,32,28,32
+V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,valid,152,100,149,98,581
+V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,hidden,152,100,109,80,279
+V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,strict,152,100,62,43,146
+V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,visible,152,100,57,49,148
+V-JEPA 1,first future tubelet,"s+(16,18)",val,valid,152,100,149,98,149
+V-JEPA 1,first future tubelet,"s+(16,18)",val,hidden,152,100,63,52,63
+V-JEPA 1,first future tubelet,"s+(16,18)",val,strict,152,100,31,26,31
+V-JEPA 1,first future tubelet,"s+(16,18)",val,visible,152,100,30,26,30
+DINO-Foresight lowres,single-frame forecast,s+18,clean_val,valid,89,89,89,89,89
+DINO-Foresight lowres,single-frame forecast,s+18,clean_val,hidden,89,89,0,0,0
+DINO-Foresight lowres,single-frame forecast,s+18,clean_val,strict,89,89,0,0,0
+DINO-Foresight lowres,single-frame forecast,s+18,clean_val,visible,89,89,89,89,89
+V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,valid,89,89,89,89,356
+V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,hidden,89,89,0,0,0
+V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,strict,89,89,0,0,0
+V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,visible,89,89,89,89,356
+V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,valid,89,89,89,89,89
+V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,hidden,89,89,0,0,0
+V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,strict,89,89,0,0,0
+V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,visible,89,89,89,89,89

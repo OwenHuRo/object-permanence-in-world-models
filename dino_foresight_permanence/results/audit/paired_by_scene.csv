@@ -1,0 +1,841 @@
+contrast,model,protocol,raw_target_frames,split,mode,seed,group,metric,scored_targets,scored_clips,scored_scenes,estimate,scene_ci_low,scene_ci_high
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,0,valid,fresh_hit,149,149,98,0.0738255033557047,0.006210221608772333,0.13871162516101318
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,0,hidden,fresh_hit,60,60,47,0.11666666666666667,0.016129032258064516,0.21742527173913023
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,0,strict,fresh_hit,38,38,32,0.18421052631578946,0.03842592592592593,0.3181818181818182
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,0,visible,fresh_hit,32,32,28,0.09375,-0.038461538461538464,0.2286263736263733
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,1,valid,fresh_hit,149,149,98,0.11409395973154363,0.05517241379310345,0.17742466044142613
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,1,hidden,fresh_hit,60,60,47,0.18333333333333332,0.07136699507389163,0.29312880324543594
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,1,strict,fresh_hit,38,38,32,0.21052631578947367,0.058823529411764705,0.358974358974359
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,1,visible,fresh_hit,32,32,28,0.15625,0.022674418604651195,0.32
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,2,valid,fresh_hit,149,149,98,0.08053691275167785,0.013069773363891011,0.14650106157112525
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,2,hidden,fresh_hit,60,60,47,0.11666666666666667,0.043478260869565216,0.2
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,2,strict,fresh_hit,38,38,32,0.13157894736842105,0.03223286290322581,0.23809523809523808
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,2,visible,fresh_hit,32,32,28,0.125,-0.030303030303030304,0.26666666666666666
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,mean,valid,fresh_hit,149,149,98,0.0894854586129754,0.04337899543378995,0.13470319634703196
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,mean,hidden,fresh_hit,60,60,47,0.1388888888888889,0.07469667943805874,0.20189050972501668
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,mean,strict,fresh_hit,38,38,32,0.17543859649122806,0.08600771987868762,0.25642857142857134
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,mean,visible,fresh_hit,32,32,28,0.125,0.019021879021879018,0.23456790123456786
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,0,valid,fresh_hit_native,149,149,98,0.04697986577181208,-0.02040816326530612,0.1153901734104046
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,0,hidden,fresh_hit_native,60,60,47,0.1,-0.017241379310344827,0.21428571428571427
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,0,strict,fresh_hit_native,38,38,32,0.18421052631578946,0.04253102836879433,0.31582156611039774
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,0,visible,fresh_hit_native,32,32,28,-0.03125,-0.17857142857142858,0.10344827586206896
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,1,valid,fresh_hit_native,149,149,98,0.053691275167785234,-0.014787337090524828,0.1268758480325644
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,1,hidden,fresh_hit_native,60,60,47,0.15,0.03075757575757576,0.2656745158450701
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,1,strict,fresh_hit_native,38,38,32,0.18421052631578946,0.04875145180023229,0.32501453488372084
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,1,visible,fresh_hit_native,32,32,28,0.0,-0.125,0.13333333333333333
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,2,valid,fresh_hit_native,149,149,98,0.08053691275167785,0.018772166264718403,0.14535750038502998
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,2,hidden,fresh_hit_native,60,60,47,0.1,0.01639344262295082,0.19118429286608254
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,2,strict,fresh_hit_native,38,38,32,0.07894736842105263,0.0,0.1724137931034483
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,2,visible,fresh_hit_native,32,32,28,0.15625,0.0,0.32142857142857145
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,mean,valid,fresh_hit_native,149,149,98,0.06040268456375839,0.011566253753753758,0.10959054313866858
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,mean,hidden,fresh_hit_native,60,60,47,0.11666666666666665,0.049141295862607334,0.18079096045197737
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,mean,strict,fresh_hit_native,38,38,32,0.14912280701754385,0.06249999999999999,0.2291846264367815
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,mean,visible,fresh_hit_native,32,32,28,0.04166666666666667,-0.06416666666666666,0.15153679653679641
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,0,valid,fresh_iou,149,149,98,0.0468953100014353,0.027561209851729915,0.06640498563652475
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,0,hidden,fresh_iou,60,60,47,0.047802943472440046,0.025626952902656857,0.07186154625735962
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,0,strict,fresh_iou,38,38,32,0.04710714403833998,0.022798979761658095,0.07352552564504243
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,0,visible,fresh_iou,32,32,28,0.02902353776153177,-0.0156998600290382,0.07385999386636373
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,1,valid,fresh_iou,149,149,98,0.05817888025819455,0.03798384498565791,0.07984602379840126
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,1,hidden,fresh_iou,60,60,47,0.048856826561192675,0.02234805179061368,0.0801315954408898
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,1,strict,fresh_iou,38,38,32,0.037928657483701646,0.01435580775985423,0.06849760015708309
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,1,visible,fresh_iou,32,32,28,0.0800785255851224,0.01914292983586035,0.13784332766603938
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,2,valid,fresh_iou,149,149,98,0.047737830365389186,0.028436597755203585,0.06757662793866415
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,2,hidden,fresh_iou,60,60,47,0.03664427613839507,0.017525630049609844,0.05779595149976119
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,2,strict,fresh_iou,38,38,32,0.030540681248040574,0.009599478572410973,0.0579321615509029
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,2,visible,fresh_iou,32,32,28,0.05691695580026135,0.014433219039591251,0.10372153584686059
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,mean,valid,fresh_iou,149,149,98,0.050937340208339676,0.03500898832705451,0.06703313990993162
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,mean,hidden,fresh_iou,60,60,47,0.0444346820573426,0.02574325475307395,0.06611086595551038
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,mean,strict,fresh_iou,38,38,32,0.03852549425669407,0.020829621630660877,0.05985338893839743
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,mean,visible,fresh_iou,32,32,28,0.05533967304897183,0.012405434088653017,0.09525342778090577
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,0,valid,teacher_hit,149,149,98,0.020134228187919462,-0.051104282954057535,0.09202655795931546
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,0,hidden,teacher_hit,60,60,47,0.16666666666666666,0.04918032786885246,0.2812839673913042
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,0,strict,teacher_hit,38,38,32,0.23684210526315788,0.0625,0.400119047619047
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,0,visible,teacher_hit,32,32,28,-0.0625,-0.16666666666666666,0.0
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,1,valid,teacher_hit,149,149,98,0.03355704697986577,-0.043478260869565216,0.10976810063376218
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,1,hidden,teacher_hit,60,60,47,0.15,0.041666666666666664,0.2413793103448276
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,1,strict,teacher_hit,38,38,32,0.18421052631578946,0.049969512195121954,0.3055697278911564
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,1,visible,teacher_hit,32,32,28,-0.03125,-0.15003787878787878,0.07407407407407407
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,2,valid,teacher_hit,149,149,98,0.08053691275167785,-0.007687568455640738,0.17393584676193358
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,2,hidden,teacher_hit,60,60,47,0.18333333333333332,0.05357142857142857,0.29850746268656714
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,2,strict,teacher_hit,38,38,32,0.18421052631578946,0.02700924608819346,0.3414982578397211
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,2,visible,teacher_hit,32,32,28,0.0,-0.15789473684210525,0.14285714285714285
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,mean,valid,teacher_hit,149,149,98,0.04474272930648769,-0.025653594771241833,0.11515943751237863
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,mean,hidden,teacher_hit,60,60,47,0.16666666666666666,0.06663690476190474,0.2537372660506988
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,mean,strict,teacher_hit,38,38,32,0.20175438596491227,0.06837121212121211,0.32123737373737354
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,mean,visible,teacher_hit,32,32,28,-0.03125000000000001,-0.1515151515151515,0.06172839506172839
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,0,valid,teacher_hit_native,149,149,98,0.040268456375838924,-0.03546732522796353,0.11976646706586823
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,0,hidden,teacher_hit_native,60,60,47,0.16666666666666666,0.06120902906617192,0.2778005464480873
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,0,strict,teacher_hit_native,38,38,32,0.21052631578947367,0.07405149051490514,0.35298861480075877
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,0,visible,teacher_hit_native,32,32,28,-0.09375,-0.21621621621621623,0.0
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,1,valid,teacher_hit_native,149,149,98,0.006711409395973154,-0.064942123094297,0.0785756467941507
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,1,hidden,teacher_hit_native,60,60,47,0.11666666666666667,0.018518518518518517,0.22413793103448276
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,1,strict,teacher_hit_native,38,38,32,0.10526315789473684,0.0,0.2222222222222222
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,1,visible,teacher_hit_native,32,32,28,-0.09375,-0.20833333333333334,0.0
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,2,valid,teacher_hit_native,149,149,98,0.03355704697986577,-0.04878475183353232,0.11851851851851852
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,2,hidden,teacher_hit_native,60,60,47,0.16666666666666666,0.07142857142857142,0.2727584059775839
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,2,strict,teacher_hit_native,38,38,32,0.15789473684210525,0.02857142857142857,0.3023255813953488
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,2,visible,teacher_hit_native,32,32,28,-0.125,-0.27590996168582377,0.025
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,mean,valid,teacher_hit_native,149,149,98,0.026845637583892617,-0.043800266964044335,0.09978800361061316
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,mean,hidden,teacher_hit_native,60,60,47,0.15,0.0643150429264651,0.24194770283479955
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,mean,strict,teacher_hit_native,38,38,32,0.15789473684210523,0.04504504504504504,0.27777777777777773
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,mean,visible,teacher_hit_native,32,32,28,-0.10416666666666666,-0.20833333333333334,-0.020202020202020204
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,0,valid,teacher_iou,149,149,98,0.04875383503585054,0.027549326155891743,0.06964177646502259
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,0,hidden,teacher_iou,60,60,47,0.08156524536510308,0.05662426494682828,0.10888066278073126
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,0,strict,teacher_iou,38,38,32,0.09226807216672521,0.05949331371106586,0.1269317255053985
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,0,visible,teacher_iou,32,32,28,0.02338470143149607,-0.016376734956386772,0.07155101051290122
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,1,valid,teacher_iou,149,149,98,0.04369688928502318,0.019724935553668176,0.06736446230470296
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,1,hidden,teacher_iou,60,60,47,0.0786848260089755,0.052956304119471165,0.10574719298047149
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,1,strict,teacher_iou,38,38,32,0.08910576714889,0.055514359586838126,0.12501443307352395
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,1,visible,teacher_iou,32,32,28,0.025288911449024454,-0.017653669630619165,0.07945908891159058
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,2,valid,teacher_iou,149,149,98,0.034598870815446714,0.013183615698093695,0.0570549878459368
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,2,hidden,teacher_iou,60,60,47,0.06111830344113211,0.03340441558253148,0.08950061877715466
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,2,strict,teacher_iou,38,38,32,0.06925662280991673,0.035166428286465816,0.10531515540103153
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,2,visible,teacher_iou,32,32,28,0.009116159228142351,-0.03382633603032446,0.058586238762031166
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,mean,valid,teacher_iou,149,149,98,0.042349865045440145,0.02177227643064443,0.0634107961147068
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,mean,hidden,teacher_iou,60,60,47,0.07378945827173691,0.04920149806610857,0.09921455712160256
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,mean,strict,teacher_iou,38,38,32,0.0835434873751773,0.05208519089544142,0.11608188286478546
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,mean,visible,teacher_iou,32,32,28,0.01926325736955429,-0.019089434882127013,0.06823129270514644
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,0,valid,smooth_l1_future,149,149,98,0.07332099084086066,0.06852155351530641,0.07824600504581054
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,0,hidden,smooth_l1_future,60,60,47,0.07201229085524877,0.06642091244118087,0.07811576971039176
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,0,strict,smooth_l1_future,38,38,32,0.07442822503416162,0.06771040410779063,0.08186970390379428
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,0,visible,smooth_l1_future,32,32,28,0.07434384059160948,0.06425329114709581,0.08503281936195756
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,1,valid,smooth_l1_future,149,149,98,0.06765266012825422,0.06332749667495084,0.07202040966887979
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,1,hidden,smooth_l1_future,60,60,47,0.0663156529267629,0.06111041793680709,0.0720231999681759
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,1,strict,smooth_l1_future,38,38,32,0.0683873115401519,0.062037065495389676,0.0752809914969364
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,1,visible,smooth_l1_future,32,32,28,0.06874516420066357,0.05971760573834855,0.07834072225396671
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,2,valid,smooth_l1_future,149,149,98,0.07078061027814878,0.06598764877599844,0.07587001237866405
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,2,hidden,smooth_l1_future,60,60,47,0.07002673943837484,0.06442581231785106,0.07620144295421515
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,2,strict,smooth_l1_future,38,38,32,0.0723644738134585,0.06554123218283275,0.0797819375645883
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,2,visible,smooth_l1_future,32,32,28,0.0711493268609047,0.06087383601614939,0.08234714590146071
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,mean,valid,smooth_l1_future,149,149,98,0.07058475374908789,0.06596640438254091,0.07540089885539963
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,mean,hidden,smooth_l1_future,60,60,47,0.06945156107346216,0.06402986127906625,0.07541448588775938
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,mean,strict,smooth_l1_future,38,38,32,0.07172667012925733,0.06514635229246032,0.07897329094655374
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm,mean,visible,smooth_l1_future,32,32,28,0.0714127772177259,0.06167675431196889,0.08185058454773178
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,0,valid,fresh_hit,149,149,98,0.10738255033557047,0.03821051358542288,0.1798597122302158
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,0,hidden,fresh_hit,60,60,47,0.11666666666666667,0.03076923076923077,0.21052631578947367
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,0,strict,fresh_hit,38,38,32,0.10526315789473684,-0.023255813953488372,0.21876905487804868
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,0,visible,fresh_hit,32,32,28,0.125,0.0,0.2777777777777778
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,1,valid,fresh_hit,149,149,98,0.10738255033557047,0.03508465218991535,0.18421519223590888
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,1,hidden,fresh_hit,60,60,47,0.08333333333333333,0.0,0.1875
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,1,strict,fresh_hit,38,38,32,0.05263157894736842,-0.06980897009966777,0.1875
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,1,visible,fresh_hit,32,32,28,0.1875,0.03225806451612903,0.3548566308243727
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,2,valid,fresh_hit,149,149,98,0.0738255033557047,0.007352941176470588,0.1347517730496454
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,2,hidden,fresh_hit,60,60,47,0.1,0.03333333333333333,0.18181818181818182
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,2,strict,fresh_hit,38,38,32,0.07894736842105263,0.0,0.16666666666666666
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,2,visible,fresh_hit,32,32,28,0.09375,-0.0385,0.2333823529411762
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,mean,valid,fresh_hit,149,149,98,0.09619686800894856,0.046049020380292044,0.14913623344074464
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,mean,hidden,fresh_hit,60,60,47,0.09999999999999999,0.037632515523247013,0.1667270531400963
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,mean,strict,fresh_hit,38,38,32,0.07894736842105263,-2.7832674436783436e-18,0.1562553146258503
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,mean,visible,fresh_hit,32,32,28,0.13541666666666666,0.019607843137254905,0.25758797653958937
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,0,valid,fresh_hit_native,149,149,98,0.1342281879194631,0.0687488072519084,0.20130220498925533
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,0,hidden,fresh_hit_native,60,60,47,0.1,0.0,0.20313162076271182
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,0,strict,fresh_hit_native,38,38,32,0.10526315789473684,-0.024438382541720153,0.22857142857142856
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,0,visible,fresh_hit_native,32,32,28,0.09375,-0.037072649572649566,0.23333333333333334
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,1,valid,fresh_hit_native,149,149,98,0.10067114093959731,0.03225806451612903,0.17419354838709677
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,1,hidden,fresh_hit_native,60,60,47,0.11666666666666667,0.0,0.22582166768107112
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,1,strict,fresh_hit_native,38,38,32,0.10526315789473684,-0.030326704545454546,0.25
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,1,visible,fresh_hit_native,32,32,28,0.15625,0.04,0.3
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,2,valid,fresh_hit_native,149,149,98,0.10738255033557047,0.04971523088465998,0.17179500740427325
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,2,hidden,fresh_hit_native,60,60,47,0.13333333333333333,0.0425531914893617,0.24139321468298103
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,2,strict,fresh_hit_native,38,38,32,0.10526315789473684,0.022727272727272728,0.20689655172413793
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,2,visible,fresh_hit_native,32,32,28,0.15625,0.037037037037037035,0.2962962962962963
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,mean,valid,fresh_hit_native,149,149,98,0.11409395973154363,0.06487540392741734,0.1629693486590038
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,mean,hidden,fresh_hit_native,60,60,47,0.11666666666666665,0.04411533481317055,0.1927151864035087
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,mean,strict,fresh_hit_native,38,38,32,0.10526315789473684,0.0087719298245614,0.20155038759689922
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,mean,visible,fresh_hit_native,32,32,28,0.13541666666666666,0.0404040404040404,0.2525454545454544
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,0,valid,fresh_iou,149,149,98,0.040862555893750596,0.023521135415993245,0.058995191916497006
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,0,hidden,fresh_iou,60,60,47,0.027221922273747624,0.009874233640924405,0.046003246100250764
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,0,strict,fresh_iou,38,38,32,0.02784905407430702,0.009125759741137583,0.05059769773969496
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,0,visible,fresh_iou,32,32,28,0.03386128880083561,-0.01307626896072179,0.0875525217353441
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,1,valid,fresh_iou,149,149,98,0.05050612566680116,0.031150777034788482,0.07292683076420271
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,1,hidden,fresh_iou,60,60,47,0.05900546739188333,0.029329287282145414,0.09526688192173088
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,1,strict,fresh_iou,38,38,32,0.04090503652236963,0.01391627888624836,0.07334609626309739
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,1,visible,fresh_iou,32,32,28,0.04611983662471175,-0.0056547103917533445,0.10060301254630107
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,2,valid,fresh_iou,149,149,98,0.05597355256119631,0.03390386137175447,0.07798966972415028
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,2,hidden,fresh_iou,60,60,47,0.03757260128234823,0.018230182206361578,0.058537532506264076
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,2,strict,fresh_iou,38,38,32,0.027959206239565423,0.008507375187449148,0.05269942880179519
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,2,visible,fresh_iou,32,32,28,0.05277416337048635,0.006574046293009726,0.10657984792843403
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,mean,valid,fresh_iou,149,149,98,0.04911407804058269,0.03431101679097157,0.06574841214930559
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,mean,hidden,fresh_iou,60,60,47,0.04126666364932639,0.022985659575245034,0.06215402551521595
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,mean,strict,fresh_iou,38,38,32,0.03223776561208069,0.01577785435721781,0.0506201991493382
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,mean,visible,fresh_iou,32,32,28,0.04425176293201124,0.00510869089565757,0.08884608669992616
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,0,valid,teacher_hit,149,149,98,0.08053691275167785,0.007514650597080937,0.15286811539902584
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,0,hidden,teacher_hit,60,60,47,0.08333333333333333,-0.018867924528301886,0.18841263330598848
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,0,strict,teacher_hit,38,38,32,0.07894736842105263,-0.05405405405405406,0.20695669607056905
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,0,visible,teacher_hit,32,32,28,0.125,-0.038461538461538464,0.29035618279569875
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,1,valid,teacher_hit,149,149,98,0.1476510067114094,0.087248322147651,0.2098853114478114
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,1,hidden,teacher_hit,60,60,47,0.18333333333333332,0.08333333333333333,0.2857142857142857
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,1,strict,teacher_hit,38,38,32,0.18421052631578946,0.039961538461538465,0.3333333333333333
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,1,visible,teacher_hit,32,32,28,0.09375,-0.037072649572649566,0.22229166666666628
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,2,valid,teacher_hit,149,149,98,0.10067114093959731,0.034704506802721094,0.17142857142857143
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,2,hidden,teacher_hit,60,60,47,0.13333333333333333,0.020833333333333332,0.24561403508771928
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,2,strict,teacher_hit,38,38,32,0.21052631578947367,0.06666666666666667,0.34486074270557016
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,2,visible,teacher_hit,32,32,28,0.125,0.0,0.2647058823529412
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,mean,valid,teacher_hit,149,149,98,0.10961968680089482,0.05223065002854579,0.16786659561239897
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,mean,hidden,teacher_hit,60,60,47,0.13333333333333333,0.04487179487179487,0.22077922077922077
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,mean,strict,teacher_hit,38,38,32,0.15789473684210528,0.04166666666666668,0.2713250071777203
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,mean,visible,teacher_hit,32,32,28,0.11458333333333333,-0.021523297491039428,0.2479166666666664
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,0,valid,teacher_hit_native,149,149,98,0.10067114093959731,0.034471029791226834,0.16981773841612113
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,0,hidden,teacher_hit_native,60,60,47,0.16666666666666666,0.04838709677419355,0.2889130434782607
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,0,strict,teacher_hit_native,38,38,32,0.13157894736842105,0.0,0.2702702702702703
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,0,visible,teacher_hit_native,32,32,28,0.0,-0.08823529411764706,0.0967741935483871
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,1,valid,teacher_hit_native,149,149,98,0.10738255033557047,0.051461195792185485,0.16891891891891891
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,1,hidden,teacher_hit_native,60,60,47,0.15,0.04543758480325645,0.2759099616858235
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,1,strict,teacher_hit_native,38,38,32,0.13157894736842105,0.0,0.275
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,1,visible,teacher_hit_native,32,32,28,0.03125,-0.07407407407407407,0.14814814814814814
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,2,valid,teacher_hit_native,149,149,98,0.087248322147651,0.020686112423240435,0.16154191616766467
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,2,hidden,teacher_hit_native,60,60,47,0.15,0.038461538461538464,0.2711864406779661
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,2,strict,teacher_hit_native,38,38,32,0.18421052631578946,0.044420289855072466,0.32354928457869625
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,2,visible,teacher_hit_native,32,32,28,0.03125,-0.10714285714285714,0.16666666666666666
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,mean,valid,teacher_hit_native,149,149,98,0.09843400447427293,0.0425055928411633,0.15790035987404405
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,mean,hidden,teacher_hit_native,60,60,47,0.1555555555555555,0.05263157894736841,0.2666919191919191
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,mean,strict,teacher_hit_native,38,38,32,0.14912280701754388,0.03028619528619528,0.26266980146290464
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,mean,visible,teacher_hit_native,32,32,28,0.020833333333333336,-0.07847058823529411,0.12499999999999999
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,0,valid,teacher_iou,149,149,98,0.08371888696772341,0.06186164668803677,0.10577483916611283
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,0,hidden,teacher_iou,60,60,47,0.07001095698215068,0.0435815050075534,0.09915950093651187
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,0,strict,teacher_iou,38,38,32,0.07728971332605732,0.04704543532819488,0.1151915708632583
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,0,visible,teacher_iou,32,32,28,0.087271290802164,0.029891614191906734,0.15861329104977123
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,1,valid,teacher_iou,149,149,98,0.08702015531118085,0.0649004914439154,0.10973424679292244
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,1,hidden,teacher_iou,60,60,47,0.08188190553337335,0.05321692183164615,0.11432338288619315
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,1,strict,teacher_iou,38,38,32,0.08974343219673947,0.05483447488471548,0.13074076718654504
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,1,visible,teacher_iou,32,32,28,0.10271456764894538,0.03923583442595755,0.18120168535533587
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,2,valid,teacher_iou,149,149,98,0.08956914449473155,0.06629108746129951,0.11194044891810438
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,2,hidden,teacher_iou,60,60,47,0.08063088627532125,0.05195258356058233,0.11145783718454132
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,2,strict,teacher_iou,38,38,32,0.09050800577786408,0.05634669948873731,0.13204849684830225
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,2,visible,teacher_iou,32,32,28,0.09861493780044839,0.043944971055746886,0.16686216760059125
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,mean,valid,teacher_iou,149,149,98,0.08676939559121194,0.0654726699592865,0.1080061869811968
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,mean,hidden,teacher_iou,60,60,47,0.07750791626361507,0.049994712783709955,0.10721601399127391
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,mean,strict,teacher_iou,38,38,32,0.08584705043355362,0.05348373029376841,0.12538992095135013
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,mean,visible,teacher_iou,32,32,28,0.09620026541718592,0.03951801011140493,0.163684787341704
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,0,valid,smooth_l1_future,149,149,98,0.08139190237794146,0.07657836924937457,0.08617934208001113
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,0,hidden,smooth_l1_future,60,60,47,0.0804034153620402,0.07468536006135433,0.08622247578310115
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,0,strict,smooth_l1_future,38,38,32,0.08248451665828102,0.07548064271755078,0.0899296918263038
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,0,visible,smooth_l1_future,32,32,28,0.08273107558488846,0.07241671661967816,0.09384200337032476
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,1,valid,smooth_l1_future,149,149,98,0.08265540503815516,0.07772186927430864,0.08768334466683375
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,1,hidden,smooth_l1_future,60,60,47,0.08174046576023102,0.07557696297596347,0.08803820007347635
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,1,strict,smooth_l1_future,38,38,32,0.08387991315440128,0.07649247155539574,0.09171721414551522
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,1,visible,smooth_l1_future,32,32,28,0.08401814848184586,0.07309431700348298,0.09547516999300569
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,2,valid,smooth_l1_future,149,149,98,0.08086048596657362,0.07584373827907194,0.0858843168430224
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,2,hidden,smooth_l1_future,60,60,47,0.0803427795569102,0.07446139921393136,0.08619916632666257
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,2,strict,smooth_l1_future,38,38,32,0.08191835880279541,0.07485320727473924,0.0895125640088757
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,2,visible,smooth_l1_future,32,32,28,0.08227683510631323,0.07107950238185742,0.09393574271192881
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,mean,valid,smooth_l1_future,149,149,98,0.08163593112755677,0.07669023005448017,0.08651097301969399
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,mean,hidden,smooth_l1_future,60,60,47,0.08082888689306046,0.07496770794936862,0.08679983905528434
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,mean,strict,smooth_l1_future,38,38,32,0.08276092953849257,0.07565935319244045,0.09044290936968706
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,val,perm_all,mean,visible,smooth_l1_future,32,32,28,0.08300868639101584,0.07219447228458843,0.0942969218217743
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm,0,visible,fresh_hit,89,89,89,-0.011235955056179775,-0.06741573033707865,0.0449438202247191
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm,1,visible,fresh_hit,89,89,89,0.0,-0.056179775280898875,0.056179775280898875
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm,2,visible,fresh_hit,89,89,89,0.0,0.0,0.0
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm,mean,visible,fresh_hit,89,89,89,-0.003745318352059926,-0.03370786516853932,0.026217228464419474
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm,0,visible,fresh_hit_native,89,89,89,0.02247191011235955,-0.033707865168539325,0.0898876404494382
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm,1,visible,fresh_hit_native,89,89,89,-0.02247191011235955,-0.07865168539325842,0.033707865168539325
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm,2,visible,fresh_hit_native,89,89,89,0.033707865168539325,-0.011235955056179775,0.0898876404494382
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm,mean,visible,fresh_hit_native,89,89,89,0.011235955056179773,-0.02247191011235955,0.04868913857677902
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm,0,visible,fresh_iou,89,89,89,0.029712254490201057,-0.007857126870789053,0.07112095853591104
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm,1,visible,fresh_iou,89,89,89,0.06357779331882013,0.03305318771071439,0.09683311387891304
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm,2,visible,fresh_iou,89,89,89,0.11538146502139528,0.07580982731090168,0.15731525611828256
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm,mean,visible,fresh_iou,89,89,89,0.06955717094347216,0.042385130219095235,0.09658440535322131
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm,0,visible,teacher_hit,89,89,89,-0.02247191011235955,-0.07865168539325842,0.033707865168539325
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm,1,visible,teacher_hit,89,89,89,0.011235955056179775,-0.033707865168539325,0.06741573033707865
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm,2,visible,teacher_hit,89,89,89,-0.06741573033707865,-0.1348314606741573,0.0
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm,mean,visible,teacher_hit,89,89,89,-0.026217228464419474,-0.07490636704119849,0.022471910112359557
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm,0,visible,teacher_hit_native,89,89,89,-0.011235955056179775,-0.07865168539325842,0.056179775280898875
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm,1,visible,teacher_hit_native,89,89,89,0.011235955056179775,-0.056179775280898875,0.06741573033707865
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm,2,visible,teacher_hit_native,89,89,89,-0.0449438202247191,-0.12359550561797752,0.033707865168539325
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm,mean,visible,teacher_hit_native,89,89,89,-0.014981273408239699,-0.07116104868913857,0.0449438202247191
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm,0,visible,teacher_iou,89,89,89,-0.012117943914837382,-0.0563471430564676,0.03375883492866132
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm,1,visible,teacher_iou,89,89,89,-0.011594511955725343,-0.057510358080519054,0.031927233881034515
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm,2,visible,teacher_iou,89,89,89,-0.014877599355335652,-0.05529062405171061,0.025517898346061968
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm,mean,visible,teacher_iou,89,89,89,-0.012863351741966124,-0.05582933297205527,0.027985467225328867
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm,0,visible,smooth_l1_future,89,89,89,0.07267898923895333,0.06838541916582022,0.07750249441420094
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm,1,visible,smooth_l1_future,89,89,89,0.06727031810899799,0.06334015831686138,0.0714315375668949
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm,2,visible,smooth_l1_future,89,89,89,0.07026573379388017,0.0659665330658468,0.0749561902010039
+perm minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm,mean,visible,smooth_l1_future,89,89,89,0.07007168038061048,0.06590064321173711,0.07458421105191056
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm_all,0,visible,fresh_hit,89,89,89,0.0,-0.0449438202247191,0.0449438202247191
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm_all,1,visible,fresh_hit,89,89,89,0.011235955056179775,-0.033707865168539325,0.06741573033707865
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm_all,2,visible,fresh_hit,89,89,89,0.02247191011235955,0.0,0.056179775280898875
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm_all,mean,visible,fresh_hit,89,89,89,0.011235955056179775,-0.014981273408239702,0.0449438202247191
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm_all,0,visible,fresh_hit_native,89,89,89,0.033707865168539325,-0.02247191011235955,0.0898876404494382
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm_all,1,visible,fresh_hit_native,89,89,89,0.02247191011235955,-0.02247191011235955,0.06741573033707865
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm_all,2,visible,fresh_hit_native,89,89,89,0.056179775280898875,0.0,0.11235955056179775
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm_all,mean,visible,fresh_hit_native,89,89,89,0.037453183520599245,0.0,0.07865168539325841
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm_all,0,visible,fresh_iou,89,89,89,-0.05222980069190138,-0.09619046218825368,-0.007148325661775463
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm_all,1,visible,fresh_iou,89,89,89,0.027054834210973107,-0.006237901841667009,0.06200439414621608
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm_all,2,visible,fresh_iou,89,89,89,0.07634893886410118,0.03791849217089835,0.11412437045240374
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm_all,mean,visible,fresh_iou,89,89,89,0.017057990794390968,-0.013332843155613646,0.04715276312732442
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm_all,0,visible,teacher_hit,89,89,89,-0.011235955056179775,-0.0449438202247191,0.02247191011235955
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm_all,1,visible,teacher_hit,89,89,89,-0.02247191011235955,-0.056179775280898875,0.0
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm_all,2,visible,teacher_hit,89,89,89,-0.02247191011235955,-0.056179775280898875,0.0
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm_all,mean,visible,teacher_hit,89,89,89,-0.018726591760299626,-0.04868913857677902,0.0037453183520599247
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm_all,0,visible,teacher_hit_native,89,89,89,0.0,-0.056179775280898875,0.06741573033707865
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm_all,1,visible,teacher_hit_native,89,89,89,-0.011235955056179775,-0.06741573033707865,0.0449438202247191
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm_all,2,visible,teacher_hit_native,89,89,89,-0.011235955056179775,-0.07865168539325842,0.06741573033707865
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm_all,mean,visible,teacher_hit_native,89,89,89,-0.0074906367041198485,-0.06376404494382022,0.05243445692883895
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm_all,0,visible,teacher_iou,89,89,89,-0.047084035707658595,-0.09116387746474716,-0.0034027124870191815
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm_all,1,visible,teacher_iou,89,89,89,-0.02525472321830104,-0.06571020512956749,0.015925330272090876
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm_all,2,visible,teacher_iou,89,89,89,-0.04032791242673156,-0.08166376726094927,0.0029391125859587605
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm_all,mean,visible,teacher_iou,89,89,89,-0.03755555711756373,-0.07844159947699529,0.0036598084941819597
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm_all,0,visible,smooth_l1_future,89,89,89,0.08118344826644726,0.07685723259542766,0.08590770106804504
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm_all,1,visible,smooth_l1_future,89,89,89,0.08242660158135917,0.07780686825346411,0.08742356543125732
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm_all,2,visible,smooth_l1_future,89,89,89,0.0804431883806593,0.07597800378551643,0.08513587118869417
+perm_all minus vanilla,DINO-Foresight lowres,single-frame forecast,s+18,clean_val,perm_all,mean,visible,smooth_l1_future,89,89,89,0.08135107940948857,0.07685921863279539,0.0861477378239569
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,0,valid,fresh_hit,581,149,98,0.08950086058519793,0.029122695933586604,0.14791328476783197
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,0,hidden,fresh_hit,279,109,80,0.11469534050179211,0.035382000205009055,0.18840579710144928
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,0,strict,fresh_hit,146,62,43,0.11643835616438356,0.02541313559322034,0.2030147484094852
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,0,visible,fresh_hit,148,57,49,0.013513513513513514,-0.10869934930493937,0.125
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,1,valid,fresh_hit,581,149,98,0.09982788296041308,0.04850703319013178,0.1565687686726419
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,1,hidden,fresh_hit,279,109,80,0.14695340501792115,0.0714159067882472,0.23321035729144993
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,1,strict,fresh_hit,146,62,43,0.13013698630136986,0.016849250936329586,0.2556551554766312
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,1,visible,fresh_hit,148,57,49,-0.02027027027027027,-0.08572660098522167,0.045828363549618174
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,2,valid,fresh_hit,581,149,98,0.10671256454388985,0.05302496798975673,0.16162732295328977
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,2,hidden,fresh_hit,279,109,80,0.16487455197132617,0.10045566573049808,0.23684210526315788
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,2,strict,fresh_hit,146,62,43,0.10273972602739725,0.02012756122494333,0.19609220092531388
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,2,visible,fresh_hit,148,57,49,0.013513513513513514,-0.06618872549019608,0.08904109589041095
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,mean,valid,fresh_hit,581,149,98,0.09868043602983362,0.05799627079747561,0.14138245391325657
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,mean,hidden,fresh_hit,279,109,80,0.14217443249701314,0.08281252507743914,0.20932948126858666
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,mean,strict,fresh_hit,146,62,43,0.11643835616438356,0.03592279726261762,0.20614047551387693
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,mean,visible,fresh_hit,148,57,49,0.002252252252252254,-0.0614722878907276,0.06626293995859207
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,0,valid,fresh_hit_native,581,149,98,0.060240963855421686,0.004988247742435746,0.11443041204235234
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,0,hidden,fresh_hit_native,279,109,80,0.1003584229390681,0.03018023092086736,0.16605372363627788
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,0,strict,fresh_hit_native,146,62,43,0.07534246575342465,-0.0055993663986919195,0.1490708966747881
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,0,visible,fresh_hit_native,148,57,49,-0.02702702702702703,-0.11184325542878175,0.0649377045718509
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,1,valid,fresh_hit_native,581,149,98,0.08433734939759036,0.033895125131173084,0.1335646166286149
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,1,hidden,fresh_hit_native,279,109,80,0.11469534050179211,0.04201168272186924,0.19272836801752463
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,1,strict,fresh_hit_native,146,62,43,0.0684931506849315,-0.02631578947368421,0.16940921744509738
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,1,visible,fresh_hit_native,148,57,49,-0.006756756756756757,-0.09815950920245399,0.08602614015572857
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,2,valid,fresh_hit_native,581,149,98,0.06540447504302926,0.01562297603626943,0.11829655834032848
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,2,hidden,fresh_hit_native,279,109,80,0.13978494623655913,0.07418380015553161,0.21824478640158748
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,2,strict,fresh_hit_native,146,62,43,0.11643835616438356,0.028243307460795185,0.21878720238095217
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,2,visible,fresh_hit_native,148,57,49,-0.04054054054054054,-0.12687874322654244,0.045454545454545456
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,mean,valid,fresh_hit_native,581,149,98,0.06999426276534709,0.031058063215138328,0.11111111111111109
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,mean,hidden,fresh_hit_native,279,109,80,0.11827956989247312,0.059656354740532415,0.18039357864357852
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,mean,strict,fresh_hit_native,146,62,43,0.0867579908675799,0.013330687830687827,0.1710949812098436
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,mean,visible,fresh_hit_native,148,57,49,-0.024774774774774775,-0.09677988280138816,0.044989775051124746
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,0,valid,fresh_iou,581,149,98,0.015256903823962028,-0.0013980962656926705,0.03181603406847485
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,0,hidden,fresh_iou,279,109,80,0.031809145790828545,0.011716306427415085,0.05554052531923319
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,0,strict,fresh_iou,146,62,43,0.03391947024597544,0.009295281557650824,0.06630890324449863
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,0,visible,fresh_iou,148,57,49,-0.001358274949362149,-0.03267415909282999,0.02791472362331467
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,1,valid,fresh_iou,581,149,98,0.01947339949167611,0.0015396813718259548,0.03619397431981397
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,1,hidden,fresh_iou,279,109,80,0.029699306002080334,0.013799535337698284,0.04722621012687011
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,1,strict,fresh_iou,146,62,43,0.018224084596723727,0.007003409316483128,0.031062539038978734
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,1,visible,fresh_iou,148,57,49,0.007019309512641583,-0.02286101166010889,0.03601269940019995
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,2,valid,fresh_iou,581,149,98,0.0267687092455851,0.01093076310084566,0.04326554905820778
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,2,hidden,fresh_iou,279,109,80,0.04754226243100046,0.02853425838959504,0.07082469862313118
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,2,strict,fresh_iou,146,62,43,0.03007782479646067,0.01378124896772879,0.04947179279132667
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,2,visible,fresh_iou,148,57,49,-0.01675306645070983,-0.05114587159349266,0.017586526483324882
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,mean,valid,fresh_iou,581,149,98,0.020499670853741075,0.006292519347243536,0.034305825391962405
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,mean,hidden,fresh_iou,279,109,80,0.03635023807463644,0.021543737512860123,0.05371337641457519
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,mean,strict,fresh_iou,146,62,43,0.027407126546386617,0.014407153197661993,0.04338509570194989
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,mean,visible,fresh_iou,148,57,49,-0.003697343962476798,-0.030919912235445785,0.021804836968266832
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,0,valid,teacher_hit,581,149,98,0.15834767641996558,0.08761837688803643,0.2308971450179618
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,0,hidden,teacher_hit,279,109,80,0.2616487455197133,0.16262305443123634,0.3566488413547237
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,0,strict,teacher_hit,146,62,43,0.2945205479452055,0.16534891280791736,0.3969544076126738
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,0,visible,teacher_hit,148,57,49,-0.02702702702702703,-0.13393231245011972,0.07408557625948924
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,1,valid,teacher_hit,581,149,98,0.14629948364888123,0.08418210301927707,0.21004471237633274
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,1,hidden,teacher_hit,279,109,80,0.26523297491039427,0.1773049645390071,0.3473367944403403
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,1,strict,teacher_hit,146,62,43,0.2602739726027397,0.13681911088400614,0.36875
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,1,visible,teacher_hit,148,57,49,-0.060810810810810814,-0.16107923793028794,0.047627201565557685
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,2,valid,teacher_hit,581,149,98,0.14285714285714285,0.08032137570866033,0.2069639558459112
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,2,hidden,teacher_hit,279,109,80,0.24014336917562723,0.1487267602848101,0.3266293988269794
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,2,strict,teacher_hit,146,62,43,0.2671232876712329,0.14628004913142656,0.3785791925465838
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,2,visible,teacher_hit,148,57,49,-0.04054054054054054,-0.1483964276193015,0.06871550205519664
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,mean,valid,teacher_hit,581,149,98,0.1491681009753299,0.08690434094429851,0.2115094365252452
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,mean,hidden,teacher_hit,279,109,80,0.25567502986857826,0.1702388251437914,0.3412775534241965
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,mean,strict,teacher_hit,146,62,43,0.273972602739726,0.157687186716792,0.37236325221896616
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,mean,visible,teacher_hit,148,57,49,-0.04279279279279279,-0.14220779220779217,0.055991810230954196
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,0,valid,teacher_hit_native,581,149,98,0.10154905335628227,0.03907349311434569,0.16319621598639455
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,0,hidden,teacher_hit_native,279,109,80,0.1935483870967742,0.11823919168245736,0.2629912850307587
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,0,strict,teacher_hit_native,146,62,43,0.2191780821917808,0.14391233766233769,0.29530582672361194
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,0,visible,teacher_hit_native,148,57,49,-0.033783783783783786,-0.1484455707644628,0.07190526813134887
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,1,valid,teacher_hit_native,581,149,98,0.1153184165232358,0.056363636363636366,0.1774756534113017
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,1,hidden,teacher_hit_native,279,109,80,0.23655913978494625,0.15441176470588236,0.317146978021978
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,1,strict,teacher_hit_native,146,62,43,0.19863013698630136,0.10167547815269788,0.2887406470070422
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,1,visible,teacher_hit_native,148,57,49,-0.033783783783783786,-0.12659232469359052,0.0645219308424228
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,2,valid,teacher_hit_native,581,149,98,0.09122203098106713,0.03383331639910587,0.15147301224109017
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,2,hidden,teacher_hit_native,279,109,80,0.18996415770609318,0.11805132113821137,0.2584443943246124
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,2,strict,teacher_hit_native,146,62,43,0.19863013698630136,0.10988675958188153,0.2869701086956521
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,2,visible,teacher_hit_native,148,57,49,-0.060810810810810814,-0.15385714285714286,0.030892592592592437
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,mean,valid,teacher_hit_native,581,149,98,0.10269650028686171,0.04695426305936285,0.1598720583639816
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,mean,hidden,teacher_hit_native,279,109,80,0.2066905615292712,0.13835278219797428,0.27110015855544206
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,mean,strict,teacher_hit_native,146,62,43,0.2054794520547945,0.12568200924758302,0.27976531261359505
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,mean,visible,teacher_hit_native,148,57,49,-0.04279279279279279,-0.13610991068856235,0.04914906103286383
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,0,valid,teacher_iou,581,149,98,0.041118853112358904,0.016476098458673743,0.06731947652843759
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,0,hidden,teacher_iou,279,109,80,0.0892312192244582,0.05476808049664884,0.12619546181790522
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,0,strict,teacher_iou,146,62,43,0.09984953137599442,0.058220778214431515,0.14452322430734707
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,0,visible,teacher_iou,148,57,49,-0.03625379024841193,-0.08016002169814022,0.0021840895900331198
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,1,valid,teacher_iou,581,149,98,0.040004180234547534,0.01570938058945168,0.06642430659733653
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,1,hidden,teacher_iou,279,109,80,0.09469225314215467,0.06043142240879897,0.13058347406643162
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,1,strict,teacher_iou,146,62,43,0.10517466466312539,0.060586785950973984,0.15309881440641335
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,1,visible,teacher_iou,148,57,49,-0.05199410114437342,-0.08952207326758138,-0.01830899232347943
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,2,valid,teacher_iou,581,149,98,0.04100476601601878,0.01757199601720596,0.06526418076779159
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,2,hidden,teacher_iou,279,109,80,0.09171858904916647,0.05908641168092266,0.1267403347270537
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,2,strict,teacher_iou,146,62,43,0.09791222316123648,0.059492404493921784,0.13870034785564261
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,2,visible,teacher_iou,148,57,49,-0.04644453168116711,-0.09024566033209001,-0.009446700851150581
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,mean,valid,teacher_iou,581,149,98,0.0407092664543084,0.01718277233663613,0.06521504231473792
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,mean,hidden,teacher_iou,279,109,80,0.09188068713859311,0.059951656985536776,0.127541049354369
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,mean,strict,teacher_iou,146,62,43,0.10097880640011875,0.06180983068685837,0.14432741904384697
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,mean,visible,teacher_iou,148,57,49,-0.044897474357984156,-0.08486950515044676,-0.011438709476368315
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,0,valid,l1_future,581,149,98,0.04124150434172297,0.03972690692850811,0.04290208978963289
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,0,hidden,l1_future,279,109,80,0.04191767667356785,0.03941722260300264,0.04452684461635395
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,0,strict,l1_future,146,62,43,0.04174396273207991,0.037855948809272996,0.04590928610705552
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,0,visible,l1_future,148,57,49,0.03897035403831585,0.036820569948708824,0.040974605449157736
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,1,valid,l1_future,581,149,98,0.04159011846975697,0.04012805413860912,0.043140203059028985
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,1,hidden,l1_future,279,109,80,0.04222680943413874,0.03990350347867708,0.044702589734346196
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,1,strict,l1_future,146,62,43,0.0422834284501533,0.038646657945280515,0.046287002353347144
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,1,visible,l1_future,148,57,49,0.039264741982962634,0.03713852305930774,0.041224071483133486
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,2,valid,l1_future,581,149,98,0.041488634637218746,0.03994516652982199,0.043101592545262406
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,2,hidden,l1_future,279,109,80,0.04216360191290524,0.03974635694004128,0.044750686108173524
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,2,strict,l1_future,146,62,43,0.04207021998216028,0.03826628712062933,0.046073696801218096
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,2,visible,l1_future,148,57,49,0.039314749071726926,0.037155599421887966,0.0413065190384078
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,mean,valid,l1_future,581,149,98,0.041440085816232895,0.039941539907178185,0.04304376456134651
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,mean,hidden,l1_future,279,109,80,0.04210269600687061,0.03971345369590961,0.044680165936385755
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,mean,strict,l1_future,146,62,43,0.042032537054797835,0.03826254685240278,0.04607644430208251
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm,mean,visible,l1_future,148,57,49,0.03918328169766847,0.03703640899685862,0.04115364849651672
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,0,valid,fresh_hit,581,149,98,0.1359724612736661,0.08072349730064518,0.19449791818029394
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,0,hidden,fresh_hit,279,109,80,0.17921146953405018,0.10265603264397663,0.2594070403280929
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,0,strict,fresh_hit,146,62,43,0.1780821917808219,0.08783783783783784,0.2647058823529412
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,0,visible,fresh_hit,148,57,49,0.0472972972972973,-0.054069890202702704,0.14285714285714285
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,1,valid,fresh_hit,581,149,98,0.1738382099827883,0.12098166791225216,0.22804033209327645
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,1,hidden,fresh_hit,279,109,80,0.2222222222222222,0.15068124907939312,0.2964169381107492
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,1,strict,fresh_hit,146,62,43,0.19863013698630136,0.10377070869765302,0.29133988632215674
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,1,visible,fresh_hit,148,57,49,0.02702702702702703,-0.05917159763313609,0.11680071190411816
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,2,valid,fresh_hit,581,149,98,0.1359724612736661,0.07918520998347484,0.19326531491073737
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,2,hidden,fresh_hit,279,109,80,0.22939068100358423,0.14828174904942965,0.3114201032389812
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,2,strict,fresh_hit,146,62,43,0.22602739726027396,0.10434329710144927,0.3352017184074676
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,2,visible,fresh_hit,148,57,49,-0.013513513513513514,-0.08257355267320468,0.05442841198979588
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,mean,valid,fresh_hit,581,149,98,0.14859437751004015,0.10324408906458231,0.19788221612755771
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,mean,hidden,fresh_hit,279,109,80,0.21027479091995221,0.14386738032254612,0.27978901517135424
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,mean,strict,fresh_hit,146,62,43,0.20091324200913235,0.10568766937669376,0.2903264208909371
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,mean,visible,fresh_hit,148,57,49,0.02027027027027027,-0.05051557239057238,0.08695652173913043
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,0,valid,fresh_hit_native,581,149,98,0.10499139414802065,0.0560101310491397,0.15605015484857004
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,0,hidden,fresh_hit_native,279,109,80,0.15770609318996415,0.09019607843137255,0.227334152334152
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,0,strict,fresh_hit_native,146,62,43,0.1506849315068493,0.06849022362720993,0.23387096774193547
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,0,visible,fresh_hit_native,148,57,49,0.02027027027027027,-0.07602756892230576,0.11764705882352941
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,1,valid,fresh_hit_native,581,149,98,0.14974182444061962,0.10196729481028208,0.1990037858090703
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,1,hidden,fresh_hit_native,279,109,80,0.1863799283154122,0.12149438117219721,0.25483419927864365
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,1,strict,fresh_hit_native,146,62,43,0.136986301369863,0.06337805312889998,0.21232876712328766
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,1,visible,fresh_hit_native,148,57,49,0.06756756756756757,-0.019874216631850305,0.14532520325203238
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,2,valid,fresh_hit_native,581,149,98,0.11015490533562823,0.06404818010689897,0.15773506879092328
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,2,hidden,fresh_hit_native,279,109,80,0.18996415770609318,0.11363233397807866,0.26800498084291186
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,2,strict,fresh_hit_native,146,62,43,0.1780821917808219,0.07282649006622516,0.2803129984051036
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,2,visible,fresh_hit_native,148,57,49,0.013513513513513514,-0.0763888888888889,0.11269603436220148
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,mean,valid,fresh_hit_native,581,149,98,0.12162937464142282,0.08317844219869783,0.15967465839382342
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,mean,hidden,fresh_hit_native,279,109,80,0.17801672640382318,0.12315813777759119,0.24060114392775675
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,mean,strict,fresh_hit_native,146,62,43,0.15525114155251138,0.0784284195605953,0.2316401405539479
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,mean,visible,fresh_hit_native,148,57,49,0.033783783783783786,-0.04026980948257198,0.10621240827619388
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,0,valid,fresh_iou,581,149,98,0.029475793361875408,0.01037654749906698,0.0494239838062684
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,0,hidden,fresh_iou,279,109,80,0.04374991364169559,0.019610331465269557,0.0696453691831769
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,0,strict,fresh_iou,146,62,43,0.03266614853812713,0.012657343780976294,0.05690001788692077
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,0,visible,fresh_iou,148,57,49,0.016755918899827915,-0.01661331927714782,0.05026553952772989
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,1,valid,fresh_iou,581,149,98,0.042233891027743914,0.0232230686230488,0.06291621120390745
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,1,hidden,fresh_iou,279,109,80,0.055913156342415615,0.0314647206169901,0.08539144686789928
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,1,strict,fresh_iou,146,62,43,0.021732801507699163,0.005530558311460831,0.0417159745253515
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,1,visible,fresh_iou,148,57,49,0.014765954006941535,-0.013896077693534509,0.04384110128555777
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,2,valid,fresh_iou,581,149,98,0.032534975220293784,0.014824547387105234,0.05053712891671742
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,2,hidden,fresh_iou,279,109,80,0.050883931610199176,0.029319782364087183,0.07433302866863234
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,2,strict,fresh_iou,146,62,43,0.03576263440581524,0.006331086102728976,0.07192590109706819
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,2,visible,fresh_iou,148,57,49,0.0031147723973451837,-0.0337562012550752,0.038963467028295805
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,mean,valid,fresh_iou,581,149,98,0.034748219869971037,0.019136360314168585,0.05109693357004412
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,mean,hidden,fresh_iou,279,109,80,0.05018233386477012,0.030899708181109996,0.07130554623221133
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,mean,strict,fresh_iou,146,62,43,0.030053861483880503,0.011363981207527657,0.050287867265070466
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,mean,visible,fresh_iou,148,57,49,0.011545548434704877,-0.016577914978636584,0.03689027259059983
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,0,valid,teacher_hit,581,149,98,0.18416523235800344,0.11791428518944225,0.25333620689655173
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,0,hidden,teacher_hit,279,109,80,0.24372759856630824,0.15241547176491413,0.3357102813264473
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,0,strict,teacher_hit,146,62,43,0.2465753424657534,0.123185618729097,0.3565905025207351
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,0,visible,teacher_hit,148,57,49,0.06756756756756757,-0.044590740564692456,0.18117588932806314
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,1,valid,teacher_hit,581,149,98,0.18416523235800344,0.12241339636850472,0.252775499977222
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,1,hidden,teacher_hit,279,109,80,0.2616487455197133,0.17694753086419754,0.3509630102040816
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,1,strict,teacher_hit,146,62,43,0.2602739726027397,0.1468515429524604,0.3660230504415506
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,1,visible,teacher_hit,148,57,49,0.060810810810810814,-0.02532870559412005,0.16025763358778627
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,2,valid,teacher_hit,581,149,98,0.1703958691910499,0.10797061288696423,0.23657726460031755
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,2,hidden,teacher_hit,279,109,80,0.24014336917562723,0.14892898217366302,0.32969994689325527
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,2,strict,teacher_hit,146,62,43,0.22602739726027396,0.10415683962264151,0.3333333333333333
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,2,visible,teacher_hit,148,57,49,0.0472972972972973,-0.05194805194805195,0.1538617886178861
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,mean,valid,teacher_hit,581,149,98,0.17957544463568562,0.12022022433877255,0.24537833374392098
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,mean,hidden,teacher_hit,279,109,80,0.24850657108721624,0.16069642857142857,0.33741496598639453
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,mean,strict,teacher_hit,146,62,43,0.24429223744292242,0.1258741258741259,0.3496661530559834
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,mean,visible,teacher_hit,148,57,49,0.058558558558558564,-0.03937380268199232,0.1615576259805268
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,0,valid,teacher_hit_native,581,149,98,0.14802065404475043,0.09214676360447478,0.20325620179278714
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,0,hidden,teacher_hit_native,279,109,80,0.2222222222222222,0.15533419846839053,0.2857142857142857
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,0,strict,teacher_hit_native,146,62,43,0.22602739726027396,0.1456953642384106,0.3028614718614719
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,0,visible,teacher_hit_native,148,57,49,0.02027027027027027,-0.09027889784946236,0.12996414602346795
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,1,valid,teacher_hit_native,581,149,98,0.14802065404475043,0.09463902308105207,0.20163673571667218
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,1,hidden,teacher_hit_native,279,109,80,0.21505376344086022,0.1456947124159149,0.28323415543447084
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,1,strict,teacher_hit_native,146,62,43,0.1917808219178082,0.10434329710144927,0.2783537778937753
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,1,visible,teacher_hit_native,148,57,49,0.0472972972972973,-0.05600845070422535,0.14815412186379925
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,2,valid,teacher_hit_native,581,149,98,0.13253012048192772,0.08123193544933897,0.18924462009439424
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,2,hidden,teacher_hit_native,279,109,80,0.2114695340501792,0.14285714285714285,0.27742219695893133
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,2,strict,teacher_hit_native,146,62,43,0.1917808219178082,0.11964831804281346,0.2685219734660033
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,2,visible,teacher_hit_native,148,57,49,-0.006756756756756757,-0.10967741935483871,0.09849186307519636
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,mean,valid,teacher_hit_native,581,149,98,0.14285714285714285,0.09268024786167828,0.1942870692420263
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,mean,hidden,teacher_hit_native,279,109,80,0.2162485065710872,0.15240992070407805,0.2768121428937222
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,mean,strict,teacher_hit_native,146,62,43,0.20319634703196346,0.13083806731415307,0.27708454457364334
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,mean,visible,teacher_hit_native,148,57,49,0.020270270270270275,-0.08272243107769421,0.1212121212121212
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,0,valid,teacher_iou,581,149,98,0.06471994962293187,0.042796009143680855,0.08784939269668421
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,0,hidden,teacher_iou,279,109,80,0.09902718853652745,0.06626627400158913,0.13319263239543933
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,0,strict,teacher_iou,146,62,43,0.0978467259811212,0.06057721053753605,0.13567286093667558
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,0,visible,teacher_iou,148,57,49,0.010128446961627216,-0.02005437964287821,0.042055954167088024
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,1,valid,teacher_iou,581,149,98,0.05690739259264863,0.03717330849508268,0.07728563629382604
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,1,hidden,teacher_iou,279,109,80,0.0909799273563115,0.0616370915330393,0.12199699622150043
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,1,strict,teacher_iou,146,62,43,0.08941563537459157,0.051102871653254334,0.1276761130421255
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,1,visible,teacher_iou,148,57,49,0.015571207673339223,-0.006202765492384337,0.03980805026209454
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,2,valid,teacher_iou,581,149,98,0.062122674812779166,0.04129357736703907,0.08463295570299295
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,2,hidden,teacher_iou,279,109,80,0.09503309257281778,0.06551605006457606,0.12778438893943075
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,2,strict,teacher_iou,146,62,43,0.09151380283005331,0.05168163441423261,0.13590566702037363
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,2,visible,teacher_iou,148,57,49,0.009623024628396976,-0.02296992412956931,0.042339132297973855
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,mean,valid,teacher_iou,581,149,98,0.06125000567611988,0.04119071602375652,0.08161575604685427
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,mean,hidden,teacher_iou,279,109,80,0.09501340282188556,0.0657772901473145,0.12620240599956706
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,mean,strict,teacher_iou,146,62,43,0.09292538806192203,0.055353545887666125,0.1328585240506892
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,mean,visible,teacher_iou,148,57,49,0.011774226421121138,-0.01496148384958805,0.04045227686516753
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,0,valid,l1_future,581,149,98,0.04028455895113658,0.03884232977162465,0.041859713283940315
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,0,hidden,l1_future,279,109,80,0.041065609262835596,0.038742377801120075,0.04347656350245618
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,0,strict,l1_future,146,62,43,0.04107316103700089,0.0373301327159237,0.04493630086005245
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,0,visible,l1_future,148,57,49,0.03837570749424599,0.036622038350622076,0.0400215123160281
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,1,valid,l1_future,581,149,98,0.04090303716068629,0.03959028253809051,0.04233546201825441
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,1,hidden,l1_future,279,109,80,0.04153037893729398,0.03932198692611165,0.043840214499617385
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,1,strict,l1_future,146,62,43,0.04147398145231482,0.03805964280911168,0.04513667718800942
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,1,visible,l1_future,148,57,49,0.03895382442184397,0.03718568328360227,0.040590362850703235
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,2,valid,l1_future,581,149,98,0.04105355899633516,0.03962262315519274,0.04259510354262565
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,2,hidden,l1_future,279,109,80,0.04180146588219537,0.03950537884465921,0.04425612927701469
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,2,strict,l1_future,146,62,43,0.04170496231072569,0.038096596892334106,0.045444090355515714
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,2,visible,l1_future,148,57,49,0.039078247909610335,0.03725275644613653,0.040808031242954866
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,mean,valid,l1_future,581,149,98,0.04074705170271935,0.03935831360555483,0.042242995561254326
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,mean,hidden,l1_future,279,109,80,0.04146581802744164,0.03920132222541689,0.043884323060338154
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,mean,strict,l1_future,146,62,43,0.04141736826668047,0.037854386073806146,0.04518686656158979
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",val,perm_all,mean,visible,l1_future,148,57,49,0.03880259327523343,0.0370542951690397,0.04048165374093127
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm,0,visible,fresh_hit,356,89,89,0.019662921348314606,-0.03932584269662921,0.07584269662921349
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm,1,visible,fresh_hit,356,89,89,0.02247191011235955,-0.025280898876404494,0.07584269662921349
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm,2,visible,fresh_hit,356,89,89,0.05337078651685393,0.0,0.10955056179775281
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm,mean,visible,fresh_hit,356,89,89,0.03183520599250936,-0.006554307116104869,0.07209737827715355
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm,0,visible,fresh_hit_native,356,89,89,0.0056179775280898875,-0.05056179775280899,0.05898876404494382
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm,1,visible,fresh_hit_native,356,89,89,0.03651685393258427,-0.0056179775280898875,0.08146067415730338
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm,2,visible,fresh_hit_native,356,89,89,0.019662921348314606,-0.019662921348314606,0.06179775280898876
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm,mean,visible,fresh_hit_native,356,89,89,0.02059925093632959,-0.012172284644194755,0.05524344569288389
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm,0,visible,fresh_iou,356,89,89,0.0014606261137988042,-0.03935670355996091,0.04236631693138304
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm,1,visible,fresh_iou,356,89,89,0.09336810435163213,0.04319364118603649,0.1418651079109234
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm,2,visible,fresh_iou,356,89,89,0.005252572905345495,-0.0277337647567855,0.03826446215371311
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm,mean,visible,fresh_iou,356,89,89,0.03336043445692547,0.0004888250467060947,0.06508616273896264
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm,0,visible,teacher_hit,356,89,89,0.06179775280898876,0.014044943820224719,0.11235955056179775
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm,1,visible,teacher_hit,356,89,89,0.0898876404494382,0.03651685393258427,0.14606741573033707
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm,2,visible,teacher_hit,356,89,89,0.06741573033707865,0.0056179775280898875,0.12640449438202248
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm,mean,visible,teacher_hit,356,89,89,0.07303370786516854,0.021535580524344573,0.12359550561797752
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm,0,visible,teacher_hit_native,356,89,89,0.056179775280898875,0.011235955056179775,0.10393258426966293
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm,1,visible,teacher_hit_native,356,89,89,0.10112359550561797,0.05337078651685393,0.15168539325842698
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm,2,visible,teacher_hit_native,356,89,89,0.07865168539325842,0.028089887640449437,0.12921348314606743
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm,mean,visible,teacher_hit_native,356,89,89,0.07865168539325842,0.03464419475655431,0.12359550561797752
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm,0,visible,teacher_iou,356,89,89,-0.007357538879516775,-0.05225824193503797,0.037458518184739456
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm,1,visible,teacher_iou,356,89,89,0.009514552986136836,-0.031845772295867825,0.052804276807229725
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm,2,visible,teacher_iou,356,89,89,0.043459835793042106,-0.003250009214904177,0.09060407849139887
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm,mean,visible,teacher_iou,356,89,89,0.015205616633220722,-0.02653581834737918,0.056911488801726105
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm,0,visible,l1_future,356,89,89,0.04186256188020278,0.04039540871810377,0.04323371605466256
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm,1,visible,l1_future,356,89,89,0.042187803916716844,0.04076805866501305,0.0434883251681589
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm,2,visible,l1_future,356,89,89,0.04210488422867957,0.04065808076620772,0.043439898288316944
+perm minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm,mean,visible,l1_future,356,89,89,0.04205175000853306,0.040616499066827225,0.043385019617273785
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm_all,0,visible,fresh_hit,356,89,89,0.014044943820224719,-0.03651685393258427,0.06460674157303371
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm_all,1,visible,fresh_hit,356,89,89,0.0449438202247191,0.013974719101123599,0.08146067415730338
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm_all,2,visible,fresh_hit,356,89,89,0.042134831460674156,-0.019662921348314606,0.10393258426966293
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm_all,mean,visible,fresh_hit,356,89,89,0.033707865168539325,-0.0028089887640449437,0.07212078651685382
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm_all,0,visible,fresh_hit_native,356,89,89,0.02247191011235955,-0.03089887640449438,0.07303370786516854
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm_all,1,visible,fresh_hit_native,356,89,89,0.06741573033707865,0.025280898876404494,0.11235955056179775
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm_all,2,visible,fresh_hit_native,356,89,89,0.028089887640449437,-0.02247191011235955,0.07584269662921349
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm_all,mean,visible,fresh_hit_native,356,89,89,0.03932584269662921,0.003721910112359551,0.07677902621722846
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm_all,0,visible,fresh_iou,356,89,89,-0.03097832684857729,-0.07336912258692332,0.014000014740786649
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm_all,1,visible,fresh_iou,356,89,89,0.03430971034849586,-0.009884394599867756,0.0815956354355753
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm_all,2,visible,fresh_iou,356,89,89,-0.029526209129083356,-0.06398826639515902,0.004863640818394308
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm_all,mean,visible,fresh_iou,356,89,89,-0.008731608543054931,-0.03996139042156187,0.0258145083019225
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm_all,0,visible,teacher_hit,356,89,89,0.0702247191011236,0.028089887640449437,0.11523876404494345
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm_all,1,visible,teacher_hit,356,89,89,0.06460674157303371,0.016853932584269662,0.10955056179775281
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm_all,2,visible,teacher_hit,356,89,89,0.06741573033707865,0.019662921348314606,0.11523876404494345
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm_all,mean,visible,teacher_hit,356,89,89,0.06741573033707865,0.02715355805243446,0.10767790262172283
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm_all,0,visible,teacher_hit_native,356,89,89,0.0702247191011236,0.028089887640449437,0.1151685393258427
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm_all,1,visible,teacher_hit_native,356,89,89,0.06460674157303371,0.02240168539325843,0.10955056179775281
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm_all,2,visible,teacher_hit_native,356,89,89,0.07303370786516854,0.03089887640449438,0.12078651685393259
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm_all,mean,visible,teacher_hit_native,356,89,89,0.0692883895131086,0.033707865168539325,0.10674157303370786
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm_all,0,visible,teacher_iou,356,89,89,-0.003005842111868721,-0.046059937947150124,0.040927634735034434
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm_all,1,visible,teacher_iou,356,89,89,0.012455940551681737,-0.025814312344529466,0.052901005026878764
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm_all,2,visible,teacher_iou,356,89,89,-0.002268728032463565,-0.04778108595490859,0.04242264177019327
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm_all,mean,visible,teacher_iou,356,89,89,0.0023937901357831467,-0.038919439320556345,0.043769305043284044
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm_all,0,visible,l1_future,356,89,89,0.04099160039357925,0.03954953025775344,0.04229352161120832
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm_all,1,visible,l1_future,356,89,89,0.04145342345987813,0.04002109484098266,0.04274987142867921
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm_all,2,visible,l1_future,356,89,89,0.04169596472148145,0.040225314233828795,0.04300726146929049
+perm_all minus vanilla,V-JEPA 1,four future tubelets,"s+(16,18) (20,22) (24,26) (28,30)",clean_val,perm_all,mean,visible,l1_future,356,89,89,0.04138032952497961,0.03993502874904023,0.04268047776742933
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,0,valid,fresh_hit,149,149,98,0.09395973154362416,0.020689655172413793,0.16785714285714273
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,0,hidden,fresh_hit,63,63,52,0.07936507936507936,-0.029850746268656716,0.18181818181818182
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,0,strict,fresh_hit,31,31,26,0.12903225806451613,-0.037037037037037035,0.3056089743589741
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,0,visible,fresh_hit,30,30,26,0.06666666666666667,-0.1111111111111111,0.25
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,1,valid,fresh_hit,149,149,98,0.174496644295302,0.10456495098039216,0.24827811584403875
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,1,hidden,fresh_hit,63,63,52,0.25396825396825395,0.13634437596302001,0.3733749999999998
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,1,strict,fresh_hit,31,31,26,0.1935483870967742,0.0,0.3846774193548384
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,1,visible,fresh_hit,30,30,26,0.03333333333333333,-0.12130681818181818,0.18518518518518517
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,2,valid,fresh_hit,149,149,98,0.18120805369127516,0.09147263071895424,0.2721803994024686
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,2,hidden,fresh_hit,63,63,52,0.30158730158730157,0.18460526315789474,0.42028985507246375
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,2,strict,fresh_hit,31,31,26,0.22580645161290322,0.07142857142857142,0.4117647058823529
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,2,visible,fresh_hit,30,30,26,0.03333333333333333,-0.13333333333333333,0.20689655172413793
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,mean,valid,fresh_hit,149,149,98,0.14988814317673377,0.09323335394763967,0.20729166666666649
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,mean,hidden,fresh_hit,63,63,52,0.21164021164021166,0.12437600134918626,0.3043632439099599
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,mean,strict,fresh_hit,31,31,26,0.18279569892473116,0.04761904761904762,0.34148538782685117
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,mean,visible,fresh_hit,30,30,26,0.04444444444444444,-0.08333333333333333,0.15001344086021498
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,0,valid,fresh_hit_native,149,149,98,0.1342281879194631,0.05999006622516556,0.21193073573437352
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,0,hidden,fresh_hit_native,63,63,52,0.1746031746031746,0.06943247126436781,0.2742014547754585
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,0,strict,fresh_hit_native,31,31,26,0.1935483870967742,0.035683497536945816,0.34785136501516667
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,0,visible,fresh_hit_native,30,30,26,0.2,0.0,0.4
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,1,valid,fresh_hit_native,149,149,98,0.12751677852348994,0.050350719424460434,0.2040852256395516
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,1,hidden,fresh_hit_native,63,63,52,0.1111111111111111,0.016386832363828662,0.20754716981132076
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,1,strict,fresh_hit_native,31,31,26,0.0,-0.13333333333333333,0.12
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,1,visible,fresh_hit_native,30,30,26,0.16666666666666666,0.0,0.34782608695652173
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,2,valid,fresh_hit_native,149,149,98,0.1342281879194631,0.055891994478951004,0.21768707482993196
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,2,hidden,fresh_hit_native,63,63,52,0.25396825396825395,0.14084507042253522,0.37037037037037035
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,2,strict,fresh_hit_native,31,31,26,0.25806451612903225,0.08,0.4444444444444444
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,2,visible,fresh_hit_native,30,30,26,0.0,-0.19047619047619047,0.1818779904306217
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,mean,valid,fresh_hit_native,149,149,98,0.1319910514541387,0.08281505839050597,0.18382794117647056
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,mean,hidden,fresh_hit_native,63,63,52,0.17989417989417988,0.11274178590355059,0.24479166666666666
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,mean,strict,fresh_hit_native,31,31,26,0.15053763440860213,0.04444444444444444,0.26666666666666666
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,mean,visible,fresh_hit_native,30,30,26,0.12222222222222222,0.00977249874308698,0.243611111111111
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,0,valid,fresh_iou,149,149,98,0.017019169530112472,-0.005711886027433513,0.039154613238368566
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,0,hidden,fresh_iou,63,63,52,0.05074542914591138,0.01982324349907382,0.08514799559474896
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,0,strict,fresh_iou,31,31,26,0.06309661333779654,0.017687633156694554,0.11676726709014139
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,0,visible,fresh_iou,30,30,26,-0.024932781451692185,-0.08341637513261627,0.02599269913888396
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,1,valid,fresh_iou,149,149,98,0.030815772234068423,0.010476158624210788,0.05046725217329457
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,1,hidden,fresh_iou,63,63,52,0.041821191649115276,0.021586593643956774,0.06584191236590199
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,1,strict,fresh_iou,31,31,26,0.02907450196723784,0.007213603933765129,0.055925425483364155
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,1,visible,fresh_iou,30,30,26,0.008470273607720931,-0.05206870345355128,0.06352954319381908
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,2,valid,fresh_iou,149,149,98,0.03306056719723364,0.012219638955563042,0.05574081155357517
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,2,hidden,fresh_iou,63,63,52,0.07505066295169176,0.040117125380647954,0.11335040324707871
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,2,strict,fresh_iou,31,31,26,0.060197597669978294,0.02284219650362895,0.1070558675440303
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,2,visible,fresh_iou,30,30,26,-0.029052739217877387,-0.08286023610178381,0.025259188953879633
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,mean,valid,fresh_iou,149,149,98,0.02696516965380484,0.01142090292068932,0.04232825820825201
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,mean,hidden,fresh_iou,63,63,52,0.055872427915572793,0.034880089879267856,0.07842948734617998
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,mean,strict,fresh_iou,31,31,26,0.05078957099167089,0.022179719292957437,0.08662402072558283
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,mean,visible,fresh_iou,30,30,26,-0.015171749020616217,-0.06422627779815084,0.02771206731594703
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,0,valid,teacher_hit,149,149,98,0.16778523489932887,0.08274661719773024,0.25926511954992965
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,0,hidden,teacher_hit,63,63,52,0.3492063492063492,0.20965936446798267,0.4857335907335906
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,0,strict,teacher_hit,31,31,26,0.3870967741935484,0.1724137931034483,0.5834051724137927
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,0,visible,teacher_hit,30,30,26,0.0,-0.16003225806451613,0.1562911184210524
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,1,valid,teacher_hit,149,149,98,0.18791946308724833,0.11186868686868687,0.26574558534990184
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,1,hidden,teacher_hit,63,63,52,0.3968253968253968,0.28125,0.515625
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,1,strict,teacher_hit,31,31,26,0.3548387096774194,0.20573529411764707,0.5
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,1,visible,teacher_hit,30,30,26,-0.03333333333333333,-0.2,0.13333333333333333
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,2,valid,teacher_hit,149,149,98,0.174496644295302,0.09522200772200771,0.25874754741661216
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,2,hidden,teacher_hit,63,63,52,0.31746031746031744,0.18181818181818182,0.4411860198624904
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,2,strict,teacher_hit,31,31,26,0.3225806451612903,0.10344827586206896,0.5200434782608694
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,2,visible,teacher_hit,30,30,26,0.03333333333333333,-0.14285714285714285,0.19524390243902373
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,mean,valid,teacher_hit,149,149,98,0.1767337807606264,0.10087204168138467,0.25813222832932553
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,mean,hidden,teacher_hit,63,63,52,0.3544973544973545,0.2343489583333333,0.4667149758454104
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,mean,strict,teacher_hit,31,31,26,0.3548387096774194,0.17948717948717946,0.5166810344827585
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,mean,visible,teacher_hit,30,30,26,1.8503717077085942e-18,-0.15001344086021504,0.14445652173913034
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,0,valid,teacher_hit_native,149,149,98,0.1342281879194631,0.04826759565422768,0.22448979591836735
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,0,hidden,teacher_hit_native,63,63,52,0.2857142857142857,0.16666666666666666,0.4
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,0,strict,teacher_hit_native,31,31,26,0.3548387096774194,0.20689655172413793,0.5172413793103449
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,0,visible,teacher_hit_native,30,30,26,0.0,-0.19230769230769232,0.18181818181818182
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,1,valid,teacher_hit_native,149,149,98,0.12751677852348994,0.05035858105968056,0.2089760985283372
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,1,hidden,teacher_hit_native,63,63,52,0.3333333333333333,0.22578629032258063,0.453125
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,1,strict,teacher_hit_native,31,31,26,0.25806451612903225,0.12,0.41379310344827586
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,1,visible,teacher_hit_native,30,30,26,0.0,-0.1724137931034483,0.1628875968992243
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,2,valid,teacher_hit_native,149,149,98,0.12751677852348994,0.04080943188086045,0.21807343701720036
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,2,hidden,teacher_hit_native,63,63,52,0.2857142857142857,0.1578689370485036,0.4179465575349059
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,2,strict,teacher_hit_native,31,31,26,0.3225806451612903,0.17238916256157638,0.48484848484848486
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,2,visible,teacher_hit_native,30,30,26,0.0,-0.2222222222222222,0.20588235294117646
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,mean,valid,teacher_hit_native,149,149,98,0.12975391498881433,0.05159572879330943,0.21041066117593224
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,mean,hidden,teacher_hit_native,63,63,52,0.30158730158730157,0.19607065048241515,0.4153026481715006
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,mean,strict,teacher_hit_native,31,31,26,0.3118279569892473,0.17777777777777776,0.46078431372549017
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,mean,visible,teacher_hit_native,30,30,26,3.7007434154171884e-18,-0.1733333333333333,0.16129846855653301
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,0,valid,teacher_iou,149,149,98,0.037902099599174205,0.0067413598912376155,0.07083277874759608
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,0,hidden,teacher_iou,63,63,52,0.10855850643138328,0.056925730609494074,0.15909587060227853
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,0,strict,teacher_iou,31,31,26,0.15658383792446506,0.09205245234192379,0.2218766815868909
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,0,visible,teacher_iou,30,30,26,-0.07276546293869615,-0.15801657218003778,0.0029429619041626627
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,1,valid,teacher_iou,149,149,98,0.033121985252071544,0.0006296703487810315,0.06523612138524941
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,1,hidden,teacher_iou,63,63,52,0.10208671768417671,0.05619547553114304,0.1464097211375908
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,1,strict,teacher_iou,31,31,26,0.13693127763127128,0.07847971822890383,0.20114685476775593
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,1,visible,teacher_iou,30,30,26,-0.0922538315722098,-0.17905552391811008,-0.015531568608917853
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,2,valid,teacher_iou,149,149,98,0.03930423860969459,0.008136026267530804,0.07060160770501278
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,2,hidden,teacher_iou,63,63,52,0.10108994903220307,0.05327370882358311,0.1485874375035564
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,2,strict,teacher_iou,31,31,26,0.1319079847345429,0.0734870801876433,0.1942034158012399
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,2,visible,teacher_iou,30,30,26,-0.06217465984324614,-0.1583968688811486,0.0227402923815865
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,mean,valid,teacher_iou,149,149,98,0.03677610782031345,0.006224309474565794,0.06741705287588225
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,mean,hidden,teacher_iou,63,63,52,0.10391172438258767,0.05637098806196173,0.15043769431297685
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,mean,strict,teacher_iou,31,31,26,0.14180770009675978,0.08164486705202438,0.20430456511847137
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,mean,visible,teacher_iou,30,30,26,-0.0757313181180507,-0.15950988548918887,-0.0017498460308611092
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,0,valid,l1_future,149,149,98,0.05148804967835446,0.049833690035476344,0.053149380052094505
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,0,hidden,l1_future,63,63,52,0.05243974309118967,0.05004942742486795,0.05471003926436605
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,0,strict,l1_future,31,31,26,0.05251293605373752,0.049355061581501596,0.05609317089512683
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,0,visible,l1_future,30,30,26,0.0521328349908193,0.049403994369320574,0.054908103117122194
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,1,valid,l1_future,149,149,98,0.05229601784040464,0.05066939588814495,0.0539076956541504
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,1,hidden,l1_future,63,63,52,0.05303785677940127,0.05074912513406567,0.05518673552833319
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,1,strict,l1_future,31,31,26,0.05317611848154376,0.04979578280182929,0.05688008061822569
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,1,visible,l1_future,30,30,26,0.05274773339430491,0.04996741868200756,0.0555471354658189
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,2,valid,l1_future,149,149,98,0.05196829270196441,0.05027324665314622,0.05364232681464039
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,2,hidden,l1_future,63,63,52,0.05276977069794186,0.05039408007670533,0.05521656752547674
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,2,strict,l1_future,31,31,26,0.052893854918018464,0.0495606181056335,0.05656877142161258
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,2,visible,l1_future,30,30,26,0.05245506862799327,0.049645393494812624,0.05542333625742923
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,mean,valid,l1_future,149,149,98,0.051917453406907836,0.05028146640084417,0.05352244805181526
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,mean,hidden,l1_future,63,63,52,0.052749123522844256,0.05042790306912315,0.05500216062771309
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,mean,strict,l1_future,31,31,26,0.05286096981776658,0.04963203947940061,0.05641072047339087
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm,mean,visible,l1_future,30,30,26,0.05244521233770583,0.04973800145503547,0.055211116819444926
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,0,valid,fresh_hit,149,149,98,0.19463087248322147,0.12162162162162163,0.26993865030674846
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,0,hidden,fresh_hit,63,63,52,0.23809523809523808,0.1323529411764706,0.3448275862068966
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,0,strict,fresh_hit,31,31,26,0.1935483870967742,0.03125,0.3500337837837836
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,0,visible,fresh_hit,30,30,26,0.2,0.0,0.375
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,1,valid,fresh_hit,149,149,98,0.2214765100671141,0.13609366823652538,0.30613605442176867
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,1,hidden,fresh_hit,63,63,52,0.31746031746031744,0.18309859154929578,0.4444444444444444
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,1,strict,fresh_hit,31,31,26,0.2903225806451613,0.1111111111111111,0.4583333333333333
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,1,visible,fresh_hit,30,30,26,0.06666666666666667,-0.1,0.24
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,2,valid,fresh_hit,149,149,98,0.20134228187919462,0.11464968152866242,0.28573703366696984
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,2,hidden,fresh_hit,63,63,52,0.3492063492063492,0.2361111111111111,0.4666666666666667
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,2,strict,fresh_hit,31,31,26,0.3225806451612903,0.1499537037037037,0.5
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,2,visible,fresh_hit,30,30,26,0.06666666666666667,-0.09523809523809523,0.21875
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,mean,valid,fresh_hit,149,149,98,0.2058165548098434,0.14148681055155873,0.2731585249042145
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,mean,hidden,fresh_hit,63,63,52,0.30158730158730157,0.20903743991904883,0.3915343915343915
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,mean,strict,fresh_hit,31,31,26,0.26881720430107525,0.12742562542258282,0.39682539682539675
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,mean,visible,fresh_hit,30,30,26,0.1111111111111111,-0.02380952380952381,0.2222222222222222
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,0,valid,fresh_hit_native,149,149,98,0.18791946308724833,0.12056737588652482,0.2582781456953642
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,0,hidden,fresh_hit_native,63,63,52,0.2698412698412698,0.16069642857142857,0.3733749999999998
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,0,strict,fresh_hit_native,31,31,26,0.2903225806451613,0.15384615384615385,0.43333333333333335
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,0,visible,fresh_hit_native,30,30,26,0.23333333333333334,0.0967741935483871,0.38461538461538464
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,1,valid,fresh_hit_native,149,149,98,0.2080536912751678,0.12497957516339869,0.2907867577008574
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,1,hidden,fresh_hit_native,63,63,52,0.2222222222222222,0.10936789772727273,0.32786885245901637
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,1,strict,fresh_hit_native,31,31,26,0.1935483870967742,0.035654761904761904,0.34615384615384615
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,1,visible,fresh_hit_native,30,30,26,0.26666666666666666,0.08333333333333333,0.4583333333333333
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,2,valid,fresh_hit_native,149,149,98,0.1610738255033557,0.07975348981950742,0.24800437956204377
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,2,hidden,fresh_hit_native,63,63,52,0.31746031746031744,0.20987156511350058,0.42857142857142855
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,2,strict,fresh_hit_native,31,31,26,0.3225806451612903,0.16666666666666666,0.4666666666666667
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,2,visible,fresh_hit_native,30,30,26,0.0,-0.1794871794871795,0.19047619047619047
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,mean,valid,fresh_hit_native,149,149,98,0.1856823266219239,0.12915479957805906,0.2456168466036887
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,mean,hidden,fresh_hit_native,63,63,52,0.2698412698412698,0.18642709691438503,0.35088502506265656
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,mean,strict,fresh_hit_native,31,31,26,0.26881720430107525,0.14527777777777776,0.38385780885780874
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,mean,visible,fresh_hit_native,30,30,26,0.16666666666666666,0.050476992143658805,0.2976347117794485
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,0,valid,fresh_iou,149,149,98,0.03120370953962607,0.005574148671810814,0.055511789425746166
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,0,hidden,fresh_iou,63,63,52,0.0483375697781051,0.014933268484909196,0.08074955323149612
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,0,strict,fresh_iou,31,31,26,0.05763809038926997,0.022040601508342663,0.10040336491087641
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,0,visible,fresh_iou,30,30,26,0.02101457556709647,-0.040378331377481425,0.07739601280835419
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,1,valid,fresh_iou,149,149,98,0.05927275998155342,0.035141459464673785,0.0846933476727762
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,1,hidden,fresh_iou,63,63,52,0.06598662638238498,0.03303052066608557,0.1034668634110831
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,1,strict,fresh_iou,31,31,26,0.04785447471564816,0.013149871314309685,0.09295687705483653
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,1,visible,fresh_iou,30,30,26,0.04442413427556555,-0.006572341426674808,0.09570315655082555
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,2,valid,fresh_iou,149,149,98,0.04126325029029742,0.016213912675878392,0.06702552055469743
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,2,hidden,fresh_iou,63,63,52,0.08590515411739784,0.05046897608326512,0.12111823657594084
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,2,strict,fresh_iou,31,31,26,0.07726308147633268,0.02456432791010505,0.13644369462318712
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,2,visible,fresh_iou,30,30,26,-0.003124302967141072,-0.06377569021835008,0.06521612905586753
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,mean,valid,fresh_iou,149,149,98,0.04391323993715897,0.024400221656945824,0.06329343140748644
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,mean,hidden,fresh_iou,63,63,52,0.06674311675929598,0.042029940327168315,0.09375872361995567
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,mean,strict,fresh_iou,31,31,26,0.060918548860416935,0.025293980329977022,0.1016069883605207
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,mean,visible,fresh_iou,30,30,26,0.020771468958506987,-0.02557400846966027,0.06579137094368254
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,0,valid,teacher_hit,149,149,98,0.24161073825503357,0.15941567432844087,0.3263924319727891
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,0,hidden,teacher_hit,63,63,52,0.3492063492063492,0.2238391376451078,0.47692307692307695
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,0,strict,teacher_hit,31,31,26,0.2903225806451613,0.09754130605822188,0.48148148148148145
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,0,visible,teacher_hit,30,30,26,0.13333333333333333,-0.05891544117647058,0.3448275862068966
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,1,valid,teacher_hit,149,149,98,0.2214765100671141,0.13815789473684212,0.3035844820384293
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,1,hidden,teacher_hit,63,63,52,0.3968253968253968,0.2711864406779661,0.5254237288135594
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,1,strict,teacher_hit,31,31,26,0.3870967741935484,0.21428571428571427,0.5666666666666667
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,1,visible,teacher_hit,30,30,26,0.1,-0.03336206896551724,0.24244471744471735
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,2,valid,teacher_hit,149,149,98,0.21476510067114093,0.14463485815121488,0.291044776119403
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,2,hidden,teacher_hit,63,63,52,0.3333333333333333,0.2166421568627451,0.4492753623188406
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,2,strict,teacher_hit,31,31,26,0.3225806451612903,0.1764066496163683,0.45714285714285713
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,2,visible,teacher_hit,30,30,26,0.1,0.0,0.22229166666666628
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,mean,valid,teacher_hit,149,149,98,0.22595078299776286,0.15570213233306296,0.3006588999236058
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,mean,hidden,teacher_hit,63,63,52,0.35978835978835977,0.24479166666666666,0.4754118450658951
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,mean,strict,teacher_hit,31,31,26,0.3333333333333333,0.18747916666666667,0.48667948717948706
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,mean,visible,teacher_hit,30,30,26,0.11111111111111112,-0.013888888888888886,0.25439886480908147
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,0,valid,teacher_hit_native,149,149,98,0.18791946308724833,0.10415509259259259,0.2742014547754585
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,0,hidden,teacher_hit_native,63,63,52,0.30158730158730157,0.18028395784543327,0.421875
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,0,strict,teacher_hit_native,31,31,26,0.3548387096774194,0.1875,0.5263523391812863
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,0,visible,teacher_hit_native,30,30,26,0.03333333333333333,-0.13333333333333333,0.21739130434782608
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,1,valid,teacher_hit_native,149,149,98,0.20134228187919462,0.11850694444444444,0.29054653057312624
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,1,hidden,teacher_hit_native,63,63,52,0.38095238095238093,0.2545454545454545,0.5156376008064515
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,1,strict,teacher_hit_native,31,31,26,0.3870967741935484,0.21875,0.5666666666666667
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,1,visible,teacher_hit_native,30,30,26,0.13333333333333333,0.0,0.29035618279569875
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,2,valid,teacher_hit_native,149,149,98,0.1610738255033557,0.07534246575342465,0.24647887323943662
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,2,hidden,teacher_hit_native,63,63,52,0.31746031746031744,0.2028985507246377,0.4375214041095889
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,2,strict,teacher_hit_native,31,31,26,0.3548387096774194,0.2,0.5
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,2,visible,teacher_hit_native,30,30,26,0.0,-0.2001470588235294,0.21056618819776693
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,mean,valid,teacher_hit_native,149,149,98,0.18344519015659957,0.1048917748917749,0.267123692477088
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,mean,hidden,teacher_hit_native,63,63,52,0.3333333333333333,0.21736587846427663,0.4512903225806451
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,mean,strict,teacher_hit_native,31,31,26,0.3655913978494623,0.20829741379310343,0.528735632183908
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,mean,visible,teacher_hit_native,30,30,26,0.05555555555555556,-0.09678539426523297,0.22222222222222224
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,0,valid,teacher_iou,149,149,98,0.07198660053162767,0.04339973067713354,0.10172694393686875
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,0,hidden,teacher_iou,63,63,52,0.1118743094497375,0.06276235131654288,0.16372040041410468
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,0,strict,teacher_iou,31,31,26,0.14128107391297817,0.07022133769679137,0.21858304314768678
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,0,visible,teacher_iou,30,30,26,0.004128165077418089,-0.07588544122575383,0.08942725550150493
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,1,valid,teacher_iou,149,149,98,0.06076551286578678,0.03503815706781682,0.08647911537566388
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,1,hidden,teacher_iou,63,63,52,0.11361964860753644,0.07597293744608001,0.15171855142984567
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,1,strict,teacher_iou,31,31,26,0.12099542979511523,0.0632846262118709,0.18389874463472167
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,1,visible,teacher_iou,30,30,26,0.004919436325629552,-0.06662721270997864,0.08392004022462059
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,2,valid,teacher_iou,149,149,98,0.0690616599265361,0.03982772185722767,0.09806866091953366
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,2,hidden,teacher_iou,63,63,52,0.11423433986714199,0.07759110423114181,0.1518173653262461
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,2,strict,teacher_iou,31,31,26,0.1285095609604351,0.0684191529545933,0.19253872536329758
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,2,visible,teacher_iou,30,30,26,-0.01168484518614908,-0.09564308700976812,0.07792792088455622
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,mean,valid,teacher_iou,149,149,98,0.06727125777465019,0.04124844672051139,0.09350193103397023
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,mean,hidden,teacher_iou,63,63,52,0.1132427659748053,0.07350674842769887,0.15306281858801632
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,mean,strict,teacher_iou,31,31,26,0.13026202155617617,0.07001385206516873,0.19658824781616024
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,mean,visible,teacher_iou,30,30,26,-0.0008790812610338168,-0.07982051971803664,0.0818292324422962
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,0,valid,l1_future,149,149,98,0.04796150206719469,0.04640822482193465,0.04953393434401021
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,0,hidden,l1_future,63,63,52,0.04888838103839329,0.04669893034521782,0.0510670124177109
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,0,strict,l1_future,31,31,26,0.04935988687699841,0.046208625011765696,0.052788280236980185
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,0,visible,l1_future,30,30,26,0.04813395937283834,0.045615276920362414,0.050693867564910934
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,1,valid,l1_future,149,149,98,0.04882024738612591,0.04721830383838793,0.050388289110998845
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,1,hidden,l1_future,63,63,52,0.0494802731370169,0.0471459323940305,0.05178782787863386
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,1,strict,l1_future,31,31,26,0.04986787995984478,0.0465177173363535,0.053364831076995016
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,1,visible,l1_future,30,30,26,0.048977403839429216,0.04633208166435361,0.051554785652827194
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,2,valid,l1_future,149,149,98,0.04922777914360866,0.04758308221040101,0.0508519912682562
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,2,hidden,l1_future,63,63,52,0.04986337820688883,0.04737217740772606,0.05235892237154615
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,2,strict,l1_future,31,31,26,0.05012533260929969,0.04662638498040346,0.053880734685166125
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,2,visible,l1_future,30,30,26,0.04970402816931407,0.04705310833489471,0.052286529358890325
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,mean,valid,l1_future,149,149,98,0.048669842865643076,0.047071974553027925,0.050227725055786036
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,mean,hidden,l1_future,63,63,52,0.04941067746076634,0.047049300955785876,0.05171242241517775
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,mean,strict,l1_future,31,31,26,0.04978436648204762,0.04649697185000953,0.05336125240158076
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",val,perm_all,mean,visible,l1_future,30,30,26,0.04893846379386054,0.04635091541917304,0.051460204839902164
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm,0,visible,fresh_hit,89,89,89,0.02247191011235955,-0.056179775280898875,0.10112359550561797
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm,1,visible,fresh_hit,89,89,89,-0.011235955056179775,-0.07865168539325842,0.056179775280898875
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm,2,visible,fresh_hit,89,89,89,0.011235955056179775,-0.056179775280898875,0.07865168539325842
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm,mean,visible,fresh_hit,89,89,89,0.007490636704119851,-0.04868913857677902,0.06367041198501872
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm,0,visible,fresh_hit_native,89,89,89,0.011235955056179775,-0.06741573033707865,0.0898876404494382
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm,1,visible,fresh_hit_native,89,89,89,0.0,-0.056179775280898875,0.056179775280898875
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm,2,visible,fresh_hit_native,89,89,89,0.056179775280898875,-0.011235955056179775,0.12359550561797752
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm,mean,visible,fresh_hit_native,89,89,89,0.022471910112359546,-0.029962546816479394,0.07116104868913857
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm,0,visible,fresh_iou,89,89,89,0.014269975861639118,-0.0282344968903161,0.054815838975162096
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm,1,visible,fresh_iou,89,89,89,0.10452410909922773,0.04890642404540578,0.1586589396549284
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm,2,visible,fresh_iou,89,89,89,0.028849337359869415,-0.004501956739211769,0.06366640088839058
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm,mean,visible,fresh_iou,89,89,89,0.049214474106912084,0.0153791179781961,0.08111059248686352
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm,0,visible,teacher_hit,89,89,89,0.06741573033707865,0.0,0.14606741573033707
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm,1,visible,teacher_hit,89,89,89,0.07865168539325842,0.0,0.15730337078651685
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm,2,visible,teacher_hit,89,89,89,0.07865168539325842,0.0,0.15730337078651685
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm,mean,visible,teacher_hit,89,89,89,0.07490636704119849,0.003745318352059923,0.1461610486891381
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm,0,visible,teacher_hit_native,89,89,89,0.02247191011235955,-0.056179775280898875,0.10112359550561797
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm,1,visible,teacher_hit_native,89,89,89,0.06741573033707865,-0.0002808988764044784,0.1348314606741573
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm,2,visible,teacher_hit_native,89,89,89,0.0449438202247191,-0.033707865168539325,0.12359550561797752
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm,mean,visible,teacher_hit_native,89,89,89,0.0449438202247191,-0.026217228464419474,0.11610486891385767
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm,0,visible,teacher_iou,89,89,89,-0.029204013998086534,-0.07905052354731963,0.02189456486572208
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm,1,visible,teacher_iou,89,89,89,-0.010173960065657503,-0.055430208773645205,0.037666619972200284
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm,2,visible,teacher_iou,89,89,89,0.05691518245285816,0.009022089069594074,0.10922006953565211
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm,mean,visible,teacher_iou,89,89,89,0.005845736129704711,-0.037924246874259444,0.051307964402212566
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm,0,visible,l1_future,89,89,89,0.05210108904356367,0.05026289737793836,0.05386099160722132
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm,1,visible,l1_future,89,89,89,0.05280298229013936,0.05108181278357345,0.05451755649253223
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm,2,visible,l1_future,89,89,89,0.052530766872877485,0.05077565144956781,0.05423815848954608
+perm minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm,mean,visible,l1_future,89,89,89,0.05247827940219351,0.05075649845131328,0.05418482841958715
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm_all,0,visible,fresh_hit,89,89,89,0.011235955056179775,-0.056179775280898875,0.0898876404494382
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm_all,1,visible,fresh_hit,89,89,89,0.056179775280898875,0.011235955056179775,0.11235955056179775
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm_all,2,visible,fresh_hit,89,89,89,0.011235955056179775,-0.056179775280898875,0.07865168539325842
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm_all,mean,visible,fresh_hit,89,89,89,0.026217228464419474,-0.018726591760299623,0.07116104868913857
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm_all,0,visible,fresh_hit_native,89,89,89,0.011235955056179775,-0.056179775280898875,0.07865168539325842
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm_all,1,visible,fresh_hit_native,89,89,89,0.06741573033707865,0.02247191011235955,0.12359550561797752
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm_all,2,visible,fresh_hit_native,89,89,89,0.06741573033707865,0.0,0.1348314606741573
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm_all,mean,visible,fresh_hit_native,89,89,89,0.04868913857677902,0.0037453183520599217,0.09737827715355804
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm_all,0,visible,fresh_iou,89,89,89,0.01704863411782498,-0.02136914134836557,0.05706984226675592
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm_all,1,visible,fresh_iou,89,89,89,0.06649552435833919,0.017356040248689187,0.11695975912499418
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm_all,2,visible,fresh_iou,89,89,89,0.013722977658545368,-0.020995082637148627,0.04949535775427398
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm_all,mean,visible,fresh_iou,89,89,89,0.03242237871156984,0.002486117613459993,0.06560302916377929
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm_all,0,visible,teacher_hit,89,89,89,0.07865168539325842,0.011235955056179775,0.15730337078651685
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm_all,1,visible,teacher_hit,89,89,89,0.0898876404494382,0.011235955056179775,0.16853932584269662
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm_all,2,visible,teacher_hit,89,89,89,0.10112359550561797,0.02247191011235955,0.1797752808988764
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm_all,mean,visible,teacher_hit,89,89,89,0.0898876404494382,0.026217228464419477,0.15739700374531787
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm_all,0,visible,teacher_hit_native,89,89,89,0.0449438202247191,-0.02247191011235955,0.12359550561797752
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm_all,1,visible,teacher_hit_native,89,89,89,0.033707865168539325,-0.0449438202247191,0.11235955056179775
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm_all,2,visible,teacher_hit_native,89,89,89,0.06741573033707865,-0.011235955056179775,0.14606741573033707
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm_all,mean,visible,teacher_hit_native,89,89,89,0.048689138576779034,-0.018726591760299623,0.11985018726591762
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm_all,0,visible,teacher_iou,89,89,89,0.03019116964358627,-0.013611380967803384,0.0738056145561335
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm_all,1,visible,teacher_iou,89,89,89,0.043120316967493695,0.002248526267770134,0.08782885582892613
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm_all,2,visible,teacher_iou,89,89,89,0.03506716529660848,-0.010183990683165911,0.0818402144265246
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm_all,mean,visible,teacher_iou,89,89,89,0.03612621730256281,-0.0038188033301229745,0.07909723366902835
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm_all,0,visible,l1_future,89,89,89,0.04860299624753802,0.04684589887770375,0.05026511408472329
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm_all,1,visible,l1_future,89,89,89,0.0493157971441076,0.047572389270147585,0.05104457510823614
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm_all,2,visible,l1_future,89,89,89,0.049644239163130856,0.04781579896807671,0.051397720063000585
+perm_all minus vanilla,V-JEPA 1,first future tubelet,"s+(16,18)",clean_val,perm_all,mean,visible,l1_future,89,89,89,0.049187677518258824,0.04743166331773839,0.0509016042010168
