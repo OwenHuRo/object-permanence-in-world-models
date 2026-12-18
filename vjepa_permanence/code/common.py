@@ -121,6 +121,87 @@ class KubricClips(torch.utils.data.Dataset):
         return dict(rgb=torch.as_tensor(rgb), y=y, y64=y64, v=v, valid=valid)
 
 
+# ---------------------------------------------------------------- augmentation (teacher probe on varied data)
+def _color_jitter(rgb, rng, s=0.3, hue=0.05):
+    """One brightness / contrast / saturation / hue change for the whole clip (uint8 (T,H,W,3) RGB)."""
+    import cv2
+    x = rgb.astype(np.float32)
+    x = x * rng.uniform(1 - s, 1 + s)                                            # brightness
+    x = (x - x.mean()) * rng.uniform(1 - s, 1 + s) + x.mean()                    # contrast
+    g = x.mean(-1, keepdims=True); x = (x - g) * rng.uniform(1 - s, 1 + s) + g   # saturation
+    x = np.clip(x, 0, 255).astype(np.uint8)
+    dh = int(round(rng.uniform(-hue, hue) * 180))                                # OpenCV hue is 0..179
+    if dh:
+        hsv = np.stack([cv2.cvtColor(f, cv2.COLOR_RGB2HSV) for f in x])
+        hsv[..., 0] = ((hsv[..., 0].astype(np.int16) + dh) % 180).astype(np.uint8)
+        x = np.stack([cv2.cvtColor(f, cv2.COLOR_HSV2RGB) for f in hsv])
+    return x
+
+
+def _crop(rgb, amodal, rng, scale):
+    """Same square crop (side = scale * frame, random position) of every frame, resized back to full size."""
+    import cv2
+    S, M = rgb.shape[1], amodal.shape[1]
+    c = rng.uniform(*scale)
+    x0, y0 = rng.uniform(0, 1 - c, 2)
+    r = lambda n: (int(round(y0 * n)), int(round(x0 * n)), max(int(round(c * n)), 1))
+    ys, xs, cs = r(S)
+    rgb = np.stack([cv2.resize(f[ys:ys + cs, xs:xs + cs], (S, S), interpolation=cv2.INTER_AREA) for f in rgb])
+    ym, xm, cm = r(M)
+    amodal = np.stack([cv2.resize(m[ym:ym + cm, xm:xm + cm].astype(np.uint8), (M, M), interpolation=cv2.INTER_NEAREST)
+                       for m in amodal]).astype(bool)
+    return rgb, amodal
+
+
+def target_ok(y, v, valid):
+    """The selection rule of kubric_items: visible and big enough at token 0, hidden (in frame) later."""
+    return bool(v[0] >= 0.8 and valid[0] and y[0].sum() >= MIN_TOK and ((v < 0.2) & valid)[1:].any())
+
+
+def augment_clip(rgb, amodal, vis, area, rng, p_flip=0.5, crop=(0.6, 1.0), jitter=0.3, hue=0.05, tries=10):
+    """Augment one 16-frame clip; the same transform for every frame and for the target's amodal masks.
+    rgb (NF,256,256,3) uint8, amodal (NF,128,128) bool, vis / area (NF,) -> tokens as in tokens_from_masks.
+    Flip and colour jitter keep the target valid. A crop can push the target out of frame, so it is redrawn until the
+    target still meets the kubric_items rule, and dropped after `tries` failures. Visibility stays Kubric's
+    visible/amodal fraction (only in-frame-ness is recomputed from the cropped mask)."""
+    if rng.random() < p_flip:
+        rgb = rgb[:, :, ::-1]; amodal = amodal[:, :, ::-1]
+    rgb = _color_jitter(np.ascontiguousarray(rgb), rng, jitter, hue)
+    amodal = np.ascontiguousarray(amodal)
+    fr = np.arange(len(rgb))
+    if crop is not None:
+        for _ in range(tries):
+            r2, a2 = _crop(rgb, amodal, rng, crop)
+            ar = a2.reshape(len(a2), -1).sum(1)
+            out = tokens_from_masks(a2, vis, np.where(area > 0, ar, 0), fr)
+            y, _, v, valid = out
+            if target_ok(y, v, valid):
+                return r2, out
+    return rgb, tokens_from_masks(amodal, vis, area, fr)
+
+
+class AugKubricClips(KubricClips):
+    """KubricClips with `views` versions of every clip: view 0 unaugmented, views 1.. augmented (augment_clip).
+    Index i is clip i // views, view i % views; the augmentation is seeded by (seed, i), so a rerun sees the same data."""
+
+    def __init__(self, split, views=4, max_items=None, seed=0, **aug):
+        super().__init__(split, max_items, seed)
+        self.views, self.seed, self.aug = views, seed, aug
+
+    def __len__(self):
+        return len(self.items) * self.views
+
+    def __getitem__(self, i):
+        f, k, frames = self.items[i // self.views]
+        d = np.load(f)
+        rgb, am, vis, area = d["rgb"][frames], d["amodal"][k][frames], d["vis"][k][frames], d["area"][k][frames]
+        if i % self.views == 0:
+            y, y64, v, valid = tokens_from_masks(am, vis, area, np.arange(len(frames)))
+        else:
+            rgb, (y, y64, v, valid) = augment_clip(rgb, am, vis, area, np.random.default_rng((self.seed, i)), **self.aug)
+        return dict(rgb=torch.as_tensor(np.ascontiguousarray(rgb)), y=y, y64=y64, v=v, valid=valid)
+
+
 # ---------------------------------------------------------------- probe
 class QueryProbe(nn.Module):
     """Query-conditioned linear probe. For patch feature h and query vector q
