@@ -24,7 +24,7 @@ def cell(r, c, pad=3):
 
 
 SHOW_F = [18, 21, 24, 35]
-SHOW_C = [("real", "real"), ("vae", "VAE recon."), ("A1", "A1: saw 0–17"), ("A2", "A2: saw 0–$t{-}1$"),
+SHOW_C = [("real", "real"), ("A1", "A1: saw 0–17"), ("A2", "A2: saw 0–$t{-}1$"),
           ("B", "B: saw 0–9")]
 fig, axes = plt.subplots(len(SHOW_C), len(SHOW_F), figsize=(0.62 * len(SHOW_F) + 0.5, 0.62 * len(SHOW_C) + 0.2))
 for j, f in enumerate(SHOW_F):
